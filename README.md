@@ -2,6 +2,8 @@
 
 Residential property price statistics from different countries. Contains property price indicators (real series are the nominal price series deflated by the consumer price index), both in levels and in growth rates. Can be used for property market analysis.
 
+The data is updated quarterly by a scheduled GitHub Actions job.
+
 ## Data
 
  This data comes from [Bank For International Settlements BIS](https://www.bis.org/statistics/dataportal/pp.htm).
