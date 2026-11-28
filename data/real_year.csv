@@ -1413,7 +1413,7 @@ date,country_code,country,price
 1986-03-31,IS,Iceland,-15.7308
 1986-03-31,IT,Italy,-4.7644
 1986-03-31,JP,Japan,0.651
-1986-03-31,KR,Korea,7.7022
+1986-03-31,KR,Korea,7.7023
 1986-03-31,NL,Netherlands,2.4544
 1986-03-31,NZ,New Zealand,0.4976
 1986-03-31,SE,Sweden,-1.6495
@@ -1457,7 +1457,7 @@ date,country_code,country,price
 1986-09-30,IS,Iceland,-3.762
 1986-09-30,IT,Italy,-2.3373
 1986-09-30,JP,Japan,2.2846
-1986-09-30,KR,Korea,2.9739
+1986-09-30,KR,Korea,2.9738
 1986-09-30,NL,Netherlands,7.1437
 1986-09-30,NZ,New Zealand,-1.7578
 1986-09-30,SE,Sweden,1.1618
@@ -1501,7 +1501,7 @@ date,country_code,country,price
 1987-03-31,IS,Iceland,16.1742
 1987-03-31,IT,Italy,-0.4834
 1987-03-31,JP,Japan,5.3414
-1987-03-31,KR,Korea,-3.8245
+1987-03-31,KR,Korea,-3.8244
 1987-03-31,NL,Netherlands,6.6389
 1987-03-31,NZ,New Zealand,-5.4804
 1987-03-31,SE,Sweden,8.0347
@@ -1523,7 +1523,7 @@ date,country_code,country,price
 1987-06-30,IS,Iceland,15.8828
 1987-06-30,IT,Italy,0.4614
 1987-06-30,JP,Japan,6.8698
-1987-06-30,KR,Korea,-4.2897
+1987-06-30,KR,Korea,-4.2896
 1987-06-30,NL,Netherlands,7.0794
 1987-06-30,NZ,New Zealand,-2.6662
 1987-06-30,SE,Sweden,8.716
@@ -1546,7 +1546,7 @@ date,country_code,country,price
 1987-09-30,IS,Iceland,14.165
 1987-09-30,IT,Italy,1.4144
 1987-09-30,JP,Japan,8.9352
-1987-09-30,KR,Korea,-2.8769
+1987-09-30,KR,Korea,-2.8767
 1987-09-30,NL,Netherlands,3.6153
 1987-09-30,NZ,New Zealand,1.5488
 1987-09-30,SE,Sweden,7.8289
@@ -1569,7 +1569,7 @@ date,country_code,country,price
 1987-12-31,IS,Iceland,13.1084
 1987-12-31,IT,Italy,2.4617
 1987-12-31,JP,Japan,8.0946
-1987-12-31,KR,Korea,0.6304
+1987-12-31,KR,Korea,0.6305
 1987-12-31,NL,Netherlands,4.5968
 1987-12-31,NZ,New Zealand,11.0552
 1987-12-31,SE,Sweden,8.6566
@@ -1615,7 +1615,7 @@ date,country_code,country,price
 1988-06-30,IS,Iceland,9.5716
 1988-06-30,IT,Italy,6.6192
 1988-06-30,JP,Japan,5.8998
-1988-06-30,KR,Korea,9.6365
+1988-06-30,KR,Korea,9.6363
 1988-06-30,NL,Netherlands,3.6326
 1988-06-30,NZ,New Zealand,9.1562
 1988-06-30,SE,Sweden,10.2153
@@ -1638,7 +1638,7 @@ date,country_code,country,price
 1988-09-30,IS,Iceland,-0.7308
 1988-09-30,IT,Italy,8.6305
 1988-09-30,JP,Japan,3.4894
-1988-09-30,KR,Korea,11.6085
+1988-09-30,KR,Korea,11.6084
 1988-09-30,NL,Netherlands,4.812
 1988-09-30,NZ,New Zealand,5.4982
 1988-09-30,SE,Sweden,13.9801
@@ -1661,7 +1661,7 @@ date,country_code,country,price
 1988-12-31,IS,Iceland,4.5368
 1988-12-31,IT,Italy,10.1642
 1988-12-31,JP,Japan,3.6848
-1988-12-31,KR,Korea,6.5928
+1988-12-31,KR,Korea,6.5929
 1988-12-31,NL,Netherlands,4.5807
 1988-12-31,NZ,New Zealand,2.3668
 1988-12-31,SE,Sweden,12.491
@@ -1673,7 +1673,7 @@ date,country_code,country,price
 1989-03-31,BE,Belgium,10.5708
 1989-03-31,CA,Canada,17.4858
 1989-03-31,CH,Switzerland,8.0911
-1989-03-31,CO,Colombia,3.0393
+1989-03-31,CO,Colombia,3.0449
 1989-03-31,DE,Germany,0.2125
 1989-03-31,DK,Denmark,-3.0512
 1989-03-31,ES,Spain,16.4518
@@ -1699,7 +1699,7 @@ date,country_code,country,price
 1989-06-30,BE,Belgium,9.547
 1989-06-30,CA,Canada,4.6523
 1989-06-30,CH,Switzerland,5.4048
-1989-06-30,CO,Colombia,15.8503
+1989-06-30,CO,Colombia,15.8517
 1989-06-30,DE,Germany,-0.4188
 1989-06-30,DK,Denmark,-2.8362
 1989-06-30,ES,Spain,15.2101
@@ -1725,7 +1725,7 @@ date,country_code,country,price
 1989-09-30,BE,Belgium,9.5087
 1989-09-30,CA,Canada,5.6924
 1989-09-30,CH,Switzerland,3.46
-1989-09-30,CO,Colombia,0.0004
+1989-09-30,CO,Colombia,-0.0007
 1989-09-30,DE,Germany,0.2743
 1989-09-30,DK,Denmark,-6.4786
 1989-09-30,ES,Spain,16.2746
@@ -1737,7 +1737,7 @@ date,country_code,country,price
 1989-09-30,IS,Iceland,0.6118
 1989-09-30,IT,Italy,11.1695
 1989-09-30,JP,Japan,5.3346
-1989-09-30,KR,Korea,6.6198
+1989-09-30,KR,Korea,6.6197
 1989-09-30,MY,Malaysia,0.6183
 1989-09-30,NL,Netherlands,5.6067
 1989-09-30,NZ,New Zealand,-0.9862
@@ -1751,7 +1751,7 @@ date,country_code,country,price
 1989-12-31,BE,Belgium,12.022
 1989-12-31,CA,Canada,3.4236
 1989-12-31,CH,Switzerland,3.2888
-1989-12-31,CO,Colombia,5.134
+1989-12-31,CO,Colombia,5.1222
 1989-12-31,DE,Germany,1.529
 1989-12-31,DK,Denmark,-8.5373
 1989-12-31,ES,Spain,13.9628
@@ -1777,7 +1777,7 @@ date,country_code,country,price
 1990-03-31,BE,Belgium,10.4658
 1990-03-31,CA,Canada,-7.8783
 1990-03-31,CH,Switzerland,2.8595
-1990-03-31,CO,Colombia,1.7033
+1990-03-31,CO,Colombia,1.6868
 1990-03-31,DE,Germany,4.0094
 1990-03-31,DK,Denmark,-10.6231
 1990-03-31,ES,Spain,12.6713
@@ -1803,7 +1803,7 @@ date,country_code,country,price
 1990-06-30,BE,Belgium,7.761
 1990-06-30,CA,Canada,-5.2048
 1990-06-30,CH,Switzerland,5.542
-1990-06-30,CO,Colombia,-5.5305
+1990-06-30,CO,Colombia,-5.5391
 1990-06-30,DE,Germany,6.4162
 1990-06-30,DK,Denmark,-9.5544
 1990-06-30,ES,Spain,9.1928
@@ -1815,7 +1815,7 @@ date,country_code,country,price
 1990-06-30,IS,Iceland,-4.3686
 1990-06-30,IT,Italy,11.1958
 1990-06-30,JP,Japan,11.278
-1990-06-30,KR,Korea,5.6581
+1990-06-30,KR,Korea,5.6582
 1990-06-30,MY,Malaysia,-2.1608
 1990-06-30,NL,Netherlands,2.2454
 1990-06-30,NZ,New Zealand,-0.5648
@@ -1829,7 +1829,7 @@ date,country_code,country,price
 1990-09-30,BE,Belgium,6.5439
 1990-09-30,CA,Canada,-6.4789
 1990-09-30,CH,Switzerland,2.7636
-1990-09-30,CO,Colombia,-0.7632
+1990-09-30,CO,Colombia,-0.7639
 1990-09-30,DE,Germany,5.9089
 1990-09-30,DK,Denmark,-10.2584
 1990-09-30,ES,Spain,6.7055
@@ -1841,7 +1841,7 @@ date,country_code,country,price
 1990-09-30,IS,Iceland,-0.4423
 1990-09-30,IT,Italy,8.8934
 1990-09-30,JP,Japan,12.2926
-1990-09-30,KR,Korea,7.5356
+1990-09-30,KR,Korea,7.5355
 1990-09-30,MY,Malaysia,-0.8795
 1990-09-30,NL,Netherlands,-2.4537
 1990-09-30,NZ,New Zealand,0.206
@@ -1855,7 +1855,7 @@ date,country_code,country,price
 1990-12-31,BE,Belgium,3.288
 1990-12-31,CA,Canada,-11.515
 1990-12-31,CH,Switzerland,-4.9194
-1990-12-31,CO,Colombia,-3.3595
+1990-12-31,CO,Colombia,-3.3577
 1990-12-31,DE,Germany,4.2444
 1990-12-31,DK,Denmark,-9.187
 1990-12-31,ES,Spain,5.328
@@ -1881,7 +1881,7 @@ date,country_code,country,price
 1991-03-31,BE,Belgium,0.7372
 1991-03-31,CA,Canada,-6.8712
 1991-03-31,CH,Switzerland,-6.4863
-1991-03-31,CO,Colombia,-11.5496
+1991-03-31,CO,Colombia,-11.541
 1991-03-31,DE,Germany,2.7754
 1991-03-31,DK,Denmark,-3.0617
 1991-03-31,ES,Spain,4.9536
@@ -1893,7 +1893,7 @@ date,country_code,country,price
 1991-03-31,IS,Iceland,4.0061
 1991-03-31,IT,Italy,10.5827
 1991-03-31,JP,Japan,5.6996
-1991-03-31,KR,Korea,7.074
+1991-03-31,KR,Korea,7.0741
 1991-03-31,MY,Malaysia,15.1968
 1991-03-31,NL,Netherlands,-2.3284
 1991-03-31,NZ,New Zealand,-5.4237
@@ -1907,7 +1907,7 @@ date,country_code,country,price
 1991-06-30,BE,Belgium,-0.0756
 1991-06-30,CA,Canada,3.5763
 1991-06-30,CH,Switzerland,-6.1405
-1991-06-30,CO,Colombia,-2.7532
+1991-06-30,CO,Colombia,-2.7719
 1991-06-30,DE,Germany,1.7517
 1991-06-30,DK,Denmark,-2.5384
 1991-06-30,ES,Spain,7.438
@@ -1919,7 +1919,7 @@ date,country_code,country,price
 1991-06-30,IS,Iceland,5.8198
 1991-06-30,IT,Italy,9.9826
 1991-06-30,JP,Japan,2.2731
-1991-06-30,KR,Korea,4.1733
+1991-06-30,KR,Korea,4.1732
 1991-06-30,MY,Malaysia,23.4974
 1991-06-30,NL,Netherlands,-2.7535
 1991-06-30,NZ,New Zealand,-5.8215
@@ -1933,7 +1933,7 @@ date,country_code,country,price
 1991-09-30,BE,Belgium,1.2596
 1991-09-30,CA,Canada,-2.4047
 1991-09-30,CH,Switzerland,-0.9419
-1991-09-30,CO,Colombia,-10.0328
+1991-09-30,CO,Colombia,-10.0436
 1991-09-30,DE,Germany,0.0777
 1991-09-30,DK,Denmark,-0.0754
 1991-09-30,ES,Spain,7.9813
@@ -1959,7 +1959,7 @@ date,country_code,country,price
 1991-12-31,BE,Belgium,2.0936
 1991-12-31,CA,Canada,-0.399
 1991-12-31,CH,Switzerland,-0.3534
-1991-12-31,CO,Colombia,-5.7601
+1991-12-31,CO,Colombia,-5.7733
 1991-12-31,DE,Germany,-0.287
 1991-12-31,DK,Denmark,1.4285
 1991-12-31,ES,Spain,11.1406
@@ -1985,7 +1985,7 @@ date,country_code,country,price
 1992-03-31,BE,Belgium,3.1289
 1992-03-31,CA,Canada,-1.0235
 1992-03-31,CH,Switzerland,-0.4837
-1992-03-31,CO,Colombia,-4.1225
+1992-03-31,CO,Colombia,-4.1205
 1992-03-31,DE,Germany,-0.3672
 1992-03-31,DK,Denmark,-1.4751
 1992-03-31,ES,Spain,-0.4783
@@ -1997,7 +1997,7 @@ date,country_code,country,price
 1992-03-31,IS,Iceland,0.1027
 1992-03-31,IT,Italy,8.516
 1992-03-31,JP,Japan,-4.3052
-1992-03-31,KR,Korea,-9.5784
+1992-03-31,KR,Korea,-9.5785
 1992-03-31,MY,Malaysia,12.0135
 1992-03-31,NL,Netherlands,5.893
 1992-03-31,NZ,New Zealand,-2.0001
@@ -2012,7 +2012,7 @@ date,country_code,country,price
 1992-06-30,BE,Belgium,6.926
 1992-06-30,CA,Canada,-3.4728
 1992-06-30,CH,Switzerland,-2.6289
-1992-06-30,CO,Colombia,-7.7202
+1992-06-30,CO,Colombia,-7.7141
 1992-06-30,DE,Germany,-1.057
 1992-06-30,DK,Denmark,-2.7273
 1992-06-30,ES,Spain,-6.329
@@ -2024,7 +2024,7 @@ date,country_code,country,price
 1992-06-30,IS,Iceland,-2.0209
 1992-06-30,IT,Italy,9.1478
 1992-06-30,JP,Japan,-5.6867
-1992-06-30,KR,Korea,-14.2149
+1992-06-30,KR,Korea,-14.2148
 1992-06-30,MY,Malaysia,7.3175
 1992-06-30,NL,Netherlands,0.8645
 1992-06-30,NZ,New Zealand,0.3033
@@ -2039,7 +2039,7 @@ date,country_code,country,price
 1992-09-30,BE,Belgium,3.8758
 1992-09-30,CA,Canada,2.7026
 1992-09-30,CH,Switzerland,-8.9266
-1992-09-30,CO,Colombia,-4.7252
+1992-09-30,CO,Colombia,-4.7258
 1992-09-30,DE,Germany,0.3268
 1992-09-30,DK,Denmark,-3.8853
 1992-09-30,ES,Spain,-8.0462
@@ -2051,7 +2051,7 @@ date,country_code,country,price
 1992-09-30,IS,Iceland,0.4868
 1992-09-30,IT,Italy,10.1104
 1992-09-30,JP,Japan,-6.3415
-1992-09-30,KR,Korea,-13.7908
+1992-09-30,KR,Korea,-13.7907
 1992-09-30,MY,Malaysia,5.2371
 1992-09-30,NL,Netherlands,7.618
 1992-09-30,NZ,New Zealand,0.0978
@@ -2066,7 +2066,7 @@ date,country_code,country,price
 1992-12-31,BE,Belgium,2.7223
 1992-12-31,CA,Canada,3.056
 1992-12-31,CH,Switzerland,-6.3524
-1992-12-31,CO,Colombia,-7.2132
+1992-12-31,CO,Colombia,-7.2553
 1992-12-31,DE,Germany,1.2827
 1992-12-31,DK,Denmark,-6.5018
 1992-12-31,ES,Spain,-12.0025
@@ -2093,7 +2093,7 @@ date,country_code,country,price
 1993-03-31,BE,Belgium,1.2731
 1993-03-31,CA,Canada,1.9326
 1993-03-31,CH,Switzerland,-6.1737
-1993-03-31,CO,Colombia,-3.6076
+1993-03-31,CO,Colombia,-3.2052
 1993-03-31,DE,Germany,0.0639
 1993-03-31,DK,Denmark,-6.8623
 1993-03-31,ES,Spain,-7.7485
@@ -2122,7 +2122,7 @@ date,country_code,country,price
 1993-06-30,BE,Belgium,1.8486
 1993-06-30,CA,Canada,1.4751
 1993-06-30,CH,Switzerland,-3.4635
-1993-06-30,CO,Colombia,-1.1493
+1993-06-30,CO,Colombia,-1.188
 1993-06-30,DE,Germany,-0.283
 1993-06-30,DK,Denmark,-7.2421
 1993-06-30,ES,Spain,-4.5972
@@ -2151,7 +2151,7 @@ date,country_code,country,price
 1993-09-30,BE,Belgium,1.6645
 1993-09-30,CA,Canada,-0.9575
 1993-09-30,CH,Switzerland,-3.5298
-1993-09-30,CO,Colombia,3.5932
+1993-09-30,CO,Colombia,3.6135
 1993-09-30,DE,Germany,-0.5946
 1993-09-30,DK,Denmark,-1.1723
 1993-09-30,ES,Spain,-3.5038
@@ -2180,7 +2180,7 @@ date,country_code,country,price
 1993-12-31,BE,Belgium,5.1342
 1993-12-31,CA,Canada,-1.9265
 1993-12-31,CH,Switzerland,-3.279
-1993-12-31,CO,Colombia,5.9794
+1993-12-31,CO,Colombia,6.0924
 1993-12-31,DE,Germany,0.0549
 1993-12-31,DK,Denmark,7.0684
 1993-12-31,ES,Spain,-3.0484
@@ -2193,7 +2193,7 @@ date,country_code,country,price
 1993-12-31,IS,Iceland,-7.3031
 1993-12-31,IT,Italy,-2.6426
 1993-12-31,JP,Japan,-4.6768
-1993-12-31,KR,Korea,-8.309
+1993-12-31,KR,Korea,-8.3089
 1993-12-31,MY,Malaysia,0.9759
 1993-12-31,NL,Netherlands,6.4069
 1993-12-31,NO,Norway,6.0482
@@ -2209,7 +2209,7 @@ date,country_code,country,price
 1994-03-31,BE,Belgium,4.9508
 1994-03-31,CA,Canada,2.8869
 1994-03-31,CH,Switzerland,-0.4566
-1994-03-31,CO,Colombia,9.1019
+1994-03-31,CO,Colombia,8.6795
 1994-03-31,DE,Germany,0.8503
 1994-03-31,DK,Denmark,14.3217
 1994-03-31,ES,Spain,-3.3485
@@ -2222,7 +2222,7 @@ date,country_code,country,price
 1994-03-31,IS,Iceland,-3.0592
 1994-03-31,IT,Italy,-4.2103
 1994-03-31,JP,Japan,-4.0872
-1994-03-31,KR,Korea,-8.8452
+1994-03-31,KR,Korea,-8.8453
 1994-03-31,MY,Malaysia,2.1977
 1994-03-31,NL,Netherlands,8.1249
 1994-03-31,NO,Norway,14.2623
@@ -2238,7 +2238,7 @@ date,country_code,country,price
 1994-06-30,BE,Belgium,3.4628
 1994-06-30,CA,Canada,2.588
 1994-06-30,CH,Switzerland,-2.8909
-1994-06-30,CO,Colombia,5.5765
+1994-06-30,CO,Colombia,5.5758
 1994-06-30,DE,Germany,1.3383
 1994-06-30,DK,Denmark,14.9983
 1994-06-30,ES,Spain,-4.3261
@@ -2267,7 +2267,7 @@ date,country_code,country,price
 1994-09-30,BE,Belgium,5.2437
 1994-09-30,CA,Canada,3.0873
 1994-09-30,CH,Switzerland,-0.6854
-1994-09-30,CO,Colombia,7.6056
+1994-09-30,CO,Colombia,7.6032
 1994-09-30,DE,Germany,1.4238
 1994-09-30,DK,Denmark,8.074
 1994-09-30,ES,Spain,-3.7806
@@ -2280,7 +2280,7 @@ date,country_code,country,price
 1994-09-30,IS,Iceland,-1.2129
 1994-09-30,IT,Italy,-5.4332
 1994-09-30,JP,Japan,-2.1166
-1994-09-30,KR,Korea,-7.3901
+1994-09-30,KR,Korea,-7.3902
 1994-09-30,MY,Malaysia,4.1954
 1994-09-30,NL,Netherlands,8.272
 1994-09-30,NO,Norway,12.0929
@@ -2296,7 +2296,7 @@ date,country_code,country,price
 1994-12-31,BE,Belgium,2.1949
 1994-12-31,CA,Canada,3.2482
 1994-12-31,CH,Switzerland,-1.1141
-1994-12-31,CO,Colombia,9.9692
+1994-12-31,CO,Colombia,10.0584
 1994-12-31,DE,Germany,0.7086
 1994-12-31,DK,Denmark,3.5894
 1994-12-31,ES,Spain,-3.8792
@@ -2325,7 +2325,7 @@ date,country_code,country,price
 1995-03-31,BE,Belgium,3.1031
 1995-03-31,CA,Canada,-5.3318
 1995-03-31,CH,Switzerland,-3.1744
-1995-03-31,CO,Colombia,5.3122
+1995-03-31,CO,Colombia,5.3477
 1995-03-31,DE,Germany,0.2469
 1995-03-31,DK,Denmark,0.0303
 1995-03-31,ES,Spain,-1.8143
@@ -2339,7 +2339,7 @@ date,country_code,country,price
 1995-03-31,IS,Iceland,-5.9706
 1995-03-31,IT,Italy,-5.3965
 1995-03-31,JP,Japan,-1.7505
-1995-03-31,KR,Korea,-4.7647
+1995-03-31,KR,Korea,-4.7646
 1995-03-31,MY,Malaysia,11.5571
 1995-03-31,NL,Netherlands,2.858
 1995-03-31,NO,Norway,4.5553
@@ -2355,7 +2355,7 @@ date,country_code,country,price
 1995-06-30,BE,Belgium,2.5321
 1995-06-30,CA,Canada,-8.0307
 1995-06-30,CH,Switzerland,-2.0284
-1995-06-30,CO,Colombia,10.4339
+1995-06-30,CO,Colombia,10.3191
 1995-06-30,DE,Germany,-0.4135
 1995-06-30,DK,Denmark,3.6574
 1995-06-30,ES,Spain,-1.2467
@@ -2369,7 +2369,7 @@ date,country_code,country,price
 1995-06-30,IS,Iceland,-5.7762
 1995-06-30,IT,Italy,-4.4127
 1995-06-30,JP,Japan,-1.4209
-1995-06-30,KR,Korea,-4.6668
+1995-06-30,KR,Korea,-4.6669
 1995-06-30,MY,Malaysia,15.8414
 1995-06-30,NL,Netherlands,3.1253
 1995-06-30,NO,Norway,5.6064
@@ -2385,7 +2385,7 @@ date,country_code,country,price
 1995-09-30,BE,Belgium,2.8985
 1995-09-30,CA,Canada,-5.3234
 1995-09-30,CH,Switzerland,-2.0344
-1995-09-30,CO,Colombia,6.6914
+1995-09-30,CO,Colombia,6.6202
 1995-09-30,DE,Germany,-1.3916
 1995-09-30,DK,Denmark,8.2249
 1995-09-30,ES,Spain,-1.127
@@ -2415,7 +2415,7 @@ date,country_code,country,price
 1995-12-31,BE,Belgium,3.4884
 1995-12-31,CA,Canada,-6.0351
 1995-12-31,CH,Switzerland,-2.749
-1995-12-31,CO,Colombia,4.4248
+1995-12-31,CO,Colombia,4.259
 1995-12-31,DE,Germany,-1.4187
 1995-12-31,DK,Denmark,9.7433
 1995-12-31,ES,Spain,-0.4768
@@ -2445,7 +2445,7 @@ date,country_code,country,price
 1996-03-31,BE,Belgium,-0.0185
 1996-03-31,CA,Canada,-4.0407
 1996-03-31,CH,Switzerland,-3.5837
-1996-03-31,CO,Colombia,4.6737
+1996-03-31,CO,Colombia,4.5414
 1996-03-31,DE,Germany,-1.9826
 1996-03-31,DK,Denmark,8.9366
 1996-03-31,ES,Spain,-1.0004
@@ -2475,7 +2475,7 @@ date,country_code,country,price
 1996-06-30,BE,Belgium,0.7283
 1996-06-30,CA,Canada,0.5898
 1996-06-30,CH,Switzerland,-3.4274
-1996-06-30,CO,Colombia,0.377
+1996-06-30,CO,Colombia,0.554
 1996-06-30,DE,Germany,-2.8079
 1996-06-30,DK,Denmark,7.6248
 1996-06-30,ES,Spain,-1.4826
@@ -2505,7 +2505,7 @@ date,country_code,country,price
 1996-09-30,BE,Belgium,-0.0263
 1996-09-30,CA,Canada,-1.7015
 1996-09-30,CH,Switzerland,-2.2694
-1996-09-30,CO,Colombia,-3.7046
+1996-09-30,CO,Colombia,-3.5731
 1996-09-30,DE,Germany,-2.7365
 1996-09-30,DK,Denmark,7.8145
 1996-09-30,ES,Spain,-2.1211
@@ -2535,7 +2535,7 @@ date,country_code,country,price
 1996-12-31,BE,Belgium,-0.2775
 1996-12-31,CA,Canada,-1.8469
 1996-12-31,CH,Switzerland,-3.8189
-1996-12-31,CO,Colombia,-8.0295
+1996-12-31,CO,Colombia,-8.1151
 1996-12-31,DE,Germany,-3.3176
 1996-12-31,DK,Denmark,8.9984
 1996-12-31,ES,Spain,-1.9166
@@ -2549,7 +2549,7 @@ date,country_code,country,price
 1996-12-31,IS,Iceland,2.4394
 1996-12-31,IT,Italy,0.726
 1996-12-31,JP,Japan,-2.2474
-1996-12-31,KR,Korea,-3.5317
+1996-12-31,KR,Korea,-3.5316
 1996-12-31,MY,Malaysia,6.217
 1996-12-31,NL,Netherlands,9.2279
 1996-12-31,NO,Norway,8.1443
@@ -2565,7 +2565,7 @@ date,country_code,country,price
 1997-03-31,BE,Belgium,-1.6521
 1997-03-31,CA,Canada,0.3871
 1997-03-31,CH,Switzerland,-2.4927
-1997-03-31,CO,Colombia,-8.9131
+1997-03-31,CO,Colombia,-8.8112
 1997-03-31,DE,Germany,-3.4928
 1997-03-31,DK,Denmark,10.3356
 1997-03-31,ES,Spain,-1.3544
@@ -2579,7 +2579,7 @@ date,country_code,country,price
 1997-03-31,IS,Iceland,0.3538
 1997-03-31,IT,Italy,1.8246
 1997-03-31,JP,Japan,-2.0472
-1997-03-31,KR,Korea,-1.6258
+1997-03-31,KR,Korea,-1.6259
 1997-03-31,MY,Malaysia,4.19
 1997-03-31,NL,Netherlands,9.7626
 1997-03-31,NO,Norway,7.5831
@@ -2595,7 +2595,7 @@ date,country_code,country,price
 1997-06-30,BE,Belgium,1.0174
 1997-06-30,CA,Canada,1.2527
 1997-06-30,CH,Switzerland,-3.3189
-1997-06-30,CO,Colombia,-8.2507
+1997-06-30,CO,Colombia,-8.2921
 1997-06-30,DE,Germany,-3.3843
 1997-06-30,DK,Denmark,10.59
 1997-06-30,ES,Spain,-0.3421
@@ -2625,7 +2625,7 @@ date,country_code,country,price
 1997-09-30,BE,Belgium,1.7956
 1997-09-30,CA,Canada,0.7678
 1997-09-30,CH,Switzerland,-3.1831
-1997-09-30,CO,Colombia,-6.6476
+1997-09-30,CO,Colombia,-6.7061
 1997-09-30,DE,Germany,-4.007
 1997-09-30,DK,Denmark,9.3985
 1997-09-30,ES,Spain,-0.1059
@@ -2639,7 +2639,7 @@ date,country_code,country,price
 1997-09-30,IS,Iceland,0.3386
 1997-09-30,IT,Italy,1.0489
 1997-09-30,JP,Japan,-3.2638
-1997-09-30,KR,Korea,-0.7961
+1997-09-30,KR,Korea,-0.7962
 1997-09-30,MY,Malaysia,-1.6946
 1997-09-30,NL,Netherlands,8.9535
 1997-09-30,NO,Norway,9.7267
@@ -2655,7 +2655,7 @@ date,country_code,country,price
 1997-12-31,BE,Belgium,1.8023
 1997-12-31,CA,Canada,0.7395
 1997-12-31,CH,Switzerland,-1.4673
-1997-12-31,CO,Colombia,-3.0357
+1997-12-31,CO,Colombia,-2.9888
 1997-12-31,DE,Germany,-3.5713
 1997-12-31,DK,Denmark,6.4906
 1997-12-31,ES,Spain,0.2936
@@ -2669,7 +2669,7 @@ date,country_code,country,price
 1997-12-31,IS,Iceland,-0.0535
 1997-12-31,IT,Italy,0.3383
 1997-12-31,JP,Japan,-3.2482
-1997-12-31,KR,Korea,-2.4623
+1997-12-31,KR,Korea,-2.4622
 1997-12-31,MY,Malaysia,-7.0282
 1997-12-31,NL,Netherlands,8.3294
 1997-12-31,NO,Norway,8.7193
@@ -2685,7 +2685,7 @@ date,country_code,country,price
 1998-03-31,BE,Belgium,7.5818
 1998-03-31,CA,Canada,-1.3581
 1998-03-31,CH,Switzerland,-0.7861
-1998-03-31,CO,Colombia,-2.004
+1998-03-31,CO,Colombia,-2.1231
 1998-03-31,DE,Germany,-2.7748
 1998-03-31,DK,Denmark,5.8981
 1998-03-31,ES,Spain,0.5942
@@ -2701,7 +2701,7 @@ date,country_code,country,price
 1998-03-31,IS,Iceland,3.8772
 1998-03-31,IT,Italy,-2.6383
 1998-03-31,JP,Japan,-3.2438
-1998-03-31,KR,Korea,-10.3636
+1998-03-31,KR,Korea,-10.3635
 1998-03-31,MY,Malaysia,-11.2612
 1998-03-31,NL,Netherlands,8.0626
 1998-03-31,NO,Norway,11.5313
@@ -2717,7 +2717,7 @@ date,country_code,country,price
 1998-06-30,BE,Belgium,3.2697
 1998-06-30,CA,Canada,-2.9139
 1998-06-30,CH,Switzerland,-0.9885
-1998-06-30,CO,Colombia,-5.4056
+1998-06-30,CO,Colombia,-5.4598
 1998-06-30,DE,Germany,-2.1473
 1998-06-30,DK,Denmark,7.5266
 1998-06-30,ES,Spain,1.8423
@@ -2733,7 +2733,7 @@ date,country_code,country,price
 1998-06-30,IS,Iceland,3.6653
 1998-06-30,IT,Italy,-1.7915
 1998-06-30,JP,Japan,-1.843
-1998-06-30,KR,Korea,-16.5678
+1998-06-30,KR,Korea,-16.5677
 1998-06-30,MY,Malaysia,-15.5969
 1998-06-30,NL,Netherlands,7.6657
 1998-06-30,NO,Norway,10.5568
@@ -2749,7 +2749,7 @@ date,country_code,country,price
 1998-09-30,BE,Belgium,5.508
 1998-09-30,CA,Canada,-3.0082
 1998-09-30,CH,Switzerland,-1.0325
-1998-09-30,CO,Colombia,-6.7041
+1998-09-30,CO,Colombia,-6.8171
 1998-09-30,DE,Germany,-1.3572
 1998-09-30,DK,Denmark,7.1432
 1998-09-30,ES,Spain,3.3841
@@ -2781,7 +2781,7 @@ date,country_code,country,price
 1998-12-31,BE,Belgium,5.1693
 1998-12-31,CA,Canada,-1.7534
 1998-12-31,CH,Switzerland,0.2192
-1998-12-31,CO,Colombia,-10.633
+1998-12-31,CO,Colombia,-10.6579
 1998-12-31,DE,Germany,-0.6384
 1998-12-31,DK,Denmark,7.5396
 1998-12-31,ES,Spain,5.1895
@@ -2814,7 +2814,7 @@ date,country_code,country,price
 1999-03-31,BG,Bulgaria,2.6955
 1999-03-31,CA,Canada,0.0039
 1999-03-31,CH,Switzerland,0.5558
-1999-03-31,CO,Colombia,-12.7438
+1999-03-31,CO,Colombia,-12.6919
 1999-03-31,DE,Germany,-0.2104
 1999-03-31,DK,Denmark,6.8227
 1999-03-31,ES,Spain,7.5838
@@ -2849,7 +2849,7 @@ date,country_code,country,price
 1999-06-30,BG,Bulgaria,0.3384
 1999-06-30,CA,Canada,2.1804
 1999-06-30,CH,Switzerland,0.8797
-1999-06-30,CO,Colombia,-10.5026
+1999-06-30,CO,Colombia,-10.47
 1999-06-30,DE,Germany,-0.7406
 1999-06-30,DK,Denmark,3.8503
 1999-06-30,ES,Spain,8.3712
@@ -2884,7 +2884,7 @@ date,country_code,country,price
 1999-09-30,BG,Bulgaria,-4.6876
 1999-09-30,CA,Canada,2.7534
 1999-09-30,CH,Switzerland,-0.5722
-1999-09-30,CO,Colombia,-12.3205
+1999-09-30,CO,Colombia,-12.2635
 1999-09-30,DE,Germany,-0.6199
 1999-09-30,DK,Denmark,3.9297
 1999-09-30,ES,Spain,8.9803
@@ -2919,7 +2919,7 @@ date,country_code,country,price
 1999-12-31,BG,Bulgaria,-4.8032
 1999-12-31,CA,Canada,2.6026
 1999-12-31,CH,Switzerland,-0.8517
-1999-12-31,CO,Colombia,-8.8077
+1999-12-31,CO,Colombia,-8.7322
 1999-12-31,DE,Germany,-0.9344
 1999-12-31,DK,Denmark,2.1997
 1999-12-31,ES,Spain,6.6226
@@ -2935,7 +2935,7 @@ date,country_code,country,price
 1999-12-31,IS,Iceland,15.9036
 1999-12-31,IT,Italy,-0.5847
 1999-12-31,JP,Japan,-2.496
-1999-12-31,KR,Korea,2.4615
+1999-12-31,KR,Korea,2.4614
 1999-12-31,LT,Lithuania,-15.3257
 1999-12-31,MY,Malaysia,0.318
 1999-12-31,NL,Netherlands,16.2167
@@ -2955,7 +2955,7 @@ date,country_code,country,price
 2000-03-31,BG,Bulgaria,-8.5791
 2000-03-31,CA,Canada,2.3021
 2000-03-31,CH,Switzerland,-1.834
-2000-03-31,CO,Colombia,-8.4845
+2000-03-31,CO,Colombia,-8.5204
 2000-03-31,DE,Germany,-1.0463
 2000-03-31,DK,Denmark,1.956
 2000-03-31,ES,Spain,6.6347
@@ -2991,7 +2991,7 @@ date,country_code,country,price
 2000-06-30,BG,Bulgaria,-11.7801
 2000-06-30,CA,Canada,0.5701
 2000-06-30,CH,Switzerland,-1.9275
-2000-06-30,CO,Colombia,-7.7101
+2000-06-30,CO,Colombia,-7.5366
 2000-06-30,DE,Germany,-0.4312
 2000-06-30,DK,Denmark,3.1014
 2000-06-30,ES,Spain,5.8183
@@ -3027,7 +3027,7 @@ date,country_code,country,price
 2000-09-30,BG,Bulgaria,-7.6074
 2000-09-30,CA,Canada,0.9739
 2000-09-30,CH,Switzerland,-0.985
-2000-09-30,CO,Colombia,-6.7619
+2000-09-30,CO,Colombia,-6.7564
 2000-09-30,DE,Germany,-0.7638
 2000-09-30,DK,Denmark,3.9958
 2000-09-30,ES,Spain,3.9625
@@ -3043,7 +3043,7 @@ date,country_code,country,price
 2000-09-30,IS,Iceland,9.0836
 2000-09-30,IT,Italy,1.5856
 2000-09-30,JP,Japan,-3.272
-2000-09-30,KR,Korea,-1.5803
+2000-09-30,KR,Korea,-1.5804
 2000-09-30,LT,Lithuania,-10.1035
 2000-09-30,MY,Malaysia,4.7245
 2000-09-30,NL,Netherlands,14.7816
@@ -3063,7 +3063,7 @@ date,country_code,country,price
 2000-12-31,BG,Bulgaria,-12.0578
 2000-12-31,CA,Canada,0.2361
 2000-12-31,CH,Switzerland,-2.9709
-2000-12-31,CO,Colombia,-9.8509
+2000-12-31,CO,Colombia,-9.8824
 2000-12-31,DE,Germany,-1.1714
 2000-12-31,DK,Denmark,4.8114
 2000-12-31,ES,Spain,3.5814
@@ -3099,7 +3099,7 @@ date,country_code,country,price
 2001-03-31,BG,Bulgaria,-7.0118
 2001-03-31,CA,Canada,-0.2359
 2001-03-31,CH,Switzerland,-0.7227
-2001-03-31,CO,Colombia,-3.0336
+2001-03-31,CO,Colombia,-3.0579
 2001-03-31,DE,Germany,-1.474
 2001-03-31,DK,Denmark,5.4597
 2001-03-31,ES,Spain,4.677
@@ -3115,9 +3115,9 @@ date,country_code,country,price
 2001-03-31,IS,Iceland,4.1445
 2001-03-31,IT,Italy,1.6581
 2001-03-31,JP,Japan,-3.7024
-2001-03-31,KR,Korea,-3.5619
+2001-03-31,KR,Korea,-3.5618
 2001-03-31,LT,Lithuania,6.7492
-2001-03-31,MK,North Macedonia,14.4359
+2001-03-31,MK,North Macedonia,14.4561
 2001-03-31,MY,Malaysia,1.2437
 2001-03-31,NL,Netherlands,9.3845
 2001-03-31,NO,Norway,3.5717
@@ -3137,7 +3137,7 @@ date,country_code,country,price
 2001-06-30,BG,Bulgaria,-9.298
 2001-06-30,CA,Canada,1.2536
 2001-06-30,CH,Switzerland,-1.3792
-2001-06-30,CO,Colombia,-5.202
+2001-06-30,CO,Colombia,-5.423
 2001-06-30,DE,Germany,-2.3751
 2001-06-30,DK,Denmark,3.8502
 2001-06-30,ES,Spain,4.9747
@@ -3155,7 +3155,7 @@ date,country_code,country,price
 2001-06-30,JP,Japan,-3.5764
 2001-06-30,KR,Korea,-3.2954
 2001-06-30,LT,Lithuania,0.9998
-2001-06-30,MK,North Macedonia,9.7171
+2001-06-30,MK,North Macedonia,9.7544
 2001-06-30,MY,Malaysia,-0.8287
 2001-06-30,NL,Netherlands,7.5445
 2001-06-30,NO,Norway,0.8232
@@ -3175,7 +3175,7 @@ date,country_code,country,price
 2001-09-30,BG,Bulgaria,-5.8967
 2001-09-30,CA,Canada,2.6125
 2001-09-30,CH,Switzerland,-1.5212
-2001-09-30,CO,Colombia,-3.7903
+2001-09-30,CO,Colombia,-3.8143
 2001-09-30,DE,Germany,-1.9796
 2001-09-30,DK,Denmark,2.8595
 2001-09-30,ES,Spain,6.3308
@@ -3193,7 +3193,7 @@ date,country_code,country,price
 2001-09-30,JP,Japan,-3.7611
 2001-09-30,KR,Korea,1.2898
 2001-09-30,LT,Lithuania,16.9796
-2001-09-30,MK,North Macedonia,1.4815
+2001-09-30,MK,North Macedonia,1.4663
 2001-09-30,MY,Malaysia,-0.336
 2001-09-30,NL,Netherlands,5.83
 2001-09-30,NO,Norway,5.3171
@@ -3213,7 +3213,7 @@ date,country_code,country,price
 2001-12-31,BG,Bulgaria,-4.0139
 2001-12-31,CA,Canada,4.5483
 2001-12-31,CH,Switzerland,2.629
-2001-12-31,CO,Colombia,2.0201
+2001-12-31,CO,Colombia,2.0163
 2001-12-31,DE,Germany,-2.084
 2001-12-31,DK,Denmark,1.5219
 2001-12-31,ES,Spain,8.1583
@@ -3252,7 +3252,7 @@ date,country_code,country,price
 2002-03-31,BR,Brazil,-6.1759
 2002-03-31,CA,Canada,8.9186
 2002-03-31,CH,Switzerland,0.5866
-2002-03-31,CO,Colombia,-7.7674
+2002-03-31,CO,Colombia,-7.5695
 2002-03-31,DE,Germany,-2.444
 2002-03-31,DK,Denmark,0.6788
 2002-03-31,ES,Spain,10.3552
@@ -3270,7 +3270,7 @@ date,country_code,country,price
 2002-03-31,JP,Japan,-3.6395
 2002-03-31,KR,Korea,12.3312
 2002-03-31,LT,Lithuania,-2.5099
-2002-03-31,MK,North Macedonia,-2.0994
+2002-03-31,MK,North Macedonia,-2.1134
 2002-03-31,MY,Malaysia,0.3111
 2002-03-31,NL,Netherlands,3.7244
 2002-03-31,NO,Norway,6.361
@@ -3292,7 +3292,7 @@ date,country_code,country,price
 2002-06-30,BR,Brazil,-5.9156
 2002-06-30,CA,Canada,8.7493
 2002-06-30,CH,Switzerland,-0.3363
-2002-06-30,CO,Colombia,-3.4768
+2002-06-30,CO,Colombia,-3.4576
 2002-06-30,DE,Germany,-1.922
 2002-06-30,DK,Denmark,1.5357
 2002-06-30,ES,Spain,12.2623
@@ -3310,7 +3310,7 @@ date,country_code,country,price
 2002-06-30,JP,Japan,-4.3254
 2002-06-30,KR,Korea,14.3647
 2002-06-30,LT,Lithuania,14.7694
-2002-06-30,MK,North Macedonia,7.071
+2002-06-30,MK,North Macedonia,7.0854
 2002-06-30,MY,Malaysia,0.6861
 2002-06-30,NL,Netherlands,3.1662
 2002-06-30,NO,Norway,6.1685
@@ -3332,7 +3332,7 @@ date,country_code,country,price
 2002-09-30,BR,Brazil,-4.9102
 2002-09-30,CA,Canada,6.5016
 2002-09-30,CH,Switzerland,0.5666
-2002-09-30,CO,Colombia,-4.1323
+2002-09-30,CO,Colombia,-4.1308
 2002-09-30,DE,Germany,-2.0325
 2002-09-30,DK,Denmark,0.9011
 2002-09-30,ES,Spain,13.5637
@@ -3350,7 +3350,7 @@ date,country_code,country,price
 2002-09-30,JP,Japan,-4.5674
 2002-09-30,KR,Korea,14.0802
 2002-09-30,LT,Lithuania,18.1911
-2002-09-30,MK,North Macedonia,17.0566
+2002-09-30,MK,North Macedonia,17.104
 2002-09-30,MY,Malaysia,1.017
 2002-09-30,NL,Netherlands,2.6902
 2002-09-30,NO,Norway,1.7111
@@ -3372,7 +3372,7 @@ date,country_code,country,price
 2002-12-31,BR,Brazil,-6.0554
 2002-12-31,CA,Canada,6.9388
 2002-12-31,CH,Switzerland,-1.482
-2002-12-31,CO,Colombia,-8.9377
+2002-12-31,CO,Colombia,-9.0473
 2002-12-31,DE,Germany,-2.0194
 2002-12-31,DK,Denmark,1.4711
 2002-12-31,ES,Spain,12.8736
@@ -3390,7 +3390,7 @@ date,country_code,country,price
 2002-12-31,JP,Japan,-5.153
 2002-12-31,KR,Korea,13.2609
 2002-12-31,LT,Lithuania,0.1275
-2002-12-31,MK,North Macedonia,11.4431
+2002-12-31,MK,North Macedonia,11.4432
 2002-12-31,MY,Malaysia,2.9814
 2002-12-31,NL,Netherlands,1.9263
 2002-12-31,NO,Norway,0.509
@@ -3413,7 +3413,7 @@ date,country_code,country,price
 2003-03-31,CA,Canada,3.9591
 2003-03-31,CH,Switzerland,-2.0082
 2003-03-31,CL,Chile,3.6557
-2003-03-31,CO,Colombia,-6.9466
+2003-03-31,CO,Colombia,-7.2466
 2003-03-31,CY,Cyprus,-0.2156
 2003-03-31,DE,Germany,-2.1565
 2003-03-31,DK,Denmark,-0.3897
@@ -3431,9 +3431,9 @@ date,country_code,country,price
 2003-03-31,IS,Iceland,7.4984
 2003-03-31,IT,Italy,3.6404
 2003-03-31,JP,Japan,-5.6329
-2003-03-31,KR,Korea,6.9144
+2003-03-31,KR,Korea,6.9145
 2003-03-31,LT,Lithuania,41.7332
-2003-03-31,MK,North Macedonia,12.1328
+2003-03-31,MK,North Macedonia,12.1488
 2003-03-31,MY,Malaysia,3.3945
 2003-03-31,NL,Netherlands,1.7874
 2003-03-31,NO,Norway,-2.7292
@@ -3456,7 +3456,7 @@ date,country_code,country,price
 2003-06-30,CA,Canada,5.0332
 2003-06-30,CH,Switzerland,2.028
 2003-06-30,CL,Chile,0.9561
-2003-06-30,CO,Colombia,-6.5815
+2003-06-30,CO,Colombia,-6.5621
 2003-06-30,CY,Cyprus,1.4686
 2003-06-30,DE,Germany,-2.1363
 2003-06-30,DK,Denmark,0.3926
@@ -3476,7 +3476,7 @@ date,country_code,country,price
 2003-06-30,JP,Japan,-5.9368
 2003-06-30,KR,Korea,6.6408
 2003-06-30,LT,Lithuania,20.2557
-2003-06-30,MK,North Macedonia,5.0637
+2003-06-30,MK,North Macedonia,5.0361
 2003-06-30,MY,Malaysia,1.9819
 2003-06-30,NL,Netherlands,1.6885
 2003-06-30,NO,Norway,-3.1691
@@ -3499,7 +3499,7 @@ date,country_code,country,price
 2003-09-30,CA,Canada,8.9039
 2003-09-30,CH,Switzerland,2.4667
 2003-09-30,CL,Chile,0.8093
-2003-09-30,CO,Colombia,-5.5136
+2003-09-30,CO,Colombia,-5.689
 2003-09-30,CY,Cyprus,-0.7769
 2003-09-30,DE,Germany,-2.5354
 2003-09-30,DK,Denmark,1.6976
@@ -3517,9 +3517,9 @@ date,country_code,country,price
 2003-09-30,IS,Iceland,11.7867
 2003-09-30,IT,Italy,3.4985
 2003-09-30,JP,Japan,-6.2496
-2003-09-30,KR,Korea,4.9997
+2003-09-30,KR,Korea,4.9998
 2003-09-30,LT,Lithuania,11.1194
-2003-09-30,MK,North Macedonia,-5.0329
+2003-09-30,MK,North Macedonia,-5.0695
 2003-09-30,MY,Malaysia,3.7782
 2003-09-30,NL,Netherlands,0.8224
 2003-09-30,NO,Norway,0.0754
@@ -3542,7 +3542,7 @@ date,country_code,country,price
 2003-12-31,CA,Canada,9.0134
 2003-12-31,CH,Switzerland,2.6963
 2003-12-31,CL,Chile,3.5367
-2003-12-31,CO,Colombia,-0.1142
+2003-12-31,CO,Colombia,-0.0865
 2003-12-31,CY,Cyprus,0.3748
 2003-12-31,DE,Germany,-2.8148
 2003-12-31,DK,Denmark,2.5351
@@ -3560,7 +3560,7 @@ date,country_code,country,price
 2003-12-31,IS,Iceland,9.583
 2003-12-31,IT,Italy,3.5883
 2003-12-31,JP,Japan,-6.0939
-2003-12-31,KR,Korea,2.9745
+2003-12-31,KR,Korea,2.9744
 2003-12-31,LT,Lithuania,20.7279
 2003-12-31,MK,North Macedonia,3.9796
 2003-12-31,MY,Malaysia,2.4454
@@ -3585,7 +3585,7 @@ date,country_code,country,price
 2004-03-31,CA,Canada,9.424
 2004-03-31,CH,Switzerland,5.0568
 2004-03-31,CL,Chile,5.0669
-2004-03-31,CO,Colombia,2.3601
+2004-03-31,CO,Colombia,2.4359
 2004-03-31,CY,Cyprus,17.6055
 2004-03-31,DE,Germany,-2.9635
 2004-03-31,DK,Denmark,6.7966
@@ -3628,7 +3628,7 @@ date,country_code,country,price
 2004-06-30,CA,Canada,9.4187
 2004-06-30,CH,Switzerland,2.6691
 2004-06-30,CL,Chile,5.8759
-2004-06-30,CO,Colombia,2.094
+2004-06-30,CO,Colombia,2.03
 2004-06-30,CY,Cyprus,20.651
 2004-06-30,DE,Germany,-2.9667
 2004-06-30,DK,Denmark,8.9009
@@ -3671,7 +3671,7 @@ date,country_code,country,price
 2004-09-30,CA,Canada,4.8368
 2004-09-30,CH,Switzerland,3.7236
 2004-09-30,CL,Chile,6.3204
-2004-09-30,CO,Colombia,3.3104
+2004-09-30,CO,Colombia,3.5177
 2004-09-30,CY,Cyprus,20.9762
 2004-09-30,DE,Germany,-2.8025
 2004-09-30,DK,Denmark,10.5518
@@ -3689,9 +3689,9 @@ date,country_code,country,price
 2004-09-30,IS,Iceland,5.3855
 2004-09-30,IT,Italy,4.1077
 2004-09-30,JP,Japan,-5.965
-2004-09-30,KR,Korea,-4.38
+2004-09-30,KR,Korea,-4.3801
 2004-09-30,LT,Lithuania,24.4979
-2004-09-30,MK,North Macedonia,3.609
+2004-09-30,MK,North Macedonia,3.6227
 2004-09-30,MY,Malaysia,1.0073
 2004-09-30,NL,Netherlands,3.4278
 2004-09-30,NO,Norway,9.4443
@@ -3714,7 +3714,7 @@ date,country_code,country,price
 2004-12-31,CA,Canada,5.4575
 2004-12-31,CH,Switzerland,3.6872
 2004-12-31,CL,Chile,5.9803
-2004-12-31,CO,Colombia,5.1527
+2004-12-31,CO,Colombia,5.1951
 2004-12-31,CY,Cyprus,22.865
 2004-12-31,DE,Germany,-2.7679
 2004-12-31,DK,Denmark,12.4321
@@ -3732,9 +3732,9 @@ date,country_code,country,price
 2004-12-31,IS,Iceland,9.3179
 2004-12-31,IT,Italy,5.314
 2004-12-31,JP,Japan,-6.2041
-2004-12-31,KR,Korea,-5.4945
+2004-12-31,KR,Korea,-5.4944
 2004-12-31,LT,Lithuania,27.6907
-2004-12-31,MK,North Macedonia,-0.0767
+2004-12-31,MK,North Macedonia,-0.0641
 2004-12-31,MY,Malaysia,0.3342
 2004-12-31,NL,Netherlands,2.6599
 2004-12-31,NO,Norway,9.2523
@@ -3751,13 +3751,13 @@ date,country_code,country,price
 2004-12-31,ZA,South Africa,30.963
 2005-03-31,AT,Austria,5.5163
 2005-03-31,AU,Australia,-1.732
-2005-03-31,BE,Belgium,8.6115
+2005-03-31,BE,Belgium,8.6182
 2005-03-31,BG,Bulgaria,49.1884
 2005-03-31,BR,Brazil,2.1893
 2005-03-31,CA,Canada,7.6597
 2005-03-31,CH,Switzerland,3.3252
 2005-03-31,CL,Chile,3.0416
-2005-03-31,CO,Colombia,4.4905
+2005-03-31,CO,Colombia,4.661
 2005-03-31,CY,Cyprus,8.8958
 2005-03-31,DE,Germany,-1.9395
 2005-03-31,DK,Denmark,13.9975
@@ -3775,7 +3775,7 @@ date,country_code,country,price
 2005-03-31,IS,Iceland,18.8817
 2005-03-31,IT,Italy,6.2848
 2005-03-31,JP,Japan,-5.4417
-2005-03-31,KR,Korea,-4.8934
+2005-03-31,KR,Korea,-4.8933
 2005-03-31,LT,Lithuania,40.6384
 2005-03-31,MK,North Macedonia,-2.0023
 2005-03-31,MY,Malaysia,-0.5621
@@ -3794,13 +3794,13 @@ date,country_code,country,price
 2005-03-31,ZA,South Africa,29.8352
 2005-06-30,AT,Austria,1.6982
 2005-06-30,AU,Australia,-0.1945
-2005-06-30,BE,Belgium,10.382
+2005-06-30,BE,Belgium,10.3775
 2005-06-30,BG,Bulgaria,37.5082
 2005-06-30,BR,Brazil,0.9761
 2005-06-30,CA,Canada,5.77
 2005-06-30,CH,Switzerland,3.2573
 2005-06-30,CL,Chile,4.3515
-2005-06-30,CO,Colombia,4.1959
+2005-06-30,CO,Colombia,4.0608
 2005-06-30,CY,Cyprus,8.0751
 2005-06-30,DE,Germany,-2.5143
 2005-06-30,DK,Denmark,14.4058
@@ -3820,7 +3820,7 @@ date,country_code,country,price
 2005-06-30,JP,Japan,-4.949
 2005-06-30,KR,Korea,-3.3995
 2005-06-30,LT,Lithuania,38.9531
-2005-06-30,MK,North Macedonia,2.3544
+2005-06-30,MK,North Macedonia,2.3805
 2005-06-30,MY,Malaysia,0.3605
 2005-06-30,NL,Netherlands,2.2578
 2005-06-30,NO,Norway,6.8642
@@ -3837,13 +3837,13 @@ date,country_code,country,price
 2005-06-30,ZA,South Africa,26.7793
 2005-09-30,AT,Austria,1.4142
 2005-09-30,AU,Australia,-0.9081
-2005-09-30,BE,Belgium,9.6809
+2005-09-30,BE,Belgium,9.6787
 2005-09-30,BG,Bulgaria,26.0138
 2005-09-30,BR,Brazil,2.122
 2005-09-30,CA,Canada,9.4474
 2005-09-30,CH,Switzerland,2.844
 2005-09-30,CL,Chile,3.4185
-2005-09-30,CO,Colombia,4.9564
+2005-09-30,CO,Colombia,4.7185
 2005-09-30,CY,Cyprus,5.9923
 2005-09-30,DE,Germany,-2.8395
 2005-09-30,DK,Denmark,18.8237
@@ -3863,7 +3863,7 @@ date,country_code,country,price
 2005-09-30,JP,Japan,-4.4193
 2005-09-30,KR,Korea,-0.1857
 2005-09-30,LT,Lithuania,37.5005
-2005-09-30,MK,North Macedonia,-2.4335
+2005-09-30,MK,North Macedonia,-2.4208
 2005-09-30,MY,Malaysia,-0.6957
 2005-09-30,NL,Netherlands,2.0755
 2005-09-30,NO,Norway,7.3244
@@ -3880,13 +3880,13 @@ date,country_code,country,price
 2005-09-30,ZA,South Africa,22.9731
 2005-12-31,AT,Austria,2.1491
 2005-12-31,AU,Australia,-0.428
-2005-12-31,BE,Belgium,10.0285
+2005-12-31,BE,Belgium,10.0288
 2005-12-31,BG,Bulgaria,14.0682
 2005-12-31,BR,Brazil,2.4064
 2005-12-31,CA,Canada,7.21
 2005-12-31,CH,Switzerland,3.0753
 2005-12-31,CL,Chile,3.4172
-2005-12-31,CO,Colombia,0.3555
+2005-12-31,CO,Colombia,0.4407
 2005-12-31,CY,Cyprus,3.6498
 2005-12-31,DE,Germany,-2.3943
 2005-12-31,DK,Denmark,23.7096
@@ -3906,7 +3906,7 @@ date,country_code,country,price
 2005-12-31,JP,Japan,-3.5899
 2005-12-31,KR,Korea,0.9553
 2005-12-31,LT,Lithuania,59.6351
-2005-12-31,MK,North Macedonia,-2.2486
+2005-12-31,MK,North Macedonia,-2.261
 2005-12-31,MY,Malaysia,-0.6498
 2005-12-31,NL,Netherlands,2.1957
 2005-12-31,NO,Norway,6.1385
@@ -3923,13 +3923,13 @@ date,country_code,country,price
 2005-12-31,ZA,South Africa,19.113
 2006-03-31,AT,Austria,3.4244
 2006-03-31,AU,Australia,0.6085
-2006-03-31,BE,Belgium,7.6888
+2006-03-31,BE,Belgium,7.6795
 2006-03-31,BG,Bulgaria,6.5211
 2006-03-31,BR,Brazil,3.6604
 2006-03-31,CA,Canada,7.2476
 2006-03-31,CH,Switzerland,3.8274
 2006-03-31,CL,Chile,3.3975
-2006-03-31,CO,Colombia,4.007
+2006-03-31,CO,Colombia,3.7582
 2006-03-31,CY,Cyprus,8.0965
 2006-03-31,DE,Germany,-3.4333
 2006-03-31,DK,Denmark,26.7859
@@ -3950,7 +3950,7 @@ date,country_code,country,price
 2006-03-31,JP,Japan,-3.7262
 2006-03-31,KR,Korea,2.6938
 2006-03-31,LT,Lithuania,38.1614
-2006-03-31,MK,North Macedonia,-0.1577
+2006-03-31,MK,North Macedonia,-0.1578
 2006-03-31,MT,Malta,7.0852
 2006-03-31,MX,Mexico,3.6363
 2006-03-31,MY,Malaysia,-1.3373
@@ -3969,14 +3969,14 @@ date,country_code,country,price
 2006-03-31,ZA,South Africa,14.8568
 2006-06-30,AT,Austria,2.7203
 2006-06-30,AU,Australia,2.5361
-2006-06-30,BE,Belgium,8.4288
+2006-06-30,BE,Belgium,8.4357
 2006-06-30,BG,Bulgaria,3.4817
 2006-06-30,BR,Brazil,6.0132
 2006-06-30,CA,Canada,9.2447
 2006-06-30,CH,Switzerland,4.8628
 2006-06-30,CL,Chile,2.4758
 2006-06-30,CN,China,3.1256
-2006-06-30,CO,Colombia,7.7571
+2006-06-30,CO,Colombia,7.8717
 2006-06-30,CY,Cyprus,11.1081
 2006-06-30,DE,Germany,-1.7214
 2006-06-30,DK,Denmark,27.8095
@@ -3997,7 +3997,7 @@ date,country_code,country,price
 2006-06-30,JP,Japan,-3.4201
 2006-06-30,KR,Korea,3.2831
 2006-06-30,LT,Lithuania,49.2082
-2006-06-30,MK,North Macedonia,-7.6369
+2006-06-30,MK,North Macedonia,-7.6364
 2006-06-30,MT,Malta,18.214
 2006-06-30,MX,Mexico,3.3601
 2006-06-30,MY,Malaysia,-2.6459
@@ -4016,14 +4016,14 @@ date,country_code,country,price
 2006-06-30,ZA,South Africa,12.7987
 2006-09-30,AT,Austria,3.5144
 2006-09-30,AU,Australia,4.6542
-2006-09-30,BE,Belgium,8.3968
+2006-09-30,BE,Belgium,8.4041
 2006-09-30,BG,Bulgaria,6.8677
 2006-09-30,BR,Brazil,7.9215
 2006-09-30,CA,Canada,11.0482
 2006-09-30,CH,Switzerland,4.2328
 2006-09-30,CL,Chile,2.6748
 2006-09-30,CN,China,3.2769
-2006-09-30,CO,Colombia,9.4771
+2006-09-30,CO,Colombia,9.5651
 2006-09-30,CY,Cyprus,11.7878
 2006-09-30,DE,Germany,0.054
 2006-09-30,DK,Denmark,21.1487
@@ -4044,7 +4044,7 @@ date,country_code,country,price
 2006-09-30,JP,Japan,-3.2098
 2006-09-30,KR,Korea,2.3008
 2006-09-30,LT,Lithuania,46.2377
-2006-09-30,MK,North Macedonia,-2.5447
+2006-09-30,MK,North Macedonia,-2.5701
 2006-09-30,MT,Malta,12.9283
 2006-09-30,MX,Mexico,2.5491
 2006-09-30,MY,Malaysia,-1.4447
@@ -4063,14 +4063,14 @@ date,country_code,country,price
 2006-09-30,ZA,South Africa,10.4094
 2006-12-31,AT,Austria,0.8946
 2006-12-31,AU,Australia,5.1577
-2006-12-31,BE,Belgium,7.0562
+2006-12-31,BE,Belgium,7.0548
 2006-12-31,BG,Bulgaria,10.6286
 2006-12-31,BR,Brazil,10.1943
 2006-12-31,CA,Canada,10.6433
 2006-12-31,CH,Switzerland,8.6503
 2006-12-31,CL,Chile,2.2843
 2006-12-31,CN,China,3.0445
-2006-12-31,CO,Colombia,9.581
+2006-12-31,CO,Colombia,9.4241
 2006-12-31,CY,Cyprus,17.9809
 2006-12-31,DE,Germany,-1.1344
 2006-12-31,DK,Denmark,12.8687
@@ -4089,9 +4089,9 @@ date,country_code,country,price
 2006-12-31,IS,Iceland,0.62
 2006-12-31,IT,Italy,3.7262
 2006-12-31,JP,Japan,-2.3831
-2006-12-31,KR,Korea,7.0013
+2006-12-31,KR,Korea,7.0012
 2006-12-31,LT,Lithuania,23.8769
-2006-12-31,MK,North Macedonia,-8.0043
+2006-12-31,MK,North Macedonia,-8.0042
 2006-12-31,MT,Malta,27.6106
 2006-12-31,MX,Mexico,2.714
 2006-12-31,MY,Malaysia,1.5794
@@ -4110,14 +4110,14 @@ date,country_code,country,price
 2006-12-31,ZA,South Africa,8.5868
 2007-03-31,AT,Austria,2.3064
 2007-03-31,AU,Australia,5.7511
-2007-03-31,BE,Belgium,7.1396
+2007-03-31,BE,Belgium,7.1473
 2007-03-31,BG,Bulgaria,16.4894
 2007-03-31,BR,Brazil,11.8668
 2007-03-31,CA,Canada,9.4431
 2007-03-31,CH,Switzerland,8.3683
 2007-03-31,CL,Chile,4.9337
 2007-03-31,CN,China,2.4798
-2007-03-31,CO,Colombia,13.1667
+2007-03-31,CO,Colombia,13.0617
 2007-03-31,CY,Cyprus,19.7624
 2007-03-31,DE,Germany,-0.8728
 2007-03-31,DK,Denmark,5.5088
@@ -4129,7 +4129,7 @@ date,country_code,country,price
 2007-03-31,GR,Greece,5.8401
 2007-03-31,HK,Hong Kong SAR,3.7276
 2007-03-31,HR,Croatia,12.4785
-2007-03-31,HU,Hungary,-2.4578
+2007-03-31,HU,Hungary,-2.4791
 2007-03-31,ID,Indonesia,-4.277
 2007-03-31,IE,Ireland,9.1283
 2007-03-31,IL,Israel,-4.6833
@@ -4139,7 +4139,7 @@ date,country_code,country,price
 2007-03-31,KR,Korea,9.7639
 2007-03-31,LT,Lithuania,23.1412
 2007-03-31,LV,Latvia,38.9988
-2007-03-31,MK,North Macedonia,-1.8065
+2007-03-31,MK,North Macedonia,-1.8064
 2007-03-31,MT,Malta,28.6101
 2007-03-31,MX,Mexico,3.222
 2007-03-31,MY,Malaysia,2.1507
@@ -4159,14 +4159,14 @@ date,country_code,country,price
 2007-03-31,ZA,South Africa,8.1734
 2007-06-30,AT,Austria,3.3275
 2007-06-30,AU,Australia,6.9789
-2007-06-30,BE,Belgium,6.7494
+2007-06-30,BE,Belgium,6.7453
 2007-06-30,BG,Bulgaria,21.454
 2007-06-30,BR,Brazil,12.95
 2007-06-30,CA,Canada,8.6245
 2007-06-30,CH,Switzerland,7.9764
 2007-06-30,CL,Chile,5.443
 2007-06-30,CN,China,2.1859
-2007-06-30,CO,Colombia,9.9156
+2007-06-30,CO,Colombia,9.8396
 2007-06-30,CY,Cyprus,21.6963
 2007-06-30,DE,Germany,-2.6961
 2007-06-30,DK,Denmark,1.0161
@@ -4178,17 +4178,17 @@ date,country_code,country,price
 2007-06-30,GR,Greece,4.0938
 2007-06-30,HK,Hong Kong SAR,6.1792
 2007-06-30,HR,Croatia,14.5777
-2007-06-30,HU,Hungary,-1.4645
+2007-06-30,HU,Hungary,-1.5604
 2007-06-30,ID,Indonesia,-3.6564
 2007-06-30,IE,Ireland,5.3104
 2007-06-30,IL,Israel,-1.8389
 2007-06-30,IS,Iceland,2.8925
 2007-06-30,IT,Italy,3.3882
 2007-06-30,JP,Japan,-1.0654
-2007-06-30,KR,Korea,7.2801
+2007-06-30,KR,Korea,7.28
 2007-06-30,LT,Lithuania,26.4611
 2007-06-30,LV,Latvia,28.6427
-2007-06-30,MK,North Macedonia,1.7973
+2007-06-30,MK,North Macedonia,1.7709
 2007-06-30,MT,Malta,22.475
 2007-06-30,MX,Mexico,3.5839
 2007-06-30,MY,Malaysia,2.8791
@@ -4208,14 +4208,14 @@ date,country_code,country,price
 2007-06-30,ZA,South Africa,8.2446
 2007-09-30,AT,Austria,3.2405
 2007-09-30,AU,Australia,9.0316
-2007-09-30,BE,Belgium,5.6574
+2007-09-30,BE,Belgium,5.6534
 2007-09-30,BG,Bulgaria,17.5632
 2007-09-30,BR,Brazil,13.4868
 2007-09-30,CA,Canada,8.1734
 2007-09-30,CH,Switzerland,6.4001
 2007-09-30,CL,Chile,4.7117
 2007-09-30,CN,China,0.7457
-2007-09-30,CO,Colombia,8.264
+2007-09-30,CO,Colombia,8.5384
 2007-09-30,CY,Cyprus,22.2727
 2007-09-30,DE,Germany,-3.4853
 2007-09-30,DK,Denmark,-0.2937
@@ -4227,17 +4227,17 @@ date,country_code,country,price
 2007-09-30,GR,Greece,3.4366
 2007-09-30,HK,Hong Kong SAR,10.3953
 2007-09-30,HR,Croatia,12.9791
-2007-09-30,HU,Hungary,0.6015
+2007-09-30,HU,Hungary,0.6875
 2007-09-30,ID,Indonesia,-4.3549
 2007-09-30,IE,Ireland,-0.524
 2007-09-30,IL,Israel,-0.6057
 2007-09-30,IS,Iceland,8.474
 2007-09-30,IT,Italy,2.8969
 2007-09-30,JP,Japan,-0.5789
-2007-09-30,KR,Korea,6.7755
+2007-09-30,KR,Korea,6.7754
 2007-09-30,LT,Lithuania,21.1237
 2007-09-30,LV,Latvia,23.6984
-2007-09-30,MK,North Macedonia,-3.1587
+2007-09-30,MK,North Macedonia,-3.1589
 2007-09-30,MT,Malta,18.8245
 2007-09-30,MX,Mexico,3.9982
 2007-09-30,MY,Malaysia,3.4958
@@ -4257,14 +4257,14 @@ date,country_code,country,price
 2007-09-30,ZA,South Africa,7.7466
 2007-12-31,AT,Austria,0.8078
 2007-12-31,AU,Australia,10.0251
-2007-12-31,BE,Belgium,3.8763
+2007-12-31,BE,Belgium,3.8766
 2007-12-31,BG,Bulgaria,19.7249
 2007-12-31,BR,Brazil,14.5552
 2007-12-31,CA,Canada,7.5726
 2007-12-31,CH,Switzerland,1.8015
 2007-12-31,CL,Chile,1.8
 2007-12-31,CN,China,2.0936
-2007-12-31,CO,Colombia,9.2561
+2007-12-31,CO,Colombia,9.333
 2007-12-31,CY,Cyprus,17.9573
 2007-12-31,DE,Germany,-2.8195
 2007-12-31,DK,Denmark,-2.1183
@@ -4276,7 +4276,7 @@ date,country_code,country,price
 2007-12-31,GR,Greece,-1.1738
 2007-12-31,HK,Hong Kong SAR,17.2906
 2007-12-31,HR,Croatia,3.2444
-2007-12-31,HU,Hungary,1.4956
+2007-12-31,HU,Hungary,1.5239
 2007-12-31,ID,Indonesia,-4.6656
 2007-12-31,IE,Ireland,-3.2415
 2007-12-31,IL,Israel,-1.009
@@ -4286,7 +4286,7 @@ date,country_code,country,price
 2007-12-31,KR,Korea,1.8331
 2007-12-31,LT,Lithuania,9.132
 2007-12-31,LV,Latvia,8.3746
-2007-12-31,MK,North Macedonia,6.1932
+2007-12-31,MK,North Macedonia,6.206
 2007-12-31,MT,Malta,10.0428
 2007-12-31,MX,Mexico,3.5075
 2007-12-31,MY,Malaysia,0.6608
@@ -4306,14 +4306,14 @@ date,country_code,country,price
 2007-12-31,ZA,South Africa,3.5951
 2008-03-31,AT,Austria,-1.4028
 2008-03-31,AU,Australia,8.1912
-2008-03-31,BE,Belgium,1.4224
+2008-03-31,BE,Belgium,1.4162
 2008-03-31,BG,Bulgaria,16.0861
 2008-03-31,BR,Brazil,15.4473
 2008-03-31,CA,Canada,6.5006
 2008-03-31,CH,Switzerland,0.9792
 2008-03-31,CL,Chile,2.1761
 2008-03-31,CN,China,1.2105
-2008-03-31,CO,Colombia,9.4085
+2008-03-31,CO,Colombia,9.5037
 2008-03-31,CY,Cyprus,19.6075
 2008-03-31,DE,Germany,-0.1235
 2008-03-31,DK,Denmark,-4.6452
@@ -4325,7 +4325,7 @@ date,country_code,country,price
 2008-03-31,GR,Greece,-1.3069
 2008-03-31,HK,Hong Kong SAR,23.836
 2008-03-31,HR,Croatia,-1.6607
-2008-03-31,HU,Hungary,-0.9482
+2008-03-31,HU,Hungary,-0.9813
 2008-03-31,ID,Indonesia,-5.0132
 2008-03-31,IE,Ireland,-6.7856
 2008-03-31,IL,Israel,0.8991
@@ -4337,7 +4337,7 @@ date,country_code,country,price
 2008-03-31,LU,Luxembourg,0.4125
 2008-03-31,LV,Latvia,0.2222
 2008-03-31,MA,Morocco,-0.0771
-2008-03-31,MK,North Macedonia,1.9825
+2008-03-31,MK,North Macedonia,1.9824
 2008-03-31,MT,Malta,12.5527
 2008-03-31,MX,Mexico,2.2956
 2008-03-31,MY,Malaysia,1.7198
@@ -4358,14 +4358,14 @@ date,country_code,country,price
 2008-03-31,ZA,South Africa,-3.3389
 2008-06-30,AT,Austria,-4.4216
 2008-06-30,AU,Australia,2.424
-2008-06-30,BE,Belgium,-0.4402
+2008-06-30,BE,Belgium,-0.4357
 2008-06-30,BG,Bulgaria,15.0265
 2008-06-30,BR,Brazil,15.6069
 2008-06-30,CA,Canada,2.3165
 2008-06-30,CH,Switzerland,0.509
 2008-06-30,CL,Chile,0.9634
 2008-06-30,CN,China,-0.0095
-2008-06-30,CO,Colombia,8.5203
+2008-06-30,CO,Colombia,8.5935
 2008-06-30,CY,Cyprus,13.7677
 2008-06-30,DE,Germany,1.2049
 2008-06-30,DK,Denmark,-6.0134
@@ -4377,7 +4377,7 @@ date,country_code,country,price
 2008-06-30,GR,Greece,-2.8767
 2008-06-30,HK,Hong Kong SAR,18.7277
 2008-06-30,HR,Croatia,-5.4564
-2008-06-30,HU,Hungary,-1.8919
+2008-06-30,HU,Hungary,-2.0301
 2008-06-30,ID,Indonesia,-7.4992
 2008-06-30,IE,Ireland,-9.5713
 2008-06-30,IL,Israel,1.4038
@@ -4389,7 +4389,7 @@ date,country_code,country,price
 2008-06-30,LU,Luxembourg,1.9963
 2008-06-30,LV,Latvia,-5.5105
 2008-06-30,MA,Morocco,-2.54
-2008-06-30,MK,North Macedonia,9.0734
+2008-06-30,MK,North Macedonia,9.0873
 2008-06-30,MT,Malta,2.862
 2008-06-30,MX,Mexico,1.2857
 2008-06-30,MY,Malaysia,-0.6096
@@ -4410,14 +4410,14 @@ date,country_code,country,price
 2008-06-30,ZA,South Africa,-9.9725
 2008-09-30,AT,Austria,-3.3415
 2008-09-30,AU,Australia,-3.754
-2008-09-30,BE,Belgium,-1.2029
+2008-09-30,BE,Belgium,-1.2071
 2008-09-30,BG,Bulgaria,12.9103
 2008-09-30,BR,Brazil,15.7664
 2008-09-30,CA,Canada,-2.873
 2008-09-30,CH,Switzerland,1.8101
 2008-09-30,CL,Chile,0.125
 2008-09-30,CN,China,0.1799
-2008-09-30,CO,Colombia,7.8377
+2008-09-30,CO,Colombia,7.5692
 2008-09-30,CY,Cyprus,10.9857
 2008-09-30,DE,Germany,-0.1463
 2008-09-30,DK,Denmark,-9.1085
@@ -4429,19 +4429,19 @@ date,country_code,country,price
 2008-09-30,GR,Greece,-3.0257
 2008-09-30,HK,Hong Kong SAR,13.2007
 2008-09-30,HR,Croatia,-6.0397
-2008-09-30,HU,Hungary,-4.9094
+2008-09-30,HU,Hungary,-5.2427
 2008-09-30,ID,Indonesia,-9.5674
 2008-09-30,IE,Ireland,-11.73
 2008-09-30,IL,Israel,3.1079
 2008-09-30,IS,Iceland,-11.3662
 2008-09-30,IT,Italy,-1.3048
 2008-09-30,JP,Japan,-3.8583
-2008-09-30,KR,Korea,-0.4666
+2008-09-30,KR,Korea,-0.4667
 2008-09-30,LT,Lithuania,-4.1887
 2008-09-30,LU,Luxembourg,-2.6759
 2008-09-30,LV,Latvia,-16.8813
 2008-09-30,MA,Morocco,-2.1483
-2008-09-30,MK,North Macedonia,14.6727
+2008-09-30,MK,North Macedonia,14.6635
 2008-09-30,MT,Malta,7.1047
 2008-09-30,MX,Mexico,1.3182
 2008-09-30,MY,Malaysia,-3.18
@@ -4460,18 +4460,18 @@ date,country_code,country,price
 2008-09-30,US,United States,-19.3738
 2008-09-30,XM,Euro area,-2.3898
 2008-09-30,ZA,South Africa,-15.0462
-2008-12-31,4T,Emerging market economies (aggregate),-0.4318
+2008-12-31,4T,Emerging market economies (aggregate),-0.4326
 2008-12-31,5R,Advanced economies,-9.537
 2008-12-31,AT,Austria,0.992
 2008-12-31,AU,Australia,-7.3794
-2008-12-31,BE,Belgium,-0.2664
+2008-12-31,BE,Belgium,-0.2586
 2008-12-31,BG,Bulgaria,2.2641
 2008-12-31,BR,Brazil,16.4668
 2008-12-31,CA,Canada,-5.509
 2008-12-31,CH,Switzerland,3.5481
 2008-12-31,CL,Chile,1.7166
 2008-12-31,CN,China,-0.77
-2008-12-31,CO,Colombia,6.8754
+2008-12-31,CO,Colombia,6.9113
 2008-12-31,CY,Cyprus,5.9296
 2008-12-31,DE,Germany,1.8336
 2008-12-31,DK,Denmark,-13.4968
@@ -4483,19 +4483,19 @@ date,country_code,country,price
 2008-12-31,GR,Greece,-2.2438
 2008-12-31,HK,Hong Kong SAR,-6.7814
 2008-12-31,HR,Croatia,-5.3833
-2008-12-31,HU,Hungary,-5.7013
+2008-12-31,HU,Hungary,-5.8466
 2008-12-31,ID,Indonesia,-8.9143
 2008-12-31,IE,Ireland,-14.2475
 2008-12-31,IL,Israel,5.8879
 2008-12-31,IS,Iceland,-16.8988
 2008-12-31,IT,Italy,-2.2075
 2008-12-31,JP,Japan,-3.5228
-2008-12-31,KR,Korea,-0.5343
+2008-12-31,KR,Korea,-0.5344
 2008-12-31,LT,Lithuania,-10.8346
 2008-12-31,LU,Luxembourg,0.1341
 2008-12-31,LV,Latvia,-26.6053
 2008-12-31,MA,Morocco,-5.8906
-2008-12-31,MK,North Macedonia,17.1348
+2008-12-31,MK,North Macedonia,17.0977
 2008-12-31,MT,Malta,4.0988
 2008-12-31,MX,Mexico,1.8137
 2008-12-31,MY,Malaysia,-3.2588
@@ -4513,20 +4513,20 @@ date,country_code,country,price
 2008-12-31,TH,Thailand,1.0249
 2008-12-31,US,United States,-18.1151
 2008-12-31,XM,Euro area,-2.6028
-2008-12-31,XW,World,-5.8874
+2008-12-31,XW,World,-5.8877
 2008-12-31,ZA,South Africa,-14.3661
-2009-03-31,4T,Emerging market economies (aggregate),-0.5709
+2009-03-31,4T,Emerging market economies (aggregate),-0.5743
 2009-03-31,5R,Advanced economies,-9.482
 2009-03-31,AT,Austria,3.3373
 2009-03-31,AU,Australia,-6.8677
-2009-03-31,BE,Belgium,-0.637
+2009-03-31,BE,Belgium,-0.6315
 2009-03-31,BG,Bulgaria,-12.5422
 2009-03-31,BR,Brazil,17.4829
 2009-03-31,CA,Canada,-9.2545
 2009-03-31,CH,Switzerland,4.1763
 2009-03-31,CL,Chile,-2.8925
 2009-03-31,CN,China,0.4391
-2009-03-31,CO,Colombia,4.5591
+2009-03-31,CO,Colombia,4.4462
 2009-03-31,CY,Cyprus,-5.0178
 2009-03-31,CZ,Czechia,0.6572
 2009-03-31,DE,Germany,0.0881
@@ -4539,7 +4539,7 @@ date,country_code,country,price
 2009-03-31,GR,Greece,-4.7667
 2009-03-31,HK,Hong Kong SAR,-15.0298
 2009-03-31,HR,Croatia,-4.2881
-2009-03-31,HU,Hungary,-3.7986
+2009-03-31,HU,Hungary,-4.0048
 2009-03-31,ID,Indonesia,-6.2742
 2009-03-31,IE,Ireland,-15.2948
 2009-03-31,IL,Israel,6.8317
@@ -4551,7 +4551,7 @@ date,country_code,country,price
 2009-03-31,LU,Luxembourg,-0.3727
 2009-03-31,LV,Latvia,-42.2919
 2009-03-31,MA,Morocco,-1.1939
-2009-03-31,MK,North Macedonia,12.8134
+2009-03-31,MK,North Macedonia,12.802
 2009-03-31,MT,Malta,-6.4937
 2009-03-31,MX,Mexico,1.6962
 2009-03-31,MY,Malaysia,-3.0339
@@ -4570,20 +4570,20 @@ date,country_code,country,price
 2009-03-31,TH,Thailand,9.9408
 2009-03-31,US,United States,-15.9159
 2009-03-31,XM,Euro area,-3.6805
-2009-03-31,XW,World,-5.8951
+2009-03-31,XW,World,-5.8964
 2009-03-31,ZA,South Africa,-11.974
-2009-06-30,4T,Emerging market economies (aggregate),-0.3169
+2009-06-30,4T,Emerging market economies (aggregate),-0.3153
 2009-06-30,5R,Advanced economies,-7.5083
 2009-06-30,AT,Austria,5.4966
 2009-06-30,AU,Australia,-1.2062
-2009-06-30,BE,Belgium,-0.9665
+2009-06-30,BE,Belgium,-0.9637
 2009-06-30,BG,Bulgaria,-24.0781
 2009-06-30,BR,Brazil,18.6854
 2009-06-30,CA,Canada,-6.785
 2009-06-30,CH,Switzerland,2.8842
 2009-06-30,CL,Chile,-1.7073
 2009-06-30,CN,China,1.0781
-2009-06-30,CO,Colombia,5.543
+2009-06-30,CO,Colombia,5.6018
 2009-06-30,CY,Cyprus,-6.8503
 2009-06-30,CZ,Czechia,-5.7675
 2009-06-30,DE,Germany,-1.7278
@@ -4596,7 +4596,7 @@ date,country_code,country,price
 2009-06-30,GR,Greece,-3.1195
 2009-06-30,HK,Hong Kong SAR,-6.9732
 2009-06-30,HR,Croatia,-7.3358
-2009-06-30,HU,Hungary,-8.5171
+2009-06-30,HU,Hungary,-8.4286
 2009-06-30,ID,Indonesia,-3.3746
 2009-06-30,IE,Ireland,-16.2681
 2009-06-30,IL,Israel,8.9876
@@ -4608,7 +4608,7 @@ date,country_code,country,price
 2009-06-30,LU,Luxembourg,-1.8366
 2009-06-30,LV,Latvia,-44.8497
 2009-06-30,MA,Morocco,0.6569
-2009-06-30,MK,North Macedonia,7.7414
+2009-06-30,MK,North Macedonia,7.7198
 2009-06-30,MT,Malta,-4.2447
 2009-06-30,MX,Mexico,0.3299
 2009-06-30,MY,Malaysia,1.2099
@@ -4627,20 +4627,20 @@ date,country_code,country,price
 2009-06-30,TH,Thailand,9.2851
 2009-06-30,US,United States,-10.9429
 2009-06-30,XM,Euro area,-4.612
-2009-06-30,XW,World,-4.5764
+2009-06-30,XW,World,-4.5757
 2009-06-30,ZA,South Africa,-9.7871
-2009-09-30,4T,Emerging market economies (aggregate),0.5312
+2009-09-30,4T,Emerging market economies (aggregate),0.5327
 2009-09-30,5R,Advanced economies,-4.0578
 2009-09-30,AT,Austria,3.1415
 2009-09-30,AU,Australia,5.5231
-2009-09-30,BE,Belgium,0.7226
+2009-09-30,BE,Belgium,0.7317
 2009-09-30,BG,Bulgaria,-27.5238
 2009-09-30,BR,Brazil,20.1593
 2009-09-30,CA,Canada,-0.5757
 2009-09-30,CH,Switzerland,2.1121
 2009-09-30,CL,Chile,4.2865
 2009-09-30,CN,China,2.4894
-2009-09-30,CO,Colombia,6.4901
+2009-09-30,CO,Colombia,6.5168
 2009-09-30,CY,Cyprus,-5.5476
 2009-09-30,CZ,Czechia,-6.7215
 2009-09-30,DE,Germany,-0.669
@@ -4653,7 +4653,7 @@ date,country_code,country,price
 2009-09-30,GR,Greece,-5.7561
 2009-09-30,HK,Hong Kong SAR,4.127
 2009-09-30,HR,Croatia,-9.1759
-2009-09-30,HU,Hungary,-11.4615
+2009-09-30,HU,Hungary,-11.3386
 2009-09-30,ID,Indonesia,-0.6482
 2009-09-30,IE,Ireland,-16.1499
 2009-09-30,IL,Israel,9.8727
@@ -4665,7 +4665,7 @@ date,country_code,country,price
 2009-09-30,LU,Luxembourg,-2.3287
 2009-09-30,LV,Latvia,-40.0476
 2009-09-30,MA,Morocco,-0.4933
-2009-09-30,MK,North Macedonia,3.8213
+2009-09-30,MK,North Macedonia,3.8219
 2009-09-30,MT,Malta,-7.0623
 2009-09-30,MX,Mexico,-1.1009
 2009-09-30,MY,Malaysia,4.3558
@@ -4684,20 +4684,20 @@ date,country_code,country,price
 2009-09-30,TH,Thailand,5.4101
 2009-09-30,US,United States,-6.0965
 2009-09-30,XM,Euro area,-3.9194
-2009-09-30,XW,World,-2.1562
+2009-09-30,XW,World,-2.1557
 2009-09-30,ZA,South Africa,-6.2392
-2009-12-31,4T,Emerging market economies (aggregate),1.8331
+2009-12-31,4T,Emerging market economies (aggregate),1.8341
 2009-12-31,5R,Advanced economies,-1.7102
 2009-12-31,AT,Austria,1.6315
 2009-12-31,AU,Australia,11.9305
-2009-12-31,BE,Belgium,-0.5523
+2009-12-31,BE,Belgium,-0.5534
 2009-12-31,BG,Bulgaria,-25.7677
 2009-12-31,BR,Brazil,20.879
 2009-12-31,CA,Canada,4.6722
 2009-12-31,CH,Switzerland,0.508
 2009-12-31,CL,Chile,9.4105
 2009-12-31,CN,China,3.8818
-2009-12-31,CO,Colombia,6.7289
+2009-12-31,CO,Colombia,6.7532
 2009-12-31,CY,Cyprus,-2.7002
 2009-12-31,CZ,Czechia,-7.202
 2009-12-31,DE,Germany,-1.66
@@ -4710,19 +4710,19 @@ date,country_code,country,price
 2009-12-31,GR,Greece,-5.8376
 2009-12-31,HK,Hong Kong SAR,21.097
 2009-12-31,HR,Croatia,-8.7826
-2009-12-31,HU,Hungary,-12.4006
+2009-12-31,HU,Hungary,-12.3069
 2009-12-31,ID,Indonesia,-0.2729
 2009-12-31,IE,Ireland,-13.9942
 2009-12-31,IL,Israel,14.1531
 2009-12-31,IS,Iceland,-15.6095
 2009-12-31,IT,Italy,-0.9093
 2009-12-31,JP,Japan,-0.8619
-2009-12-31,KR,Korea,-1.707
+2009-12-31,KR,Korea,-1.7069
 2009-12-31,LT,Lithuania,-32.0383
 2009-12-31,LU,Luxembourg,-1.4786
 2009-12-31,LV,Latvia,-28.5681
 2009-12-31,MA,Morocco,1.168
-2009-12-31,MK,North Macedonia,-6.1048
+2009-12-31,MK,North Macedonia,-6.1163
 2009-12-31,MT,Malta,-7.3134
 2009-12-31,MX,Mexico,-1.1025
 2009-12-31,MY,Malaysia,5.2762
@@ -4741,20 +4741,20 @@ date,country_code,country,price
 2009-12-31,TH,Thailand,0.6033
 2009-12-31,US,United States,-3.4487
 2009-12-31,XM,Euro area,-3.245
-2009-12-31,XW,World,-0.2176
+2009-12-31,XW,World,-0.2172
 2009-12-31,ZA,South Africa,-4.4386
-2010-03-31,4T,Emerging market economies (aggregate),4.2793
+2010-03-31,4T,Emerging market economies (aggregate),4.2855
 2010-03-31,5R,Advanced economies,-0.1366
 2010-03-31,AT,Austria,4.1792
 2010-03-31,AU,Australia,14.7527
-2010-03-31,BE,Belgium,-0.1593
+2010-03-31,BE,Belgium,-0.1666
 2010-03-31,BG,Bulgaria,-18.7673
 2010-03-31,BR,Brazil,20.3143
 2010-03-31,CA,Canada,10.5436
 2010-03-31,CH,Switzerland,0.9072
 2010-03-31,CL,Chile,9.5759
 2010-03-31,CN,China,6.7782
-2010-03-31,CO,Colombia,5.6014
+2010-03-31,CO,Colombia,5.9116
 2010-03-31,CY,Cyprus,-1.827
 2010-03-31,CZ,Czechia,-5.3274
 2010-03-31,DE,Germany,-2.4676
@@ -4767,7 +4767,7 @@ date,country_code,country,price
 2010-03-31,GR,Greece,-4.6619
 2010-03-31,HK,Hong Kong SAR,27.6248
 2010-03-31,HR,Croatia,-9.515
-2010-03-31,HU,Hungary,-10.4229
+2010-03-31,HU,Hungary,-10.268
 2010-03-31,ID,Indonesia,-1.0717
 2010-03-31,IE,Ireland,-12.8685
 2010-03-31,IL,Israel,16.4243
@@ -4775,12 +4775,12 @@ date,country_code,country,price
 2010-03-31,IS,Iceland,-11.1019
 2010-03-31,IT,Italy,-3.3485
 2010-03-31,JP,Japan,1.2317
-2010-03-31,KR,Korea,-0.2996
+2010-03-31,KR,Korea,-0.2997
 2010-03-31,LT,Lithuania,-15.3127
 2010-03-31,LU,Luxembourg,3.91
 2010-03-31,LV,Latvia,-17.6294
 2010-03-31,MA,Morocco,-0.6924
-2010-03-31,MK,North Macedonia,1.2221
+2010-03-31,MK,North Macedonia,1.2323
 2010-03-31,MT,Malta,-1.0145
 2010-03-31,MX,Mexico,-2.4198
 2010-03-31,MY,Malaysia,3.7837
@@ -4800,20 +4800,20 @@ date,country_code,country,price
 2010-03-31,TH,Thailand,-1.0335
 2010-03-31,US,United States,-2.3586
 2010-03-31,XM,Euro area,-2.6574
-2010-03-31,XW,World,1.74
+2010-03-31,XW,World,1.7425
 2010-03-31,ZA,South Africa,-1.9061
-2010-06-30,4T,Emerging market economies (aggregate),5.5228
+2010-06-30,4T,Emerging market economies (aggregate),5.5249
 2010-06-30,5R,Advanced economies,0.9324
 2010-06-30,AT,Austria,3.4723
 2010-06-30,AU,Australia,12.2076
-2010-06-30,BE,Belgium,0.3794
+2010-06-30,BE,Belgium,0.3809
 2010-06-30,BG,Bulgaria,-11.3666
 2010-06-30,BR,Brazil,19.6624
 2010-06-30,CA,Canada,10.1977
 2010-06-30,CH,Switzerland,2.4366
 2010-06-30,CL,Chile,10.3702
 2010-06-30,CN,China,7.6983
-2010-06-30,CO,Colombia,4.6753
+2010-06-30,CO,Colombia,4.727
 2010-06-30,CY,Cyprus,-2.4442
 2010-06-30,CZ,Czechia,-2.5761
 2010-06-30,DE,Germany,-0.42
@@ -4826,7 +4826,7 @@ date,country_code,country,price
 2010-06-30,GR,Greece,-9.3613
 2010-06-30,HK,Hong Kong SAR,21.7685
 2010-06-30,HR,Croatia,-7.3147
-2010-06-30,HU,Hungary,-7.4175
+2010-06-30,HU,Hungary,-7.2496
 2010-06-30,ID,Indonesia,-1.4261
 2010-06-30,IE,Ireland,-11.4931
 2010-06-30,IL,Israel,16.1153
@@ -4839,7 +4839,7 @@ date,country_code,country,price
 2010-06-30,LU,Luxembourg,1.6192
 2010-06-30,LV,Latvia,-9.5907
 2010-06-30,MA,Morocco,-1.294
-2010-06-30,MK,North Macedonia,-0.6337
+2010-06-30,MK,North Macedonia,-0.6138
 2010-06-30,MT,Malta,0.2317
 2010-06-30,MX,Mexico,-1.8617
 2010-06-30,MY,Malaysia,4.7578
@@ -4859,20 +4859,20 @@ date,country_code,country,price
 2010-06-30,TH,Thailand,-0.4801
 2010-06-30,US,United States,-1.4594
 2010-06-30,XM,Euro area,-0.9729
-2010-06-30,XW,World,2.9019
+2010-06-30,XW,World,2.9027
 2010-06-30,ZA,South Africa,0.482
-2010-09-30,4T,Emerging market economies (aggregate),5.2614
+2010-09-30,4T,Emerging market economies (aggregate),5.2607
 2010-09-30,5R,Advanced economies,-0.1935
 2010-09-30,AT,Austria,4.4288
 2010-09-30,AU,Australia,6.5652
-2010-09-30,BE,Belgium,-0.1785
+2010-09-30,BE,Belgium,-0.1791
 2010-09-30,BG,Bulgaria,-9.0285
 2010-09-30,BR,Brazil,19.316
 2010-09-30,CA,Canada,4.8994
 2010-09-30,CH,Switzerland,4.7599
 2010-09-30,CL,Chile,5.3017
 2010-09-30,CN,China,5.2652
-2010-09-30,CO,Colombia,3.9812
+2010-09-30,CO,Colombia,4.0237
 2010-09-30,CY,Cyprus,-4.026
 2010-09-30,CZ,Czechia,-2.7149
 2010-09-30,DE,Germany,0.5525
@@ -4885,7 +4885,7 @@ date,country_code,country,price
 2010-09-30,GR,Greece,-10.1625
 2010-09-30,HK,Hong Kong SAR,19.3192
 2010-09-30,HR,Croatia,-6.7812
-2010-09-30,HU,Hungary,-4.9874
+2010-09-30,HU,Hungary,-5.1757
 2010-09-30,ID,Indonesia,-3.0498
 2010-09-30,IE,Ireland,-11.7075
 2010-09-30,IL,Israel,14.2995
@@ -4898,7 +4898,7 @@ date,country_code,country,price
 2010-09-30,LU,Luxembourg,3.9554
 2010-09-30,LV,Latvia,-7.6237
 2010-09-30,MA,Morocco,-0.1774
-2010-09-30,MK,North Macedonia,-0.9015
+2010-09-30,MK,North Macedonia,-0.8812
 2010-09-30,MT,Malta,1.7719
 2010-09-30,MX,Mexico,-0.5948
 2010-09-30,MY,Malaysia,4.7076
@@ -4918,20 +4918,20 @@ date,country_code,country,price
 2010-09-30,TH,Thailand,0.4874
 2010-09-30,US,United States,-3.2705
 2010-09-30,XM,Euro area,-0.4391
-2010-09-30,XW,World,2.148
+2010-09-30,XW,World,2.1477
 2010-09-30,ZA,South Africa,1.1208
-2010-12-31,4T,Emerging market economies (aggregate),3.5817
+2010-12-31,4T,Emerging market economies (aggregate),3.5822
 2010-12-31,5R,Advanced economies,-1.3425
 2010-12-31,AT,Austria,5.1518
 2010-12-31,AU,Australia,1.7182
-2010-12-31,BE,Belgium,0.2077
+2010-12-31,BE,Belgium,0.2043
 2010-12-31,BG,Bulgaria,-8.9117
 2010-12-31,BR,Brazil,16.8762
 2010-12-31,CA,Canada,1.0631
 2010-12-31,CH,Switzerland,6.03
 2010-12-31,CL,Chile,0.8615
 2010-12-31,CN,China,2.7193
-2010-12-31,CO,Colombia,6.2052
+2010-12-31,CO,Colombia,6.2191
 2010-12-31,CY,Cyprus,-5.51
 2010-12-31,CZ,Czechia,-1.9992
 2010-12-31,DE,Germany,0.2447
@@ -4944,7 +4944,7 @@ date,country_code,country,price
 2010-12-31,GR,Greece,-11.485
 2010-12-31,HK,Hong Kong SAR,18.8783
 2010-12-31,HR,Croatia,-5.4154
-2010-12-31,HU,Hungary,-4.5789
+2010-12-31,HU,Hungary,-4.5489
 2010-12-31,ID,Indonesia,-3.2141
 2010-12-31,IE,Ireland,-14.2176
 2010-12-31,IL,Israel,11.6734
@@ -4952,12 +4952,12 @@ date,country_code,country,price
 2010-12-31,IS,Iceland,-4.055
 2010-12-31,IT,Italy,-1.4021
 2010-12-31,JP,Japan,2.2826
-2010-12-31,KR,Korea,-1.5225
+2010-12-31,KR,Korea,-1.5226
 2010-12-31,LT,Lithuania,-1.6518
 2010-12-31,LU,Luxembourg,2.8101
 2010-12-31,LV,Latvia,-4.1236
 2010-12-31,MA,Morocco,-2.6863
-2010-12-31,MK,North Macedonia,4.6716
+2010-12-31,MK,North Macedonia,4.7153
 2010-12-31,MT,Malta,-2.982
 2010-12-31,MX,Mexico,0.1509
 2010-12-31,MY,Malaysia,5.7564
@@ -4977,20 +4977,20 @@ date,country_code,country,price
 2010-12-31,TH,Thailand,-1.1516
 2010-12-31,US,United States,-4.7414
 2010-12-31,XM,Euro area,-0.5132
-2010-12-31,XW,World,0.7813
+2010-12-31,XW,World,0.7815
 2010-12-31,ZA,South Africa,0.9747
-2011-03-31,4T,Emerging market economies (aggregate),0.0239
+2011-03-31,4T,Emerging market economies (aggregate),0.0264
 2011-03-31,5R,Advanced economies,-2.4291
 2011-03-31,AT,Austria,1.6484
 2011-03-31,AU,Australia,-2.8132
-2011-03-31,BE,Belgium,0.3838
+2011-03-31,BE,Belgium,0.3917
 2011-03-31,BG,Bulgaria,-9.3623
 2011-03-31,BR,Brazil,14.8034
 2011-03-31,CA,Canada,0.3522
 2011-03-31,CH,Switzerland,6.56
 2011-03-31,CL,Chile,6.6047
 2011-03-31,CN,China,0.6682
-2011-03-31,CO,Colombia,3.0764
+2011-03-31,CO,Colombia,2.8801
 2011-03-31,CY,Cyprus,-4.5661
 2011-03-31,CZ,Czechia,-1.5277
 2011-03-31,DE,Germany,1.0594
@@ -5003,7 +5003,7 @@ date,country_code,country,price
 2011-03-31,GR,Greece,-9.6532
 2011-03-31,HK,Hong Kong SAR,19.7896
 2011-03-31,HR,Croatia,-5.0268
-2011-03-31,HU,Hungary,-7.0611
+2011-03-31,HU,Hungary,-6.279
 2011-03-31,ID,Indonesia,-2.1948
 2011-03-31,IE,Ireland,-16.2908
 2011-03-31,IL,Israel,9.8077
@@ -5016,7 +5016,7 @@ date,country_code,country,price
 2011-03-31,LU,Luxembourg,-2.3579
 2011-03-31,LV,Latvia,6.6318
 2011-03-31,MA,Morocco,-1.1787
-2011-03-31,MK,North Macedonia,-7.1595
+2011-03-31,MK,North Macedonia,-7.1691
 2011-03-31,MT,Malta,-5.4554
 2011-03-31,MX,Mexico,2.0722
 2011-03-31,MY,Malaysia,6.5007
@@ -5038,20 +5038,20 @@ date,country_code,country,price
 2011-03-31,TR,Türkiye,3.7298
 2011-03-31,US,United States,-6.323
 2011-03-31,XM,Euro area,-0.871
-2011-03-31,XW,World,-1.3704
+2011-03-31,XW,World,-1.3692
 2011-03-31,ZA,South Africa,-0.4698
-2011-06-30,4T,Emerging market economies (aggregate),-0.3617
+2011-06-30,4T,Emerging market economies (aggregate),-0.3594
 2011-06-30,5R,Advanced economies,-3.1909
 2011-06-30,AT,Austria,-1.8664
 2011-06-30,AU,Australia,-5.6245
-2011-06-30,BE,Belgium,0.1806
+2011-06-30,BE,Belgium,0.1747
 2011-06-30,BG,Bulgaria,-10.0915
 2011-06-30,BR,Brazil,12.7183
 2011-06-30,CA,Canada,1.2152
 2011-06-30,CH,Switzerland,7.4978
 2011-06-30,CL,Chile,7.6688
 2011-06-30,CN,China,-1.5476
-2011-06-30,CO,Colombia,5.2821
+2011-06-30,CO,Colombia,5.1315
 2011-06-30,CY,Cyprus,-6.1987
 2011-06-30,CZ,Czechia,-1.2083
 2011-06-30,DE,Germany,0.1833
@@ -5064,7 +5064,7 @@ date,country_code,country,price
 2011-06-30,GR,Greece,-8.3416
 2011-06-30,HK,Hong Kong SAR,20.6263
 2011-06-30,HR,Croatia,-2.3656
-2011-06-30,HU,Hungary,-7.1317
+2011-06-30,HU,Hungary,-6.5154
 2011-06-30,ID,Indonesia,-1.2755
 2011-06-30,IE,Ireland,-18.3058
 2011-06-30,IL,Israel,8.6003
@@ -5077,7 +5077,7 @@ date,country_code,country,price
 2011-06-30,LU,Luxembourg,1.2518
 2011-06-30,LV,Latvia,7.1597
 2011-06-30,MA,Morocco,0.7339
-2011-06-30,MK,North Macedonia,-5.9291
+2011-06-30,MK,North Macedonia,-5.9292
 2011-06-30,MT,Malta,-3.2268
 2011-06-30,MX,Mexico,2.7439
 2011-06-30,MY,Malaysia,5.2416
@@ -5099,20 +5099,20 @@ date,country_code,country,price
 2011-06-30,TR,Türkiye,3.0797
 2011-06-30,US,United States,-7.2764
 2011-06-30,XM,Euro area,-1.6623
-2011-06-30,XW,World,-1.9455
+2011-06-30,XW,World,-1.9445
 2011-06-30,ZA,South Africa,-1.5478
-2011-09-30,4T,Emerging market economies (aggregate),-1.1075
+2011-09-30,4T,Emerging market economies (aggregate),-1.1012
 2011-09-30,5R,Advanced economies,-2.5675
 2011-09-30,AT,Austria,2.4235
 2011-09-30,AU,Australia,-6.0014
-2011-09-30,BE,Belgium,-0.1298
+2011-09-30,BE,Belgium,-0.1366
 2011-09-30,BG,Bulgaria,-9.1337
 2011-09-30,BR,Brazil,10.441
 2011-09-30,CA,Canada,4.0555
 2011-09-30,CH,Switzerland,7.8592
 2011-09-30,CL,Chile,9.4648
 2011-09-30,CN,China,-2.2226
-2011-09-30,CO,Colombia,6.5526
+2011-09-30,CO,Colombia,6.4663
 2011-09-30,CY,Cyprus,-6.58
 2011-09-30,CZ,Czechia,-1.5583
 2011-09-30,DE,Germany,0.2564
@@ -5125,7 +5125,7 @@ date,country_code,country,price
 2011-09-30,GR,Greece,-6.956
 2011-09-30,HK,Hong Kong SAR,12.8257
 2011-09-30,HR,Croatia,-0.5562
-2011-09-30,HU,Hungary,-7.4187
+2011-09-30,HU,Hungary,-6.3648
 2011-09-30,ID,Indonesia,-0.1068
 2011-09-30,IE,Ireland,-20.5191
 2011-09-30,IL,Israel,6.4861
@@ -5133,7 +5133,7 @@ date,country_code,country,price
 2011-09-30,IS,Iceland,1.3361
 2011-09-30,IT,Italy,-1.5826
 2011-09-30,JP,Japan,0.0744
-2011-09-30,KR,Korea,1.9982
+2011-09-30,KR,Korea,1.9981
 2011-09-30,LT,Lithuania,2.215
 2011-09-30,LU,Luxembourg,0.1637
 2011-09-30,LV,Latvia,8.118
@@ -5160,20 +5160,20 @@ date,country_code,country,price
 2011-09-30,TR,Türkiye,2.1584
 2011-09-30,US,United States,-5.2072
 2011-09-30,XM,Euro area,-1.9287
-2011-09-30,XW,World,-1.9144
+2011-09-30,XW,World,-1.9117
 2011-09-30,ZA,South Africa,-1.2275
-2011-12-31,4T,Emerging market economies (aggregate),-0.16
+2011-12-31,4T,Emerging market economies (aggregate),-0.1556
 2011-12-31,5R,Advanced economies,-2.7515
 2011-12-31,AT,Austria,1.4631
 2011-12-31,AU,Australia,-6.9321
-2011-12-31,BE,Belgium,-0.2355
+2011-12-31,BE,Belgium,-0.2357
 2011-12-31,BG,Bulgaria,-8.6881
 2011-12-31,BR,Brazil,8.9718
 2011-12-31,CA,Canada,4.9517
 2011-12-31,CH,Switzerland,7.1536
 2011-12-31,CL,Chile,10.4966
 2011-12-31,CN,China,-2.2669
-2011-12-31,CO,Colombia,3.4216
+2011-12-31,CO,Colombia,3.4791
 2011-12-31,CY,Cyprus,-8.235
 2011-12-31,CZ,Czechia,-3.132
 2011-12-31,DE,Germany,-0.0909
@@ -5186,7 +5186,7 @@ date,country_code,country,price
 2011-12-31,GR,Greece,-9.15
 2011-12-31,HK,Hong Kong SAR,6.1386
 2011-12-31,HR,Croatia,-0.4766
-2011-12-31,HU,Hungary,-6.726
+2011-12-31,HU,Hungary,-6.2307
 2011-12-31,ID,Indonesia,0.9069
 2011-12-31,IE,Ireland,-21.731
 2011-12-31,IL,Israel,2.8106
@@ -5199,7 +5199,7 @@ date,country_code,country,price
 2011-12-31,LU,Luxembourg,1.942
 2011-12-31,LV,Latvia,1.5119
 2011-12-31,MA,Morocco,0.141
-2011-12-31,MK,North Macedonia,-5.0679
+2011-12-31,MK,North Macedonia,-5.0774
 2011-12-31,MT,Malta,-1.0549
 2011-12-31,MX,Mexico,1.9277
 2011-12-31,MY,Malaysia,7.7632
@@ -5221,20 +5221,20 @@ date,country_code,country,price
 2011-12-31,TR,Türkiye,-0.055
 2011-12-31,US,United States,-4.0505
 2011-12-31,XM,Euro area,-3.4578
-2011-12-31,XW,World,-1.5936
+2011-12-31,XW,World,-1.5917
 2011-12-31,ZA,South Africa,-2.0198
-2012-03-31,4T,Emerging market economies (aggregate),2.6364
+2012-03-31,4T,Emerging market economies (aggregate),2.6371
 2012-03-31,5R,Advanced economies,-1.6519
 2012-03-31,AT,Austria,7.924
 2012-03-31,AU,Australia,-4.1448
-2012-03-31,BE,Belgium,-0.3371
+2012-03-31,BE,Belgium,-0.3349
 2012-03-31,BG,Bulgaria,-5.6575
 2012-03-31,BR,Brazil,7.9434
 2012-03-31,CA,Canada,4.8439
 2012-03-31,CH,Switzerland,7.2232
 2012-03-31,CL,Chile,8.1908
 2012-03-31,CN,China,-3.5432
-2012-03-31,CO,Colombia,7.2454
+2012-03-31,CO,Colombia,7.2778
 2012-03-31,CY,Cyprus,-7.9541
 2012-03-31,CZ,Czechia,-5.033
 2012-03-31,DE,Germany,0.5063
@@ -5247,7 +5247,7 @@ date,country_code,country,price
 2012-03-31,GR,Greece,-12.3257
 2012-03-31,HK,Hong Kong SAR,0.5426
 2012-03-31,HR,Croatia,0.6695
-2012-03-31,HU,Hungary,-6.8697
+2012-03-31,HU,Hungary,-6.8419
 2012-03-31,ID,Indonesia,-0.0706
 2012-03-31,IE,Ireland,-21.3233
 2012-03-31,IL,Israel,0.3893
@@ -5260,7 +5260,7 @@ date,country_code,country,price
 2012-03-31,LU,Luxembourg,1.6092
 2012-03-31,LV,Latvia,-0.8608
 2012-03-31,MA,Morocco,0.2411
-2012-03-31,MK,North Macedonia,0.0758
+2012-03-31,MK,North Macedonia,0.0963
 2012-03-31,MT,Malta,0.0143
 2012-03-31,MX,Mexico,0.1757
 2012-03-31,MY,Malaysia,10.1718
@@ -5282,20 +5282,20 @@ date,country_code,country,price
 2012-03-31,TR,Türkiye,-0.4749
 2012-03-31,US,United States,-1.0842
 2012-03-31,XM,Euro area,-3.5937
-2012-03-31,XW,World,0.2607
+2012-03-31,XW,World,0.261
 2012-03-31,ZA,South Africa,-1.3415
-2012-06-30,4T,Emerging market economies (aggregate),2.121
+2012-06-30,4T,Emerging market economies (aggregate),2.1244
 2012-06-30,5R,Advanced economies,-0.6636
 2012-06-30,AT,Austria,13.0377
 2012-06-30,AU,Australia,-2.7119
-2012-06-30,BE,Belgium,-0.0286
+2012-06-30,BE,Belgium,-0.0262
 2012-06-30,BG,Bulgaria,-3.1726
 2012-06-30,BR,Brazil,6.9327
 2012-06-30,CA,Canada,4.2526
 2012-06-30,CH,Switzerland,7.045
 2012-06-30,CL,Chile,6.3141
 2012-06-30,CN,China,-3.8463
-2012-06-30,CO,Colombia,6.2476
+2012-06-30,CO,Colombia,6.3841
 2012-06-30,CY,Cyprus,-8.2179
 2012-06-30,CZ,Czechia,-5.1819
 2012-06-30,DE,Germany,1.6294
@@ -5308,7 +5308,7 @@ date,country_code,country,price
 2012-06-30,GR,Greece,-12.1749
 2012-06-30,HK,Hong Kong SAR,4.4625
 2012-06-30,HR,Croatia,-3.958
-2012-06-30,HU,Hungary,-9.2882
+2012-06-30,HU,Hungary,-9.0635
 2012-06-30,ID,Indonesia,-0.6545
 2012-06-30,IE,Ireland,-18.5968
 2012-06-30,IL,Israel,-0.4503
@@ -5321,7 +5321,7 @@ date,country_code,country,price
 2012-06-30,LU,Luxembourg,1.4837
 2012-06-30,LV,Latvia,-0.2078
 2012-06-30,MA,Morocco,-0.2453
-2012-06-30,MK,North Macedonia,-3.6449
+2012-06-30,MK,North Macedonia,-3.6349
 2012-06-30,MT,Malta,-3.4342
 2012-06-30,MX,Mexico,-0.7709
 2012-06-30,MY,Malaysia,11.5464
@@ -5343,20 +5343,20 @@ date,country_code,country,price
 2012-06-30,TR,Türkiye,0.849
 2012-06-30,US,United States,1.8433
 2012-06-30,XM,Euro area,-4.0392
-2012-06-30,XW,World,0.5916
+2012-06-30,XW,World,0.5932
 2012-06-30,ZA,South Africa,-0.9137
-2012-09-30,4T,Emerging market economies (aggregate),2.3574
+2012-09-30,4T,Emerging market economies (aggregate),2.3598
 2012-09-30,5R,Advanced economies,-0.2965
 2012-09-30,AT,Austria,9.2951
 2012-09-30,AU,Australia,-1.9098
-2012-09-30,BE,Belgium,-0.8295
+2012-09-30,BE,Belgium,-0.8212
 2012-09-30,BG,Bulgaria,-4.7545
 2012-09-30,BR,Brazil,5.3675
 2012-09-30,CA,Canada,2.3003
 2012-09-30,CH,Switzerland,5.9236
 2012-09-30,CL,Chile,6.6637
 2012-09-30,CN,China,-2.955
-2012-09-30,CO,Colombia,5.658
+2012-09-30,CO,Colombia,5.7825
 2012-09-30,CY,Cyprus,-7.9345
 2012-09-30,CZ,Czechia,-4.6843
 2012-09-30,DE,Germany,0.4265
@@ -5369,7 +5369,7 @@ date,country_code,country,price
 2012-09-30,GR,Greece,-13.7322
 2012-09-30,HK,Hong Kong SAR,10.8447
 2012-09-30,HR,Croatia,-5.9158
-2012-09-30,HU,Hungary,-9.3533
+2012-09-30,HU,Hungary,-9.2613
 2012-09-30,ID,Indonesia,0.1978
 2012-09-30,IE,Ireland,-12.4275
 2012-09-30,IL,Israel,0.7857
@@ -5382,7 +5382,7 @@ date,country_code,country,price
 2012-09-30,LU,Luxembourg,1.647
 2012-09-30,LV,Latvia,-0.4467
 2012-09-30,MA,Morocco,-0.8846
-2012-09-30,MK,North Macedonia,-6.5204
+2012-09-30,MK,North Macedonia,-6.5009
 2012-09-30,MT,Malta,2.8494
 2012-09-30,MX,Mexico,-1.6418
 2012-09-30,MY,Malaysia,11.7048
@@ -5404,20 +5404,20 @@ date,country_code,country,price
 2012-09-30,TR,Türkiye,2.8861
 2012-09-30,US,United States,3.6701
 2012-09-30,XM,Euro area,-5.027
-2012-09-30,XW,World,0.8983
+2012-09-30,XW,World,0.8993
 2012-09-30,ZA,South Africa,-0.674
-2012-12-31,4T,Emerging market economies (aggregate),3.1457
+2012-12-31,4T,Emerging market economies (aggregate),3.1445
 2012-12-31,5R,Advanced economies,0.9597
 2012-12-31,AT,Austria,8.4289
 2012-12-31,AU,Australia,0.7941
-2012-12-31,BE,Belgium,-0.6953
+2012-12-31,BE,Belgium,-0.6936
 2012-12-31,BG,Bulgaria,-5.2635
 2012-12-31,BR,Brazil,4.232
 2012-12-31,CA,Canada,1.1222
 2012-12-31,CH,Switzerland,5.8895
 2012-12-31,CL,Chile,8.0977
 2012-12-31,CN,China,-2.4418
-2012-12-31,CO,Colombia,7.0049
+2012-12-31,CO,Colombia,6.8419
 2012-12-31,CY,Cyprus,-5.9753
 2012-12-31,CZ,Czechia,-3.5106
 2012-12-31,DE,Germany,1.3214
@@ -5430,7 +5430,7 @@ date,country_code,country,price
 2012-12-31,GR,Greece,-13.7525
 2012-12-31,HK,Hong Kong SAR,19.5072
 2012-12-31,HR,Croatia,-10.0091
-2012-12-31,HU,Hungary,-10.0146
+2012-12-31,HU,Hungary,-9.832
 2012-12-31,ID,Indonesia,2.805
 2012-12-31,IE,Ireland,-5.81
 2012-12-31,IL,Israel,5.2957
@@ -5465,20 +5465,20 @@ date,country_code,country,price
 2012-12-31,TR,Türkiye,4.0523
 2012-12-31,US,United States,5.8642
 2012-12-31,XM,Euro area,-4.2883
-2012-12-31,XW,World,1.957
+2012-12-31,XW,World,1.9564
 2012-12-31,ZA,South Africa,-0.8733
-2013-03-31,4T,Emerging market economies (aggregate),2.7989
+2013-03-31,4T,Emerging market economies (aggregate),2.8012
 2013-03-31,5R,Advanced economies,1.6221
 2013-03-31,AT,Austria,2.3462
 2013-03-31,AU,Australia,0.5917
-2013-03-31,BE,Belgium,0.1538
+2013-03-31,BE,Belgium,0.1441
 2013-03-31,BG,Bulgaria,-5.637
 2013-03-31,BR,Brazil,3.126
 2013-03-31,CA,Canada,0.0074
 2013-03-31,CH,Switzerland,5.2757
 2013-03-31,CL,Chile,9.545
 2013-03-31,CN,China,-0.4626
-2013-03-31,CO,Colombia,7.1162
+2013-03-31,CO,Colombia,7.2041
 2013-03-31,CY,Cyprus,-6.604
 2013-03-31,CZ,Czechia,-2.0875
 2013-03-31,DE,Germany,1.5336
@@ -5491,7 +5491,7 @@ date,country_code,country,price
 2013-03-31,GR,Greece,-11.5004
 2013-03-31,HK,Hong Kong SAR,23.68
 2013-03-31,HR,Croatia,-9.7332
-2013-03-31,HU,Hungary,-8.5268
+2013-03-31,HU,Hungary,-8.3698
 2013-03-31,ID,Indonesia,6.2351
 2013-03-31,IE,Ireland,-4.0644
 2013-03-31,IL,Israel,8.1828
@@ -5504,7 +5504,7 @@ date,country_code,country,price
 2013-03-31,LU,Luxembourg,3.19
 2013-03-31,LV,Latvia,4.4364
 2013-03-31,MA,Morocco,-2.1603
-2013-03-31,MK,North Macedonia,-8.651
+2013-03-31,MK,North Macedonia,-8.6602
 2013-03-31,MT,Malta,-1.0778
 2013-03-31,MX,Mexico,0.0911
 2013-03-31,MY,Malaysia,9.3695
@@ -5526,20 +5526,20 @@ date,country_code,country,price
 2013-03-31,TR,Türkiye,3.387
 2013-03-31,US,United States,7.8055
 2013-03-31,XM,Euro area,-4.5744
-2013-03-31,XW,World,2.16
+2013-03-31,XW,World,2.161
 2013-03-31,ZA,South Africa,-0.6611
-2013-06-30,4T,Emerging market economies (aggregate),3.4406
+2013-06-30,4T,Emerging market economies (aggregate),3.4394
 2013-06-30,5R,Advanced economies,2.2453
 2013-06-30,AT,Austria,2.7927
 2013-06-30,AU,Australia,2.86
-2013-06-30,BE,Belgium,0.4101
+2013-06-30,BE,Belgium,0.4073
 2013-06-30,BG,Bulgaria,-4.3685
 2013-06-30,BR,Brazil,2.6689
 2013-06-30,CA,Canada,0.1306
 2013-06-30,CH,Switzerland,4.8129
 2013-06-30,CL,Chile,9.6362
 2013-06-30,CN,China,2.9101
-2013-06-30,CO,Colombia,7.5371
+2013-06-30,CO,Colombia,7.3774
 2013-06-30,CY,Cyprus,-5.2059
 2013-06-30,CZ,Czechia,-1.3969
 2013-06-30,DE,Germany,1.503
@@ -5552,7 +5552,7 @@ date,country_code,country,price
 2013-06-30,GR,Greece,-11.5429
 2013-06-30,HK,Hong Kong SAR,14.6263
 2013-06-30,HR,Croatia,-6.8082
-2013-06-30,HU,Hungary,-4.007
+2013-06-30,HU,Hungary,-3.8238
 2013-06-30,ID,Indonesia,6.7129
 2013-06-30,IE,Ireland,-1.4055
 2013-06-30,IL,Israel,8.0663
@@ -5565,7 +5565,7 @@ date,country_code,country,price
 2013-06-30,LU,Luxembourg,2.7819
 2013-06-30,LV,Latvia,7.9131
 2013-06-30,MA,Morocco,-2.6988
-2013-06-30,MK,North Macedonia,-7.2911
+2013-06-30,MK,North Macedonia,-7.3006
 2013-06-30,MT,Malta,-1.0223
 2013-06-30,MX,Mexico,0.6116
 2013-06-30,MY,Malaysia,9.5078
@@ -5587,20 +5587,20 @@ date,country_code,country,price
 2013-06-30,TR,Türkiye,3.8517
 2013-06-30,US,United States,8.1374
 2013-06-30,XM,Euro area,-3.7664
-2013-06-30,XW,World,2.7977
+2013-06-30,XW,World,2.797
 2013-06-30,ZA,South Africa,0.4335
-2013-09-30,4T,Emerging market economies (aggregate),3.8992
+2013-09-30,4T,Emerging market economies (aggregate),3.8991
 2013-09-30,5R,Advanced economies,2.8336
 2013-09-30,AT,Austria,2.7799
 2013-09-30,AU,Australia,5.7501
-2013-09-30,BE,Belgium,0.5846
+2013-09-30,BE,Belgium,0.5834
 2013-09-30,BG,Bulgaria,-2.4481
 2013-09-30,BR,Brazil,2.8512
 2013-09-30,CA,Canada,1.2279
 2013-09-30,CH,Switzerland,3.0702
 2013-09-30,CL,Chile,6.874
 2013-09-30,CN,China,4.6701
-2013-09-30,CO,Colombia,7.7324
+2013-09-30,CO,Colombia,7.74
 2013-09-30,CY,Cyprus,-6.2228
 2013-09-30,CZ,Czechia,-1.0293
 2013-09-30,DE,Germany,2.0647
@@ -5613,7 +5613,7 @@ date,country_code,country,price
 2013-09-30,GR,Greece,-9.2538
 2013-09-30,HK,Hong Kong SAR,10.2025
 2013-09-30,HR,Croatia,-5.564
-2013-09-30,HU,Hungary,-2.7147
+2013-09-30,HU,Hungary,-2.718
 2013-09-30,ID,Indonesia,5.0775
 2013-09-30,IE,Ireland,3.1826
 2013-09-30,IL,Israel,7.7499
@@ -5626,7 +5626,7 @@ date,country_code,country,price
 2013-09-30,LU,Luxembourg,3.9215
 2013-09-30,LV,Latvia,6.6131
 2013-09-30,MA,Morocco,-1.4297
-2013-09-30,MK,North Macedonia,-4.8347
+2013-09-30,MK,North Macedonia,-4.8646
 2013-09-30,MT,Malta,-3.0186
 2013-09-30,MX,Mexico,2.19
 2013-09-30,MY,Malaysia,10.8561
@@ -5650,18 +5650,18 @@ date,country_code,country,price
 2013-09-30,XM,Euro area,-2.5573
 2013-09-30,XW,World,3.323
 2013-09-30,ZA,South Africa,0.8691
-2013-12-31,4T,Emerging market economies (aggregate),3.1609
+2013-12-31,4T,Emerging market economies (aggregate),3.162
 2013-12-31,5R,Advanced economies,3.129
 2013-12-31,AT,Austria,2.5946
 2013-12-31,AU,Australia,7.0899
-2013-12-31,BE,Belgium,0.3218
+2013-12-31,BE,Belgium,0.3237
 2013-12-31,BG,Bulgaria,0.2328
 2013-12-31,BR,Brazil,2.7118
 2013-12-31,CA,Canada,3.1006
 2013-12-31,CH,Switzerland,3.8793
 2013-12-31,CL,Chile,6.6024
 2013-12-31,CN,China,5.9846
-2013-12-31,CO,Colombia,6.964
+2013-12-31,CO,Colombia,6.9226
 2013-12-31,CY,Cyprus,-6.629
 2013-12-31,CZ,Czechia,-1.0414
 2013-12-31,DE,Germany,0.9673
@@ -5674,7 +5674,7 @@ date,country_code,country,price
 2013-12-31,GR,Greece,-7.6123
 2013-12-31,HK,Hong Kong SAR,4.0714
 2013-12-31,HR,Croatia,-2.051
-2013-12-31,HU,Hungary,-1.4356
+2013-12-31,HU,Hungary,-1.164
 2013-12-31,ID,Indonesia,3.2256
 2013-12-31,IE,Ireland,5.3223
 2013-12-31,IL,Israel,5.8223
@@ -5687,7 +5687,7 @@ date,country_code,country,price
 2013-12-31,LU,Luxembourg,2.8998
 2013-12-31,LV,Latvia,8.591
 2013-12-31,MA,Morocco,-0.2278
-2013-12-31,MK,North Macedonia,-3.5669
+2013-12-31,MK,North Macedonia,-3.5461
 2013-12-31,MT,Malta,-1.7045
 2013-12-31,MX,Mexico,2.1331
 2013-12-31,MY,Malaysia,6.1964
@@ -5709,20 +5709,20 @@ date,country_code,country,price
 2013-12-31,TR,Türkiye,4.5686
 2013-12-31,US,United States,8.5349
 2013-12-31,XM,Euro area,-2.1494
-2013-12-31,XW,World,3.1445
+2013-12-31,XW,World,3.1451
 2013-12-31,ZA,South Africa,2.0034
-2014-03-31,4T,Emerging market economies (aggregate),3.35
+2014-03-31,4T,Emerging market economies (aggregate),3.3535
 2014-03-31,5R,Advanced economies,3.2447
 2014-03-31,AT,Austria,2.4891
 2014-03-31,AU,Australia,7.6036
-2014-03-31,BE,Belgium,-1.4356
+2014-03-31,BE,Belgium,-1.4279
 2014-03-31,BG,Bulgaria,3.1193
-2014-03-31,BR,Brazil,2.5114
+2014-03-31,BR,Brazil,2.5535
 2014-03-31,CA,Canada,3.6755
 2014-03-31,CH,Switzerland,2.3766
 2014-03-31,CL,Chile,6.1387
 2014-03-31,CN,China,5.8629
-2014-03-31,CO,Colombia,7.1883
+2014-03-31,CO,Colombia,7.2636
 2014-03-31,CY,Cyprus,-7.0516
 2014-03-31,CZ,Czechia,1.3218
 2014-03-31,DE,Germany,1.0956
@@ -5735,7 +5735,7 @@ date,country_code,country,price
 2014-03-31,GR,Greece,-7.8739
 2014-03-31,HK,Hong Kong SAR,-1.244
 2014-03-31,HR,Croatia,-1.7052
-2014-03-31,HU,Hungary,0.9052
+2014-03-31,HU,Hungary,0.8287
 2014-03-31,ID,Indonesia,0.151
 2014-03-31,IE,Ireland,10.2699
 2014-03-31,IL,Israel,6.2378
@@ -5748,7 +5748,7 @@ date,country_code,country,price
 2014-03-31,LU,Luxembourg,1.3721
 2014-03-31,LV,Latvia,10.1038
 2014-03-31,MA,Morocco,0.4018
-2014-03-31,MK,North Macedonia,-2.6244
+2014-03-31,MK,North Macedonia,-2.6138
 2014-03-31,MT,Malta,0.5658
 2014-03-31,MX,Mexico,1.478
 2014-03-31,MY,Malaysia,6.535
@@ -5770,20 +5770,20 @@ date,country_code,country,price
 2014-03-31,TR,Türkiye,3.5307
 2014-03-31,US,United States,7.0966
 2014-03-31,XM,Euro area,-0.7283
-2014-03-31,XW,World,3.2946
+2014-03-31,XW,World,3.2963
 2014-03-31,ZA,South Africa,1.8961
-2014-06-30,4T,Emerging market economies (aggregate),2.6182
+2014-06-30,4T,Emerging market economies (aggregate),2.6236
 2014-06-30,5R,Advanced economies,2.2368
 2014-06-30,AT,Austria,3.0032
 2014-06-30,AU,Australia,6.8449
-2014-06-30,BE,Belgium,-1.3468
+2014-06-30,BE,Belgium,-1.3431
 2014-06-30,BG,Bulgaria,2.4065
-2014-06-30,BR,Brazil,1.242
+2014-06-30,BR,Brazil,1.3297
 2014-06-30,CA,Canada,3.228
 2014-06-30,CH,Switzerland,2.7823
 2014-06-30,CL,Chile,5.5267
 2014-06-30,CN,China,3.0163
-2014-06-30,CO,Colombia,4.4213
+2014-06-30,CO,Colombia,4.4525
 2014-06-30,CY,Cyprus,-7.868
 2014-06-30,CZ,Czechia,1.6323
 2014-06-30,DE,Germany,2.1948
@@ -5796,7 +5796,7 @@ date,country_code,country,price
 2014-06-30,GR,Greece,-6.8468
 2014-06-30,HK,Hong Kong SAR,-0.9762
 2014-06-30,HR,Croatia,-0.4305
-2014-06-30,HU,Hungary,2.9964
+2014-06-30,HU,Hungary,2.762
 2014-06-30,ID,Indonesia,0.2912
 2014-06-30,IE,Ireland,16.0833
 2014-06-30,IL,Israel,6.8753
@@ -5804,12 +5804,12 @@ date,country_code,country,price
 2014-06-30,IS,Iceland,5.9613
 2014-06-30,IT,Italy,-5.3733
 2014-06-30,JP,Japan,-2.0268
-2014-06-30,KR,Korea,-0.216
+2014-06-30,KR,Korea,-0.2161
 2014-06-30,LT,Lithuania,6.3858
 2014-06-30,LU,Luxembourg,4.0161
 2014-06-30,LV,Latvia,7.0827
 2014-06-30,MA,Morocco,0.5326
-2014-06-30,MK,North Macedonia,1.0811
+2014-06-30,MK,North Macedonia,1.1135
 2014-06-30,MT,Malta,3.0569
 2014-06-30,MX,Mexico,0.5966
 2014-06-30,MY,Malaysia,6.5642
@@ -5831,20 +5831,20 @@ date,country_code,country,price
 2014-06-30,TR,Türkiye,2.1985
 2014-06-30,US,United States,4.3998
 2014-06-30,XM,Euro area,0.2161
-2014-06-30,XW,World,2.4227
+2014-06-30,XW,World,2.4254
 2014-06-30,ZA,South Africa,1.44
-2014-09-30,4T,Emerging market economies (aggregate),0.7933
+2014-09-30,4T,Emerging market economies (aggregate),0.8009
 2014-09-30,5R,Advanced economies,2.0649
 2014-09-30,AT,Austria,0.7394
 2014-09-30,AU,Australia,6.3721
-2014-09-30,BE,Belgium,-0.7328
+2014-09-30,BE,Belgium,-0.737
 2014-09-30,BG,Bulgaria,2.5773
-2014-09-30,BR,Brazil,-0.0354
+2014-09-30,BR,Brazil,0.0977
 2014-09-30,CA,Canada,3.4008
 2014-09-30,CH,Switzerland,2.5834
 2014-09-30,CL,Chile,11.9486
 2014-09-30,CN,China,-1.4369
-2014-09-30,CO,Colombia,4.8257
+2014-09-30,CO,Colombia,4.6261
 2014-09-30,CY,Cyprus,-7.7063
 2014-09-30,CZ,Czechia,2.1433
 2014-09-30,DE,Germany,2.0679
@@ -5857,7 +5857,7 @@ date,country_code,country,price
 2014-09-30,GR,Greece,-6.3075
 2014-09-30,HK,Hong Kong SAR,1.464
 2014-09-30,HR,Croatia,-1.6038
-2014-09-30,HU,Hungary,4.6404
+2014-09-30,HU,Hungary,4.8098
 2014-09-30,ID,Indonesia,2.0847
 2014-09-30,IE,Ireland,18.7985
 2014-09-30,IL,Israel,5.2285
@@ -5870,7 +5870,7 @@ date,country_code,country,price
 2014-09-30,LU,Luxembourg,4.3427
 2014-09-30,LV,Latvia,9.7359
 2014-09-30,MA,Morocco,0.0406
-2014-09-30,MK,North Macedonia,2.8601
+2014-09-30,MK,North Macedonia,2.8711
 2014-09-30,MT,Malta,0.1597
 2014-09-30,MX,Mexico,-0.7645
 2014-09-30,MY,Malaysia,5.6591
@@ -5892,20 +5892,20 @@ date,country_code,country,price
 2014-09-30,TR,Türkiye,3.2373
 2014-09-30,US,United States,3.4538
 2014-09-30,XM,Euro area,0.4674
-2014-09-30,XW,World,1.4664
+2014-09-30,XW,World,1.47
 2014-09-30,ZA,South Africa,0.8566
-2014-12-31,4T,Emerging market economies (aggregate),0.023
+2014-12-31,4T,Emerging market economies (aggregate),0.0357
 2014-12-31,5R,Advanced economies,2.3344
 2014-12-31,AT,Austria,0.9954
 2014-12-31,AU,Australia,4.9468
-2014-12-31,BE,Belgium,0.8141
+2014-12-31,BE,Belgium,0.812
 2014-12-31,BG,Bulgaria,3.4652
-2014-12-31,BR,Brazil,-1.4019
+2014-12-31,BR,Brazil,-1.2282
 2014-12-31,CA,Canada,3.5441
 2014-12-31,CH,Switzerland,2.9926
 2014-12-31,CL,Chile,9.1029
 2014-12-31,CN,China,-5.0078
-2014-12-31,CO,Colombia,3.6909
+2014-12-31,CO,Colombia,3.7734
 2014-12-31,CY,Cyprus,-7.376
 2014-12-31,CZ,Czechia,3.2844
 2014-12-31,DE,Germany,2.8984
@@ -5918,7 +5918,7 @@ date,country_code,country,price
 2014-12-31,GR,Greece,-3.7725
 2014-12-31,HK,Hong Kong SAR,6.5388
 2014-12-31,HR,Croatia,-1.536
-2014-12-31,HU,Hungary,9.1884
+2014-12-31,HU,Hungary,9.042
 2014-12-31,ID,Indonesia,-0.1797
 2014-12-31,IE,Ireland,19.6107
 2014-12-31,IL,Israel,5.1111
@@ -5931,7 +5931,7 @@ date,country_code,country,price
 2014-12-31,LU,Luxembourg,5.1579
 2014-12-31,LV,Latvia,-5.047
 2014-12-31,MA,Morocco,-1.2275
-2014-12-31,MK,North Macedonia,-1.1014
+2014-12-31,MK,North Macedonia,-1.112
 2014-12-31,MT,Malta,4.9527
 2014-12-31,MX,Mexico,-0.3265
 2014-12-31,MY,Malaysia,5.7047
@@ -5953,20 +5953,20 @@ date,country_code,country,price
 2014-12-31,TR,Türkiye,4.3199
 2014-12-31,US,United States,3.5989
 2014-12-31,XM,Euro area,0.7176
-2014-12-31,XW,World,1.2384
+2014-12-31,XW,World,1.2446
 2014-12-31,ZA,South Africa,0.8261
-2015-03-31,4T,Emerging market economies (aggregate),-0.9589
+2015-03-31,4T,Emerging market economies (aggregate),-0.9501
 2015-03-31,5R,Advanced economies,3.3753
 2015-03-31,AT,Austria,2.6979
 2015-03-31,AU,Australia,5.5336
-2015-03-31,BE,Belgium,1.0086
+2015-03-31,BE,Belgium,1.0091
 2015-03-31,BG,Bulgaria,2.7891
-2015-03-31,BR,Brazil,-4.3481
+2015-03-31,BR,Brazil,-4.1774
 2015-03-31,CA,Canada,5.093
 2015-03-31,CH,Switzerland,4.2305
 2015-03-31,CL,Chile,8.6724
 2015-03-31,CN,China,-6.9355
-2015-03-31,CO,Colombia,3.3646
+2015-03-31,CO,Colombia,3.2005
 2015-03-31,CY,Cyprus,-4.9455
 2015-03-31,CZ,Czechia,3.4146
 2015-03-31,DE,Germany,4.1975
@@ -5979,7 +5979,7 @@ date,country_code,country,price
 2015-03-31,GR,Greece,-1.7767
 2015-03-31,HK,Hong Kong SAR,13.5445
 2015-03-31,HR,Croatia,-1.3253
-2015-03-31,HU,Hungary,10.3637
+2015-03-31,HU,Hungary,10.1562
 2015-03-31,ID,Indonesia,-0.2568
 2015-03-31,IE,Ireland,18.2271
 2015-03-31,IL,Israel,4.9553
@@ -5992,7 +5992,7 @@ date,country_code,country,price
 2015-03-31,LU,Luxembourg,7.0532
 2015-03-31,LV,Latvia,-6.4888
 2015-03-31,MA,Morocco,-1.9429
-2015-03-31,MK,North Macedonia,2.3824
+2015-03-31,MK,North Macedonia,2.3822
 2015-03-31,MT,Malta,1.9253
 2015-03-31,MX,Mexico,1.2135
 2015-03-31,MY,Malaysia,8.4775
@@ -6014,20 +6014,20 @@ date,country_code,country,price
 2015-03-31,TR,Türkiye,7.3041
 2015-03-31,US,United States,4.9227
 2015-03-31,XM,Euro area,1.4136
-2015-03-31,XW,World,1.2965
+2015-03-31,XW,World,1.3007
 2015-03-31,ZA,South Africa,1.9457
-2015-06-30,4T,Emerging market economies (aggregate),-1.7379
+2015-06-30,4T,Emerging market economies (aggregate),-1.7262
 2015-06-30,5R,Advanced economies,3.7334
 2015-06-30,AT,Austria,0.4397
 2015-06-30,AU,Australia,8.1474
-2015-06-30,BE,Belgium,1.2576
+2015-06-30,BE,Belgium,1.2529
 2015-06-30,BG,Bulgaria,2.3072
-2015-06-30,BR,Brazil,-6.7953
+2015-06-30,BR,Brazil,-6.6334
 2015-06-30,CA,Canada,6.2616
 2015-06-30,CH,Switzerland,2.9412
 2015-06-30,CL,Chile,8.9676
 2015-06-30,CN,China,-7.3296
-2015-06-30,CO,Colombia,5.6392
+2015-06-30,CO,Colombia,5.7348
 2015-06-30,CY,Cyprus,-3.0052
 2015-06-30,CZ,Czechia,3.0523
 2015-06-30,DE,Germany,3.4376
@@ -6040,7 +6040,7 @@ date,country_code,country,price
 2015-06-30,GR,Greece,-2.8867
 2015-06-30,HK,Hong Kong SAR,17.4056
 2015-06-30,HR,Croatia,-4.3358
-2015-06-30,HU,Hungary,12.5063
+2015-06-30,HU,Hungary,12.3118
 2015-06-30,ID,Indonesia,-1.0417
 2015-06-30,IE,Ireland,14.3207
 2015-06-30,IL,Israel,5.3232
@@ -6053,7 +6053,7 @@ date,country_code,country,price
 2015-06-30,LU,Luxembourg,4.7984
 2015-06-30,LV,Latvia,-5.4257
 2015-06-30,MA,Morocco,-2.0402
-2015-06-30,MK,North Macedonia,-0.2843
+2015-06-30,MK,North Macedonia,-0.3162
 2015-06-30,MT,Malta,2.3404
 2015-06-30,MX,Mexico,4.5867
 2015-06-30,MY,Malaysia,4.8501
@@ -6075,20 +6075,20 @@ date,country_code,country,price
 2015-06-30,TR,Türkiye,8.2081
 2015-06-30,US,United States,5.4168
 2015-06-30,XM,Euro area,0.9739
-2015-06-30,XW,World,1.0986
+2015-06-30,XW,World,1.1043
 2015-06-30,ZA,South Africa,1.4636
-2015-09-30,4T,Emerging market economies (aggregate),-1.0085
+2015-09-30,4T,Emerging market economies (aggregate),-0.9988
 2015-09-30,5R,Advanced economies,4.0291
 2015-09-30,AT,Austria,3.1118
 2015-09-30,AU,Australia,9.0721
-2015-09-30,BE,Belgium,1.8892
+2015-09-30,BE,Belgium,1.8936
 2015-09-30,BG,Bulgaria,2.0769
-2015-09-30,BR,Brazil,-9.0621
+2015-09-30,BR,Brazil,-8.9219
 2015-09-30,CA,Canada,7.2729
 2015-09-30,CH,Switzerland,3.5903
 2015-09-30,CL,Chile,6.8579
 2015-09-30,CN,China,-4.7993
-2015-09-30,CO,Colombia,3.9564
+2015-09-30,CO,Colombia,4.0763
 2015-09-30,CY,Cyprus,-0.8461
 2015-09-30,CZ,Czechia,3.77
 2015-09-30,DE,Germany,3.6749
@@ -6101,7 +6101,7 @@ date,country_code,country,price
 2015-09-30,GR,Greece,-4.1061
 2015-09-30,HK,Hong Kong SAR,13.8983
 2015-09-30,HR,Croatia,-2.3722
-2015-09-30,HU,Hungary,15.5735
+2015-09-30,HU,Hungary,15.2169
 2015-09-30,ID,Indonesia,-1.5197
 2015-09-30,IE,Ireland,8.8684
 2015-09-30,IL,Israel,7.26
@@ -6114,7 +6114,7 @@ date,country_code,country,price
 2015-09-30,LU,Luxembourg,4.9363
 2015-09-30,LV,Latvia,-7.8284
 2015-09-30,MA,Morocco,-1.7546
-2015-09-30,MK,North Macedonia,-3.1941
+2015-09-30,MK,North Macedonia,-3.1837
 2015-09-30,MT,Malta,7.2882
 2015-09-30,MX,Mexico,7.51
 2015-09-30,MY,Malaysia,3.8096
@@ -6136,20 +6136,20 @@ date,country_code,country,price
 2015-09-30,TR,Türkiye,7.6128
 2015-09-30,US,United States,5.3761
 2015-09-30,XM,Euro area,1.3614
-2015-09-30,XW,World,1.5949
+2015-09-30,XW,World,1.5997
 2015-09-30,ZA,South Africa,1.3637
-2015-12-31,4T,Emerging market economies (aggregate),-0.7813
+2015-12-31,4T,Emerging market economies (aggregate),-0.7719
 2015-12-31,5R,Advanced economies,4.0884
 2015-12-31,AT,Austria,6.7985
 2015-12-31,AU,Australia,6.8479
-2015-12-31,BE,Belgium,0.8045
+2015-12-31,BE,Belgium,0.8072
 2015-12-31,BG,Bulgaria,4.5094
-2015-12-31,BR,Brazil,-10.8149
+2015-12-31,BR,Brazil,-10.7073
 2015-12-31,CA,Canada,8.0437
 2015-12-31,CH,Switzerland,2.5969
 2015-12-31,CL,Chile,8.9708
 2015-12-31,CN,China,-1.7629
-2015-12-31,CO,Colombia,1.4472
+2015-12-31,CO,Colombia,1.4919
 2015-12-31,CY,Cyprus,-0.0802
 2015-12-31,CZ,Czechia,4.3867
 2015-12-31,DE,Germany,5.3875
@@ -6162,7 +6162,7 @@ date,country_code,country,price
 2015-12-31,GR,Greece,-4.5294
 2015-12-31,HK,Hong Kong SAR,4.6594
 2015-12-31,HR,Croatia,-1.169
-2015-12-31,HU,Hungary,14.1334
+2015-12-31,HU,Hungary,14.3587
 2015-12-31,ID,Indonesia,-0.1891
 2015-12-31,IE,Ireland,6.9899
 2015-12-31,IL,Israel,8.5586
@@ -6170,12 +6170,12 @@ date,country_code,country,price
 2015-12-31,IS,Iceland,6.9469
 2015-12-31,IT,Italy,-2.2007
 2015-12-31,JP,Japan,1.7639
-2015-12-31,KR,Korea,3.3917
+2015-12-31,KR,Korea,3.3916
 2015-12-31,LT,Lithuania,3.6639
 2015-12-31,LU,Luxembourg,2.8706
 2015-12-31,LV,Latvia,6.5196
 2015-12-31,MA,Morocco,-0.6744
-2015-12-31,MK,North Macedonia,1.4845
+2015-12-31,MK,North Macedonia,1.4844
 2015-12-31,MT,Malta,6.9727
 2015-12-31,MX,Mexico,7.7701
 2015-12-31,MY,Malaysia,3.777
@@ -6197,20 +6197,20 @@ date,country_code,country,price
 2015-12-31,TR,Türkiye,6.9372
 2015-12-31,US,United States,4.9584
 2015-12-31,XM,Euro area,2.4812
-2015-12-31,XW,World,1.7303
+2015-12-31,XW,World,1.7348
 2015-12-31,ZA,South Africa,1.7693
-2016-03-31,4T,Emerging market economies (aggregate),-0.5714
+2016-03-31,4T,Emerging market economies (aggregate),-0.5643
 2016-03-31,5R,Advanced economies,4.0485
 2016-03-31,AT,Austria,7.0486
 2016-03-31,AU,Australia,5.433
-2016-03-31,BE,Belgium,0.6782
+2016-03-31,BE,Belgium,0.6769
 2016-03-31,BG,Bulgaria,5.2848
-2016-03-31,BR,Brazil,-11.3424
+2016-03-31,BR,Brazil,-11.2753
 2016-03-31,CA,Canada,10.4197
 2016-03-31,CH,Switzerland,2.4123
 2016-03-31,CL,Chile,7.3032
 2016-03-31,CN,China,1.2139
-2016-03-31,CO,Colombia,2.3329
+2016-03-31,CO,Colombia,2.3306
 2016-03-31,CY,Cyprus,0.5335
 2016-03-31,CZ,Czechia,4.2942
 2016-03-31,DE,Germany,5.9486
@@ -6223,7 +6223,7 @@ date,country_code,country,price
 2016-03-31,GR,Greece,-3.469
 2016-03-31,HK,Hong Kong SAR,-7.5911
 2016-03-31,HR,Croatia,1.4303
-2016-03-31,HU,Hungary,16.4916
+2016-03-31,HU,Hungary,16.9414
 2016-03-31,ID,Indonesia,-0.1755
 2016-03-31,IE,Ireland,7.7035
 2016-03-31,IL,Israel,8.0728
@@ -6236,7 +6236,7 @@ date,country_code,country,price
 2016-03-31,LU,Luxembourg,4.7081
 2016-03-31,LV,Latvia,7.5446
 2016-03-31,MA,Morocco,-0.4208
-2016-03-31,MK,North Macedonia,2.3448
+2016-03-31,MK,North Macedonia,2.3445
 2016-03-31,MT,Malta,4.8139
 2016-03-31,MX,Mexico,6.6868
 2016-03-31,MY,Malaysia,3.6746
@@ -6258,20 +6258,20 @@ date,country_code,country,price
 2016-03-31,TR,Türkiye,5.2595
 2016-03-31,US,United States,4.2593
 2016-03-31,XM,Euro area,3.4727
-2016-03-31,XW,World,1.7995
+2016-03-31,XW,World,1.803
 2016-03-31,ZA,South Africa,-0.5764
-2016-06-30,4T,Emerging market economies (aggregate),0.9519
+2016-06-30,4T,Emerging market economies (aggregate),0.9538
 2016-06-30,5R,Advanced economies,4.3
 2016-06-30,AT,Austria,8.8719
 2016-06-30,AU,Australia,3.0206
-2016-06-30,BE,Belgium,0.1746
+2016-06-30,BE,Belgium,0.175
 2016-06-30,BG,Bulgaria,8.4677
-2016-06-30,BR,Brazil,-10.8985
+2016-06-30,BR,Brazil,-10.8836
 2016-06-30,CA,Canada,13.5581
 2016-06-30,CH,Switzerland,1.1894
 2016-06-30,CL,Chile,3.1176
 2016-06-30,CN,China,3.5591
-2016-06-30,CO,Colombia,-0.1454
+2016-06-30,CO,Colombia,-0.2263
 2016-06-30,CY,Cyprus,0.5863
 2016-06-30,CZ,Czechia,5.5169
 2016-06-30,DE,Germany,6.7202
@@ -6284,7 +6284,7 @@ date,country_code,country,price
 2016-06-30,GR,Greece,-1.6011
 2016-06-30,HK,Hong Kong SAR,-10.3085
 2016-06-30,HR,Croatia,3.1127
-2016-06-30,HU,Hungary,13.5031
+2016-06-30,HU,Hungary,13.8616
 2016-06-30,ID,Indonesia,-0.0701
 2016-06-30,IE,Ireland,6.1536
 2016-06-30,IL,Israel,8.2522
@@ -6297,7 +6297,7 @@ date,country_code,country,price
 2016-06-30,LU,Luxembourg,5.7357
 2016-06-30,LV,Latvia,10.283
 2016-06-30,MA,Morocco,-1.2379
-2016-06-30,MK,North Macedonia,1.5435
+2016-06-30,MK,North Macedonia,1.5434
 2016-06-30,MT,Malta,6.1836
 2016-06-30,MX,Mexico,5.1012
 2016-06-30,MY,Malaysia,5.0994
@@ -6319,20 +6319,20 @@ date,country_code,country,price
 2016-06-30,TR,Türkiye,5.4794
 2016-06-30,US,United States,4.2499
 2016-06-30,XM,Euro area,3.8746
-2016-06-30,XW,World,2.683
+2016-06-30,XW,World,2.6839
 2016-06-30,ZA,South Africa,-1.1504
-2016-09-30,4T,Emerging market economies (aggregate),1.8563
+2016-09-30,4T,Emerging market economies (aggregate),1.8552
 2016-09-30,5R,Advanced economies,4.1331
 2016-09-30,AT,Austria,6.583
 2016-09-30,AU,Australia,2.1651
-2016-09-30,BE,Belgium,0.0078
+2016-09-30,BE,Belgium,0.0038
 2016-09-30,BG,Bulgaria,9.1811
-2016-09-30,BR,Brazil,-10.6817
+2016-09-30,BR,Brazil,-10.7144
 2016-09-30,CA,Canada,15.1659
 2016-09-30,CH,Switzerland,0.1077
 2016-09-30,CL,Chile,0.0662
 2016-09-30,CN,China,5.6231
-2016-09-30,CO,Colombia,0.7528
+2016-09-30,CO,Colombia,0.6668
 2016-09-30,CY,Cyprus,-0.8999
 2016-09-30,CZ,Czechia,6.5081
 2016-09-30,DE,Germany,7.6777
@@ -6345,7 +6345,7 @@ date,country_code,country,price
 2016-09-30,GR,Greece,-0.7307
 2016-09-30,HK,Hong Kong SAR,-8.327
 2016-09-30,HR,Croatia,3.0454
-2016-09-30,HU,Hungary,11.6699
+2016-09-30,HU,Hungary,12.0788
 2016-09-30,ID,Indonesia,-0.2707
 2016-09-30,IE,Ireland,7.3415
 2016-09-30,IL,Israel,8.7924
@@ -6353,12 +6353,12 @@ date,country_code,country,price
 2016-09-30,IS,Iceland,11.41
 2016-09-30,IT,Italy,0.0163
 2016-09-30,JP,Japan,2.2713
-2016-09-30,KR,Korea,1.3106
+2016-09-30,KR,Korea,1.3105
 2016-09-30,LT,Lithuania,4.5707
 2016-09-30,LU,Luxembourg,5.5948
 2016-09-30,LV,Latvia,9.4374
 2016-09-30,MA,Morocco,1.6805
-2016-09-30,MK,North Macedonia,0.4532
+2016-09-30,MK,North Macedonia,0.4424
 2016-09-30,MT,Malta,3.9332
 2016-09-30,MX,Mexico,3.216
 2016-09-30,MY,Malaysia,5.4021
@@ -6380,20 +6380,20 @@ date,country_code,country,price
 2016-09-30,TR,Türkiye,4.1495
 2016-09-30,US,United States,4.1419
 2016-09-30,XM,Euro area,4.1091
-2016-09-30,XW,World,3.0311
+2016-09-30,XW,World,3.0305
 2016-09-30,ZA,South Africa,-1.076
-2016-12-31,4T,Emerging market economies (aggregate),3.0028
+2016-12-31,4T,Emerging market economies (aggregate),2.9944
 2016-12-31,5R,Advanced economies,3.7917
 2016-12-31,AT,Austria,3.1432
 2016-12-31,AU,Australia,6.0924
-2016-12-31,BE,Belgium,0.5535
+2016-12-31,BE,Belgium,0.549
 2016-12-31,BG,Bulgaria,8.425
-2016-12-31,BR,Brazil,-9.2231
+2016-12-31,BR,Brazil,-9.2942
 2016-12-31,CA,Canada,14.4206
 2016-12-31,CH,Switzerland,-1.1517
 2016-12-31,CL,Chile,0.7492
 2016-12-31,CN,China,7.0826
-2016-12-31,CO,Colombia,3.3564
+2016-12-31,CO,Colombia,3.1846
 2016-12-31,CY,Cyprus,0.0138
 2016-12-31,CZ,Czechia,9.3835
 2016-12-31,DE,Germany,7.3732
@@ -6406,7 +6406,7 @@ date,country_code,country,price
 2016-12-31,GR,Greece,-0.5852
 2016-12-31,HK,Hong Kong SAR,3.019
 2016-12-31,HR,Croatia,1.2267
-2016-12-31,HU,Hungary,10.3977
+2016-12-31,HU,Hungary,10.1742
 2016-12-31,ID,Indonesia,-0.8944
 2016-12-31,IE,Ireland,8.6119
 2016-12-31,IL,Israel,7.0874
@@ -6419,7 +6419,7 @@ date,country_code,country,price
 2016-12-31,LU,Luxembourg,6.983
 2016-12-31,LV,Latvia,6.1516
 2016-12-31,MA,Morocco,2.539
-2016-12-31,MK,North Macedonia,1.8443
+2016-12-31,MK,North Macedonia,1.8441
 2016-12-31,MT,Malta,4.1689
 2016-12-31,MX,Mexico,2.5425
 2016-12-31,MY,Malaysia,5.2576
@@ -6441,20 +6441,20 @@ date,country_code,country,price
 2016-12-31,TR,Türkiye,3.7956
 2016-12-31,US,United States,3.5201
 2016-12-31,XM,Euro area,3.7754
-2016-12-31,XW,World,3.4124
+2016-12-31,XW,World,3.4083
 2016-12-31,ZA,South Africa,-2.5795
-2017-03-31,4T,Emerging market economies (aggregate),3.064
+2017-03-31,4T,Emerging market economies (aggregate),3.0576
 2017-03-31,5R,Advanced economies,3.3475
 2017-03-31,AT,Austria,0.2552
 2017-03-31,AU,Australia,7.887
-2017-03-31,BE,Belgium,1.3085
+2017-03-31,BE,Belgium,1.3038
 2017-03-31,BG,Bulgaria,7.2124
-2017-03-31,BR,Brazil,-7.149
+2017-03-31,BR,Brazil,-7.2512
 2017-03-31,CA,Canada,15.4339
 2017-03-31,CH,Switzerland,-2.8047
 2017-03-31,CL,Chile,3.1997
 2017-03-31,CN,China,6.6247
-2017-03-31,CO,Colombia,0.5344
+2017-03-31,CO,Colombia,0.6816
 2017-03-31,CY,Cyprus,-1.2689
 2017-03-31,CZ,Czechia,10.1416
 2017-03-31,DE,Germany,5.2325
@@ -6467,7 +6467,7 @@ date,country_code,country,price
 2017-03-31,GR,Greece,-3.2358
 2017-03-31,HK,Hong Kong SAR,14.0072
 2017-03-31,HR,Croatia,-1.2995
-2017-03-31,HU,Hungary,8.9074
+2017-03-31,HU,Hungary,8.5762
 2017-03-31,ID,Indonesia,-0.9831
 2017-03-31,IE,Ireland,8.7046
 2017-03-31,IL,Israel,4.6988
@@ -6480,7 +6480,7 @@ date,country_code,country,price
 2017-03-31,LU,Luxembourg,5.3703
 2017-03-31,LV,Latvia,5.9505
 2017-03-31,MA,Morocco,3.9332
-2017-03-31,MK,North Macedonia,-4.3497
+2017-03-31,MK,North Macedonia,-4.3597
 2017-03-31,MT,Malta,3.6812
 2017-03-31,MX,Mexico,2.2723
 2017-03-31,MY,Malaysia,2.4213
@@ -6502,20 +6502,20 @@ date,country_code,country,price
 2017-03-31,TR,Türkiye,1.5482
 2017-03-31,US,United States,2.9156
 2017-03-31,XM,Euro area,2.6121
-2017-03-31,XW,World,3.2044
+2017-03-31,XW,World,3.2012
 2017-03-31,ZA,South Africa,-2.454
-2017-06-30,4T,Emerging market economies (aggregate),3.1486
+2017-06-30,4T,Emerging market economies (aggregate),3.139
 2017-06-30,5R,Advanced economies,3.5615
 2017-06-30,AT,Austria,1.677
 2017-06-30,AU,Australia,8.1016
-2017-06-30,BE,Belgium,1.0839
+2017-06-30,BE,Belgium,1.0869
 2017-06-30,BG,Bulgaria,6.2345
-2017-06-30,BR,Brazil,-5.5944
+2017-06-30,BR,Brazil,-5.7111
 2017-06-30,CA,Canada,15.3967
 2017-06-30,CH,Switzerland,-0.3456
 2017-06-30,CL,Chile,5.693
 2017-06-30,CN,China,6.5185
-2017-06-30,CO,Colombia,2.2357
+2017-06-30,CO,Colombia,2.1816
 2017-06-30,CY,Cyprus,0.0671
 2017-06-30,CZ,Czechia,10.8695
 2017-06-30,DE,Germany,4.3915
@@ -6528,7 +6528,7 @@ date,country_code,country,price
 2017-06-30,GR,Greece,-2.3116
 2017-06-30,HK,Hong Kong SAR,18.7077
 2017-06-30,HR,Croatia,3.1073
-2017-06-30,HU,Hungary,9.8043
+2017-06-30,HU,Hungary,9.547
 2017-06-30,ID,Indonesia,-1.0715
 2017-06-30,IE,Ireland,10.2947
 2017-06-30,IL,Israel,4.2543
@@ -6536,12 +6536,12 @@ date,country_code,country,price
 2017-06-30,IS,Iceland,21.0457
 2017-06-30,IT,Italy,-2.3931
 2017-06-30,JP,Japan,1.5863
-2017-06-30,KR,Korea,-0.6693
+2017-06-30,KR,Korea,-0.6694
 2017-06-30,LT,Lithuania,6.4822
 2017-06-30,LU,Luxembourg,4.5512
 2017-06-30,LV,Latvia,5.8426
 2017-06-30,MA,Morocco,3.9237
-2017-06-30,MK,North Macedonia,-3.545
+2017-06-30,MK,North Macedonia,-3.5554
 2017-06-30,MT,Malta,4.4989
 2017-06-30,MX,Mexico,1.3042
 2017-06-30,MY,Malaysia,2.8725
@@ -6563,20 +6563,20 @@ date,country_code,country,price
 2017-06-30,TR,Türkiye,0.2161
 2017-06-30,US,United States,3.8725
 2017-06-30,XM,Euro area,2.7583
-2017-06-30,XW,World,3.3613
+2017-06-30,XW,World,3.3565
 2017-06-30,ZA,South Africa,-0.9637
-2017-09-30,4T,Emerging market economies (aggregate),2.5353
+2017-09-30,4T,Emerging market economies (aggregate),2.5269
 2017-09-30,5R,Advanced economies,3.5188
 2017-09-30,AT,Austria,2.1328
 2017-09-30,AU,Australia,6.3781
 2017-09-30,BE,Belgium,2.0979
 2017-09-30,BG,Bulgaria,7.2588
-2017-09-30,BR,Brazil,-4.1829
+2017-09-30,BR,Brazil,-4.298
 2017-09-30,CA,Canada,13.4582
 2017-09-30,CH,Switzerland,2.1078
 2017-09-30,CL,Chile,6.969
 2017-09-30,CN,China,5.2201
-2017-09-30,CO,Colombia,2.6208
+2017-09-30,CO,Colombia,2.6895
 2017-09-30,CY,Cyprus,2.0264
 2017-09-30,CZ,Czechia,9.7736
 2017-09-30,DE,Germany,4.1224
@@ -6589,7 +6589,7 @@ date,country_code,country,price
 2017-09-30,GR,Greece,-1.6063
 2017-09-30,HK,Hong Kong SAR,15.618
 2017-09-30,HR,Croatia,2.8228
-2017-09-30,HU,Hungary,9.5694
+2017-09-30,HU,Hungary,9.1394
 2017-09-30,ID,Indonesia,-0.4711
 2017-09-30,IE,Ireland,11.5147
 2017-09-30,IL,Israel,3.9619
@@ -6624,20 +6624,20 @@ date,country_code,country,price
 2017-09-30,TR,Türkiye,-0.4764
 2017-09-30,US,United States,3.9595
 2017-09-30,XM,Euro area,2.8362
-2017-09-30,XW,World,3.033
+2017-09-30,XW,World,3.0289
 2017-09-30,ZA,South Africa,-0.5869
-2017-12-31,4T,Emerging market economies (aggregate),1.5171
+2017-12-31,4T,Emerging market economies (aggregate),1.5101
 2017-12-31,5R,Advanced economies,3.3008
 2017-12-31,AT,Austria,2.4657
 2017-12-31,AU,Australia,2.97
-2017-12-31,BE,Belgium,1.0281
+2017-12-31,BE,Belgium,1.0316
 2017-12-31,BG,Bulgaria,5.2597
-2017-12-31,BR,Brazil,-3.8152
+2017-12-31,BR,Brazil,-3.9087
 2017-12-31,CA,Canada,11.9225
 2017-12-31,CH,Switzerland,2.5255
 2017-12-31,CL,Chile,7.5038
 2017-12-31,CN,China,3.263
-2017-12-31,CO,Colombia,2.5674
+2017-12-31,CO,Colombia,2.5561
 2017-12-31,CY,Cyprus,1.8442
 2017-12-31,CZ,Czechia,5.6669
 2017-12-31,DE,Germany,4.7238
@@ -6650,7 +6650,7 @@ date,country_code,country,price
 2017-12-31,GR,Greece,-1.2483
 2017-12-31,HK,Hong Kong SAR,11.8558
 2017-12-31,HR,Croatia,6.2586
-2017-12-31,HU,Hungary,10.3061
+2017-12-31,HU,Hungary,10.057
 2017-12-31,ID,Indonesia,0.0073
 2017-12-31,IE,Ireland,11.2291
 2017-12-31,IL,Israel,1.7562
@@ -6663,7 +6663,7 @@ date,country_code,country,price
 2017-12-31,LU,Luxembourg,2.7569
 2017-12-31,LV,Latvia,5.2544
 2017-12-31,MA,Morocco,-0.9549
-2017-12-31,MK,North Macedonia,-2.7212
+2017-12-31,MK,North Macedonia,-2.742
 2017-12-31,MT,Malta,3.6757
 2017-12-31,MX,Mexico,1.8497
 2017-12-31,MY,Malaysia,2.4898
@@ -6685,20 +6685,20 @@ date,country_code,country,price
 2017-12-31,TR,Türkiye,-2.312
 2017-12-31,US,United States,3.8386
 2017-12-31,XM,Euro area,3.2248
-2017-12-31,XW,World,2.4201
+2017-12-31,XW,World,2.4165
 2017-12-31,ZA,South Africa,-0.4353
-2018-03-31,4T,Emerging market economies (aggregate),1.5733
+2018-03-31,4T,Emerging market economies (aggregate),1.5675
 2018-03-31,5R,Advanced economies,3.1058
 2018-03-31,AT,Austria,5.4613
 2018-03-31,AU,Australia,0.0876
-2018-03-31,BE,Belgium,1.3377
+2018-03-31,BE,Belgium,1.3442
 2018-03-31,BG,Bulgaria,4.9354
-2018-03-31,BR,Brazil,-3.1407
+2018-03-31,BR,Brazil,-3.1974
 2018-03-31,CA,Canada,5.2778
 2018-03-31,CH,Switzerland,2.2909
 2018-03-31,CL,Chile,6.3465
 2018-03-31,CN,China,2.3376
-2018-03-31,CO,Colombia,2.6622
+2018-03-31,CO,Colombia,2.4179
 2018-03-31,CY,Cyprus,2.6397
 2018-03-31,CZ,Czechia,5.6027
 2018-03-31,DE,Germany,5.2071
@@ -6711,7 +6711,7 @@ date,country_code,country,price
 2018-03-31,GR,Greece,0.5954
 2018-03-31,HK,Hong Kong SAR,12.8977
 2018-03-31,HR,Croatia,7.6561
-2018-03-31,HU,Hungary,11.1939
+2018-03-31,HU,Hungary,11.3654
 2018-03-31,ID,Indonesia,0.4005
 2018-03-31,IE,Ireland,12.0782
 2018-03-31,IL,Israel,0.1783
@@ -6719,12 +6719,12 @@ date,country_code,country,price
 2018-03-31,IS,Iceland,10.4679
 2018-03-31,IT,Italy,-1.3061
 2018-03-31,JP,Japan,0.1999
-2018-03-31,KR,Korea,0.5377
+2018-03-31,KR,Korea,0.5378
 2018-03-31,LT,Lithuania,4.3224
 2018-03-31,LU,Luxembourg,6.0065
 2018-03-31,LV,Latvia,9.2122
 2018-03-31,MA,Morocco,-1.856
-2018-03-31,MK,North Macedonia,2.5337
+2018-03-31,MK,North Macedonia,2.5445
 2018-03-31,MT,Malta,4.3268
 2018-03-31,MX,Mexico,2.9651
 2018-03-31,MY,Malaysia,2.4733
@@ -6746,20 +6746,20 @@ date,country_code,country,price
 2018-03-31,TR,Türkiye,-1.9419
 2018-03-31,US,United States,3.9399
 2018-03-31,XM,Euro area,3.6407
-2018-03-31,XW,World,2.3408
+2018-03-31,XW,World,2.338
 2018-03-31,ZA,South Africa,-0.0881
-2018-06-30,4T,Emerging market economies (aggregate),1.2643
+2018-06-30,4T,Emerging market economies (aggregate),1.2652
 2018-06-30,5R,Advanced economies,2.5348
 2018-06-30,AT,Austria,2.9502
 2018-06-30,AU,Australia,-2.653
-2018-06-30,BE,Belgium,2.0141
+2018-06-30,BE,Belgium,2.0119
 2018-06-30,BG,Bulgaria,4.7745
-2018-06-30,BR,Brazil,-3.0095
+2018-06-30,BR,Brazil,-3.0191
 2018-06-30,CA,Canada,0.661
 2018-06-30,CH,Switzerland,2.2599
 2018-06-30,CL,Chile,7.3912
 2018-06-30,CN,China,2.2335
-2018-06-30,CO,Colombia,3.8615
+2018-06-30,CO,Colombia,4.0007
 2018-06-30,CY,Cyprus,0.5878
 2018-06-30,CZ,Czechia,5.6166
 2018-06-30,DE,Germany,4.7633
@@ -6772,7 +6772,7 @@ date,country_code,country,price
 2018-06-30,GR,Greece,0.7357
 2018-06-30,HK,Hong Kong SAR,12.7558
 2018-06-30,HR,Croatia,3.0094
-2018-06-30,HU,Hungary,10.5451
+2018-06-30,HU,Hungary,10.4759
 2018-06-30,ID,Indonesia,-0.1662
 2018-06-30,IE,Ireland,12.421
 2018-06-30,IL,Israel,-1.0564
@@ -6780,12 +6780,12 @@ date,country_code,country,price
 2018-06-30,IS,Iceland,4.4935
 2018-06-30,IT,Italy,-1.2591
 2018-06-30,JP,Japan,1.259
-2018-06-30,KR,Korea,0.4805
+2018-06-30,KR,Korea,0.4806
 2018-06-30,LT,Lithuania,4.6697
 2018-06-30,LU,Luxembourg,4.5555
 2018-06-30,LV,Latvia,6.1552
 2018-06-30,MA,Morocco,-2.2876
-2018-06-30,MK,North Macedonia,1.0394
+2018-06-30,MK,North Macedonia,1.0503
 2018-06-30,MT,Malta,5.2546
 2018-06-30,MX,Mexico,3.9221
 2018-06-30,MY,Malaysia,2.3028
@@ -6807,20 +6807,20 @@ date,country_code,country,price
 2018-06-30,TR,Türkiye,-3.9047
 2018-06-30,US,United States,3.1625
 2018-06-30,XM,Euro area,3.17
-2018-06-30,XW,World,1.9107
+2018-06-30,XW,World,1.9113
 2018-06-30,ZA,South Africa,-0.9597
-2018-09-30,4T,Emerging market economies (aggregate),1.8301
+2018-09-30,4T,Emerging market economies (aggregate),1.832
 2018-09-30,5R,Advanced economies,2.0406
 2018-09-30,AT,Austria,5.7397
 2018-09-30,AU,Australia,-3.7567
-2018-09-30,BE,Belgium,0.3631
+2018-09-30,BE,Belgium,0.3638
 2018-09-30,BG,Bulgaria,2.656
-2018-09-30,BR,Brazil,-3.3936
+2018-09-30,BR,Brazil,-3.3525
 2018-09-30,CA,Canada,-0.7983
 2018-09-30,CH,Switzerland,0.8043
 2018-09-30,CL,Chile,8.7366
 2018-09-30,CN,China,3.6349
-2018-09-30,CO,Colombia,1.6468
+2018-09-30,CO,Colombia,1.6199
 2018-09-30,CY,Cyprus,-0.5982
 2018-09-30,CZ,Czechia,6.2739
 2018-09-30,DE,Germany,5.0169
@@ -6833,7 +6833,7 @@ date,country_code,country,price
 2018-09-30,GR,Greece,1.292
 2018-09-30,HK,Hong Kong SAR,13.0111
 2018-09-30,HR,Croatia,5.335
-2018-09-30,HU,Hungary,11.043
+2018-09-30,HU,Hungary,10.9918
 2018-09-30,ID,Indonesia,-0.1975
 2018-09-30,IE,Ireland,8.2915
 2018-09-30,IL,Israel,-3.0499
@@ -6846,7 +6846,7 @@ date,country_code,country,price
 2018-09-30,LU,Luxembourg,5.7295
 2018-09-30,LV,Latvia,4.242
 2018-09-30,MA,Morocco,-1.8051
-2018-09-30,MK,North Macedonia,1.7386
+2018-09-30,MK,North Macedonia,1.7599
 2018-09-30,MT,Malta,4.2246
 2018-09-30,MX,Mexico,3.9422
 2018-09-30,MY,Malaysia,2.2507
@@ -6868,20 +6868,20 @@ date,country_code,country,price
 2018-09-30,TR,Türkiye,-9.5878
 2018-09-30,US,United States,2.6883
 2018-09-30,XM,Euro area,2.8045
-2018-09-30,XW,World,1.9404
+2018-09-30,XW,World,1.9414
 2018-09-30,ZA,South Africa,-1.5704
-2018-12-31,4T,Emerging market economies (aggregate),2.476
+2018-12-31,4T,Emerging market economies (aggregate),2.4826
 2018-12-31,5R,Advanced economies,1.9924
 2018-12-31,AT,Austria,5.1505
 2018-12-31,AU,Australia,-6.789
-2018-12-31,BE,Belgium,0.102
+2018-12-31,BE,Belgium,0.0945
 2018-12-31,BG,Bulgaria,2.3402
-2018-12-31,BR,Brazil,-2.5345
+2018-12-31,BR,Brazil,-2.4386
 2018-12-31,CA,Canada,-0.2621
 2018-12-31,CH,Switzerland,2.7267
 2018-12-31,CL,Chile,7.0403
 2018-12-31,CN,China,4.9987
-2018-12-31,CO,Colombia,-0.0632
+2018-12-31,CO,Colombia,-0.0872
 2018-12-31,CY,Cyprus,0.0671
 2018-12-31,CZ,Czechia,7.6937
 2018-12-31,DE,Germany,4.1688
@@ -6894,7 +6894,7 @@ date,country_code,country,price
 2018-12-31,GR,Greece,2.0712
 2018-12-31,HK,Hong Kong SAR,3.1857
 2018-12-31,HR,Croatia,3.8521
-2018-12-31,HU,Hungary,11.8146
+2018-12-31,HU,Hungary,12.0335
 2018-12-31,ID,Indonesia,-0.4666
 2018-12-31,IE,Ireland,6.474
 2018-12-31,IL,Israel,-2.5099
@@ -6907,7 +6907,7 @@ date,country_code,country,price
 2018-12-31,LU,Luxembourg,6.9057
 2018-12-31,LV,Latvia,7.9201
 2018-12-31,MA,Morocco,-0.0805
-2018-12-31,MK,North Macedonia,1.1912
+2018-12-31,MK,North Macedonia,1.2126
 2018-12-31,MT,Malta,4.469
 2018-12-31,MX,Mexico,4.2926
 2018-12-31,MY,Malaysia,2.2088
@@ -6929,20 +6929,20 @@ date,country_code,country,price
 2018-12-31,TR,Türkiye,-12.6747
 2018-12-31,US,United States,2.3789
 2018-12-31,XM,Euro area,2.8574
-2018-12-31,XW,World,2.2384
+2018-12-31,XW,World,2.2417
 2018-12-31,ZA,South Africa,-1.5786
-2019-03-31,4T,Emerging market economies (aggregate),2.756
+2019-03-31,4T,Emerging market economies (aggregate),2.7637
 2019-03-31,5R,Advanced economies,1.7688
 2019-03-31,AT,Austria,3.1051
 2019-03-31,AU,Australia,-8.5595
-2019-03-31,BE,Belgium,1.1928
+2019-03-31,BE,Belgium,1.193
 2019-03-31,BG,Bulgaria,3.9086
-2019-03-31,BR,Brazil,-1.8604
+2019-03-31,BR,Brazil,-1.7139
 2019-03-31,CA,Canada,-1.01
 2019-03-31,CH,Switzerland,4.107
 2019-03-31,CL,Chile,7.5109
 2019-03-31,CN,China,5.6956
-2019-03-31,CO,Colombia,2.3705
+2019-03-31,CO,Colombia,2.4735
 2019-03-31,CY,Cyprus,1.1133
 2019-03-31,CZ,Czechia,6.8508
 2019-03-31,DE,Germany,3.8593
@@ -6955,7 +6955,7 @@ date,country_code,country,price
 2019-03-31,GR,Greece,4.7964
 2019-03-31,HK,Hong Kong SAR,-0.9006
 2019-03-31,HR,Croatia,7.3709
-2019-03-31,HU,Hungary,15.3891
+2019-03-31,HU,Hungary,14.9239
 2019-03-31,ID,Indonesia,-0.9682
 2019-03-31,IE,Ireland,3.5482
 2019-03-31,IL,Israel,-0.4427
@@ -6968,7 +6968,7 @@ date,country_code,country,price
 2019-03-31,LU,Luxembourg,3.7356
 2019-03-31,LV,Latvia,3.4259
 2019-03-31,MA,Morocco,-0.4253
-2019-03-31,MK,North Macedonia,0.4368
+2019-03-31,MK,North Macedonia,0.4367
 2019-03-31,MT,Malta,4.6997
 2019-03-31,MX,Mexico,4.7356
 2019-03-31,MY,Malaysia,2.8216
@@ -6990,20 +6990,20 @@ date,country_code,country,price
 2019-03-31,TR,Türkiye,-13.1957
 2019-03-31,US,United States,2.1549
 2019-03-31,XM,Euro area,2.719
-2019-03-31,XW,World,2.2632
+2019-03-31,XW,World,2.267
 2019-03-31,ZA,South Africa,-0.8874
-2019-06-30,4T,Emerging market economies (aggregate),2.028
+2019-06-30,4T,Emerging market economies (aggregate),2.0356
 2019-06-30,5R,Advanced economies,1.4856
 2019-06-30,AT,Austria,3.783
 2019-06-30,AU,Australia,-8.8231
-2019-06-30,BE,Belgium,1.1476
+2019-06-30,BE,Belgium,1.1452
 2019-06-30,BG,Bulgaria,1.6126
-2019-06-30,BR,Brazil,-1.313
+2019-06-30,BR,Brazil,-1.1123
 2019-06-30,CA,Canada,-1.9146
 2019-06-30,CH,Switzerland,2.9888
 2019-06-30,CL,Chile,5.0549
 2019-06-30,CN,China,4.4834
-2019-06-30,CO,Colombia,-0.1289
+2019-06-30,CO,Colombia,-0.3159
 2019-06-30,CY,Cyprus,2.432
 2019-06-30,CZ,Czechia,6.3191
 2019-06-30,DE,Germany,4.2125
@@ -7016,7 +7016,7 @@ date,country_code,country,price
 2019-06-30,GR,Greece,7.2451
 2019-06-30,HK,Hong Kong SAR,-0.2052
 2019-06-30,HR,Croatia,9.3618
-2019-06-30,HU,Hungary,15.3456
+2019-06-30,HU,Hungary,15.086
 2019-06-30,ID,Indonesia,-1.8255
 2019-06-30,IE,Ireland,1.3059
 2019-06-30,IL,Israel,0.0071
@@ -7029,7 +7029,7 @@ date,country_code,country,price
 2019-06-30,LU,Luxembourg,8.2544
 2019-06-30,LV,Latvia,4.4917
 2019-06-30,MA,Morocco,-0.7844
-2019-06-30,MK,North Macedonia,4.3032
+2019-06-30,MK,North Macedonia,4.3137
 2019-06-30,MT,Malta,4.1862
 2019-06-30,MX,Mexico,4.7624
 2019-06-30,MY,Malaysia,1.6836
@@ -7051,20 +7051,20 @@ date,country_code,country,price
 2019-06-30,TR,Türkiye,-13.0818
 2019-06-30,US,United States,1.8267
 2019-06-30,XM,Euro area,2.9351
-2019-06-30,XW,World,1.7602
+2019-06-30,XW,World,1.764
 2019-06-30,ZA,South Africa,-1.7465
-2019-09-30,4T,Emerging market economies (aggregate),1.4713
+2019-09-30,4T,Emerging market economies (aggregate),1.4839
 2019-09-30,5R,Advanced economies,1.7048
 2019-09-30,AT,Austria,0.8453
 2019-09-30,AU,Australia,-5.282
-2019-09-30,BE,Belgium,3.0769
+2019-09-30,BE,Belgium,3.0732
 2019-09-30,BG,Bulgaria,2.785
-2019-09-30,BR,Brazil,0.7018
+2019-09-30,BR,Brazil,0.9567
 2019-09-30,CA,Canada,-1.7138
 2019-09-30,CH,Switzerland,2.8813
 2019-09-30,CL,Chile,5.3637
 2019-09-30,CN,China,2.1067
-2019-09-30,CO,Colombia,1.9293
+2019-09-30,CO,Colombia,1.9074
 2019-09-30,CY,Cyprus,3.4578
 2019-09-30,CZ,Czechia,5.7203
 2019-09-30,DE,Germany,3.8637
@@ -7077,7 +7077,7 @@ date,country_code,country,price
 2019-09-30,GR,Greece,8.3543
 2019-09-30,HK,Hong Kong SAR,-4.4819
 2019-09-30,HR,Croatia,6.7463
-2019-09-30,HU,Hungary,13.1655
+2019-09-30,HU,Hungary,12.9172
 2019-09-30,ID,Indonesia,-2.082
 2019-09-30,IE,Ireland,1.0297
 2019-09-30,IL,Israel,1.4799
@@ -7090,7 +7090,7 @@ date,country_code,country,price
 2019-09-30,LU,Luxembourg,9.375
 2019-09-30,LV,Latvia,9.4742
 2019-09-30,MA,Morocco,-0.2712
-2019-09-30,MK,North Macedonia,1.0256
+2019-09-30,MK,North Macedonia,1.0046
 2019-09-30,MT,Malta,4.4291
 2019-09-30,MX,Mexico,4.966
 2019-09-30,MY,Malaysia,0.8076
@@ -7112,20 +7112,20 @@ date,country_code,country,price
 2019-09-30,TR,Türkiye,-7.7112
 2019-09-30,US,United States,2.0536
 2019-09-30,XM,Euro area,3.1002
-2019-09-30,XW,World,1.586
+2019-09-30,XW,World,1.5924
 2019-09-30,ZA,South Africa,-1.9173
-2019-12-31,4T,Emerging market economies (aggregate),0.3656
+2019-12-31,4T,Emerging market economies (aggregate),0.3808
 2019-12-31,5R,Advanced economies,2.0889
 2019-12-31,AT,Austria,1.6769
 2019-12-31,AU,Australia,0.6456
-2019-12-31,BE,Belgium,3.6726
+2019-12-31,BE,Belgium,3.6807
 2019-12-31,BG,Bulgaria,3.0722
-2019-12-31,BR,Brazil,1.5477
+2019-12-31,BR,Brazil,1.8494
 2019-12-31,CA,Canada,-0.4445
 2019-12-31,CH,Switzerland,3.5223
 2019-12-31,CL,Chile,5.0607
 2019-12-31,CN,China,-0.6327
-2019-12-31,CO,Colombia,2.5584
+2019-12-31,CO,Colombia,2.5707
 2019-12-31,CY,Cyprus,2.4103
 2019-12-31,CZ,Czechia,5.6777
 2019-12-31,DE,Germany,5.2159
@@ -7138,7 +7138,7 @@ date,country_code,country,price
 2019-12-31,GR,Greece,7.3807
 2019-12-31,HK,Hong Kong SAR,0.3048
 2019-12-31,HR,Croatia,8.4009
-2019-12-31,HU,Hungary,9.137
+2019-12-31,HU,Hungary,8.8383
 2019-12-31,ID,Indonesia,-1.6576
 2019-12-31,IE,Ireland,-0.2396
 2019-12-31,IL,Israel,3.1192
@@ -7151,7 +7151,7 @@ date,country_code,country,price
 2019-12-31,LU,Luxembourg,9.1349
 2019-12-31,LV,Latvia,6.4883
 2019-12-31,MA,Morocco,-1.5289
-2019-12-31,MK,North Macedonia,3.1575
+2019-12-31,MK,North Macedonia,3.1572
 2019-12-31,MT,Malta,4.3895
 2019-12-31,MX,Mexico,4.5829
 2019-12-31,MY,Malaysia,0.792
@@ -7173,20 +7173,20 @@ date,country_code,country,price
 2019-12-31,TR,Türkiye,-2.2914
 2019-12-31,US,United States,2.406
 2019-12-31,XM,Euro area,3.2868
-2019-12-31,XW,World,1.213
+2019-12-31,XW,World,1.2208
 2019-12-31,ZA,South Africa,-1.6361
-2020-03-31,4T,Emerging market economies (aggregate),0.0383
+2020-03-31,4T,Emerging market economies (aggregate),0.0529
 2020-03-31,5R,Advanced economies,2.6372
 2020-03-31,AT,Austria,1.4899
 2020-03-31,AU,Australia,5.0177
-2020-03-31,BE,Belgium,2.7498
+2020-03-31,BE,Belgium,2.7477
 2020-03-31,BG,Bulgaria,1.0292
-2020-03-31,BR,Brazil,2.1966
+2020-03-31,BR,Brazil,2.5355
 2020-03-31,CA,Canada,2.4148
 2020-03-31,CH,Switzerland,1.7845
 2020-03-31,CL,Chile,5.0807
 2020-03-31,CN,China,-2.1002
-2020-03-31,CO,Colombia,1.2446
+2020-03-31,CO,Colombia,1.1494
 2020-03-31,CY,Cyprus,0.7421
 2020-03-31,CZ,Czechia,4.8609
 2020-03-31,DE,Germany,5.2431
@@ -7199,7 +7199,7 @@ date,country_code,country,price
 2020-03-31,GR,Greece,6.3444
 2020-03-31,HK,Hong Kong SAR,0.369
 2020-03-31,HR,Croatia,6.9248
-2020-03-31,HU,Hungary,3.8219
+2020-03-31,HU,Hungary,3.3684
 2020-03-31,ID,Indonesia,-1.6885
 2020-03-31,IE,Ireland,-0.059
 2020-03-31,IL,Israel,3.3463
@@ -7207,12 +7207,12 @@ date,country_code,country,price
 2020-03-31,IS,Iceland,3.3642
 2020-03-31,IT,Italy,1.3657
 2020-03-31,JP,Japan,-1.0635
-2020-03-31,KR,Korea,0.1236
+2020-03-31,KR,Korea,0.1235
 2020-03-31,LT,Lithuania,3.6404
 2020-03-31,LU,Luxembourg,12.61
 2020-03-31,LV,Latvia,6.6504
 2020-03-31,MA,Morocco,-1.9861
-2020-03-31,MK,North Macedonia,1.7026
+2020-03-31,MK,North Macedonia,1.6921
 2020-03-31,MT,Malta,4.3552
 2020-03-31,MX,Mexico,3.5232
 2020-03-31,MY,Malaysia,0.9683
@@ -7234,20 +7234,20 @@ date,country_code,country,price
 2020-03-31,TR,Türkiye,2.5063
 2020-03-31,US,United States,3.0513
 2020-03-31,XM,Euro area,3.9553
-2020-03-31,XW,World,1.3046
+2020-03-31,XW,World,1.3121
 2020-03-31,ZA,South Africa,-3.11
-2020-06-30,4T,Emerging market economies (aggregate),0.9033
+2020-06-30,4T,Emerging market economies (aggregate),0.9214
 2020-06-30,5R,Advanced economies,3.7946
 2020-06-30,AT,Austria,4.0977
 2020-06-30,AU,Australia,6.5792
-2020-06-30,BE,Belgium,3.6969
+2020-06-30,BE,Belgium,3.7009
 2020-06-30,BG,Bulgaria,1.406
-2020-06-30,BR,Brazil,4.9904
+2020-06-30,BR,Brazil,5.3554
 2020-06-30,CA,Canada,5.6472
 2020-06-30,CH,Switzerland,3.7748
 2020-06-30,CL,Chile,6.3505
 2020-06-30,CN,China,-0.5564
-2020-06-30,CO,Colombia,-1.8016
+2020-06-30,CO,Colombia,-1.641
 2020-06-30,CY,Cyprus,3.8472
 2020-06-30,CZ,Czechia,4.5024
 2020-06-30,DE,Germany,5.7222
@@ -7260,7 +7260,7 @@ date,country_code,country,price
 2020-06-30,GR,Greece,5.749
 2020-06-30,HK,Hong Kong SAR,-4.2035
 2020-06-30,HR,Croatia,8.3516
-2020-06-30,HU,Hungary,0.0895
+2020-06-30,HU,Hungary,-0.5278
 2020-06-30,ID,Indonesia,-0.8316
 2020-06-30,IE,Ireland,0.6269
 2020-06-30,IL,Israel,3.3965
@@ -7273,7 +7273,7 @@ date,country_code,country,price
 2020-06-30,LU,Luxembourg,12.671
 2020-06-30,LV,Latvia,1.9707
 2020-06-30,MA,Morocco,-5.4562
-2020-06-30,MK,North Macedonia,1.0106
+2020-06-30,MK,North Macedonia,1.0105
 2020-06-30,MT,Malta,3.2005
 2020-06-30,MX,Mexico,2.9137
 2020-06-30,MY,Malaysia,4.0768
@@ -7295,20 +7295,20 @@ date,country_code,country,price
 2020-06-30,TR,Türkiye,7.1255
 2020-06-30,US,United States,4.6964
 2020-06-30,XM,Euro area,4.8713
-2020-06-30,XW,World,2.3142
+2020-06-30,XW,World,2.3236
 2020-06-30,ZA,South Africa,-1.1436
-2020-09-30,4T,Emerging market economies (aggregate),0.9146
+2020-09-30,4T,Emerging market economies (aggregate),0.9323
 2020-09-30,5R,Advanced economies,4.5824
 2020-09-30,AT,Austria,7.8441
 2020-09-30,AU,Australia,3.816
-2020-09-30,BE,Belgium,2.3523
+2020-09-30,BE,Belgium,2.3525
 2020-09-30,BG,Bulgaria,4.0122
-2020-09-30,BR,Brazil,5.4666
+2020-09-30,BR,Brazil,5.8288
 2020-09-30,CA,Canada,6.6237
 2020-09-30,CH,Switzerland,3.4799
 2020-09-30,CL,Chile,1.1676
 2020-09-30,CN,China,-0.0397
-2020-09-30,CO,Colombia,-0.8454
+2020-09-30,CO,Colombia,-0.8219
 2020-09-30,CY,Cyprus,2.4349
 2020-09-30,CZ,Czechia,4.8773
 2020-09-30,DE,Germany,8.824
@@ -7321,7 +7321,7 @@ date,country_code,country,price
 2020-09-30,GR,Greece,5.8866
 2020-09-30,HK,Hong Kong SAR,0.6914
 2020-09-30,HR,Croatia,6.9904
-2020-09-30,HU,Hungary,1.1032
+2020-09-30,HU,Hungary,0.7442
 2020-09-30,ID,Indonesia,-0.0558
 2020-09-30,IE,Ireland,0.1198
 2020-09-30,IL,Israel,3.5032
@@ -7329,12 +7329,12 @@ date,country_code,country,price
 2020-09-30,IS,Iceland,4.3716
 2020-09-30,IT,Italy,1.5497
 2020-09-30,JP,Japan,-0.1175
-2020-09-30,KR,Korea,3.7735
+2020-09-30,KR,Korea,3.7734
 2020-09-30,LT,Lithuania,5.3442
 2020-09-30,LU,Luxembourg,13.0018
 2020-09-30,LV,Latvia,1.7284
 2020-09-30,MA,Morocco,-1.9501
-2020-09-30,MK,North Macedonia,1.4857
+2020-09-30,MK,North Macedonia,1.4958
 2020-09-30,MT,Malta,2.195
 2020-09-30,MX,Mexico,1.0988
 2020-09-30,MY,Malaysia,1.5918
@@ -7356,20 +7356,20 @@ date,country_code,country,price
 2020-09-30,TR,Türkiye,14.9724
 2020-09-30,US,United States,5.8688
 2020-09-30,XM,Euro area,5.2558
-2020-09-30,XW,World,2.6931
+2020-09-30,XW,World,2.7023
 2020-09-30,ZA,South Africa,-0.2749
-2020-12-31,4T,Emerging market economies (aggregate),2.0348
+2020-12-31,4T,Emerging market economies (aggregate),2.0489
 2020-12-31,5R,Advanced economies,6.4168
 2020-12-31,AT,Austria,8.6224
 2020-12-31,AU,Australia,2.7326
-2020-12-31,BE,Belgium,5.2801
+2020-12-31,BE,Belgium,5.2746
 2020-12-31,BG,Bulgaria,4.922
-2020-12-31,BR,Brazil,4.5061
+2020-12-31,BR,Brazil,4.8368
 2020-12-31,CA,Canada,7.5167
 2020-12-31,CH,Switzerland,3.8453
 2020-12-31,CL,Chile,1.574
 2020-12-31,CN,China,2.2697
-2020-12-31,CO,Colombia,0.1128
+2020-12-31,CO,Colombia,0.0538
 2020-12-31,CY,Cyprus,1.6208
 2020-12-31,CZ,Czechia,6.1327
 2020-12-31,DE,Germany,8.8546
@@ -7382,7 +7382,7 @@ date,country_code,country,price
 2020-12-31,GR,Greece,5.3297
 2020-12-31,HK,Hong Kong SAR,0.4869
 2020-12-31,HR,Croatia,6.6444
-2020-12-31,HU,Hungary,1.3346
+2020-12-31,HU,Hungary,0.809
 2020-12-31,ID,Indonesia,-0.4351
 2020-12-31,IE,Ireland,1.8804
 2020-12-31,IL,Israel,4.4084
@@ -7395,7 +7395,7 @@ date,country_code,country,price
 2020-12-31,LU,Luxembourg,16.0251
 2020-12-31,LV,Latvia,2.8971
 2020-12-31,MA,Morocco,1.2088
-2020-12-31,MK,North Macedonia,-0.2861
+2020-12-31,MK,North Macedonia,-0.2962
 2020-12-31,MT,Malta,1.3242
 2020-12-31,MX,Mexico,1.7933
 2020-12-31,MY,Malaysia,2.7781
@@ -7417,20 +7417,20 @@ date,country_code,country,price
 2020-12-31,TR,Türkiye,15.7073
 2020-12-31,US,United States,8.1668
 2020-12-31,XM,Euro area,6.2234
-2020-12-31,XW,World,4.148
+2020-12-31,XW,World,4.1554
 2020-12-31,ZA,South Africa,0.9574
-2021-03-31,4T,Emerging market economies (aggregate),2.1675
-2021-03-31,5R,Advanced economies,7.0234
+2021-03-31,4T,Emerging market economies (aggregate),2.1822
+2021-03-31,5R,Advanced economies,7.0233
 2021-03-31,AT,Austria,10.8209
 2021-03-31,AU,Australia,6.3339
-2021-03-31,BE,Belgium,5.6565
+2021-03-31,BE,Belgium,5.6577
 2021-03-31,BG,Bulgaria,7.5707
-2021-03-31,BR,Brazil,3.6456
+2021-03-31,BR,Brazil,3.9288
 2021-03-31,CA,Canada,7.2045
 2021-03-31,CH,Switzerland,4.3094
 2021-03-31,CL,Chile,5.0838
 2021-03-31,CN,China,3.1668
-2021-03-31,CO,Colombia,0.6336
+2021-03-31,CO,Colombia,0.7088
 2021-03-31,CY,Cyprus,2.34
 2021-03-31,CZ,Czechia,10.9297
 2021-03-31,DE,Germany,7.7456
@@ -7443,7 +7443,7 @@ date,country_code,country,price
 2021-03-31,GR,Greece,6.2618
 2021-03-31,HK,Hong Kong SAR,0.9903
 2021-03-31,HR,Croatia,4.3798
-2021-03-31,HU,Hungary,6.3218
+2021-03-31,HU,Hungary,5.9875
 2021-03-31,ID,Indonesia,-0.4682
 2021-03-31,IE,Ireland,3.2727
 2021-03-31,IL,Israel,4.7013
@@ -7456,7 +7456,7 @@ date,country_code,country,price
 2021-03-31,LU,Luxembourg,15.6911
 2021-03-31,LV,Latvia,2.9719
 2021-03-31,MA,Morocco,0.4991
-2021-03-31,MK,North Macedonia,0.9805
+2021-03-31,MK,North Macedonia,0.9706
 2021-03-31,MT,Malta,4.2625
 2021-03-31,MX,Mexico,2.4808
 2021-03-31,MY,Malaysia,0.2078
@@ -7477,21 +7477,21 @@ date,country_code,country,price
 2021-03-31,TH,Thailand,1.5118
 2021-03-31,TR,Türkiye,13.7418
 2021-03-31,US,United States,9.257
-2021-03-31,XM,Euro area,5.1076
-2021-03-31,XW,World,4.4942
+2021-03-31,XM,Euro area,5.1071
+2021-03-31,XW,World,4.5018
 2021-03-31,ZA,South Africa,3.1201
-2021-06-30,4T,Emerging market economies (aggregate),1.6772
-2021-06-30,5R,Advanced economies,8.1473
+2021-06-30,4T,Emerging market economies (aggregate),1.6859
+2021-06-30,5R,Advanced economies,8.1469
 2021-06-30,AT,Austria,8.9975
 2021-06-30,AU,Australia,12.4699
-2021-06-30,BE,Belgium,5.4874
+2021-06-30,BE,Belgium,5.487
 2021-06-30,BG,Bulgaria,6.4627
-2021-06-30,BR,Brazil,0.884
+2021-06-30,BR,Brazil,1.1045
 2021-06-30,CA,Canada,9.7893
 2021-06-30,CH,Switzerland,4.1978
 2021-06-30,CL,Chile,6.531
 2021-06-30,CN,China,2.4499
-2021-06-30,CO,Colombia,4.195
+2021-06-30,CO,Colombia,4.02
 2021-06-30,CY,Cyprus,-2.0905
 2021-06-30,CZ,Czechia,13.8466
 2021-06-30,DE,Germany,9.156
@@ -7504,7 +7504,7 @@ date,country_code,country,price
 2021-06-30,GR,Greece,6.5606
 2021-06-30,HK,Hong Kong SAR,1.6791
 2021-06-30,HR,Croatia,4.3643
-2021-06-30,HU,Hungary,11.1137
+2021-06-30,HU,Hungary,10.8225
 2021-06-30,ID,Indonesia,-0.5132
 2021-06-30,IE,Ireland,4.083
 2021-06-30,IL,Israel,6.2654
@@ -7517,7 +7517,7 @@ date,country_code,country,price
 2021-06-30,LU,Luxembourg,10.962
 2021-06-30,LV,Latvia,9.5194
 2021-06-30,MA,Morocco,0.7868
-2021-06-30,MK,North Macedonia,1.3286
+2021-06-30,MK,North Macedonia,1.3282
 2021-06-30,MT,Malta,4.1873
 2021-06-30,MX,Mexico,1.6934
 2021-06-30,MY,Malaysia,-3.0006
@@ -7538,21 +7538,21 @@ date,country_code,country,price
 2021-06-30,TH,Thailand,-1.4849
 2021-06-30,TR,Türkiye,14.7038
 2021-06-30,US,United States,10.226
-2021-06-30,XM,Euro area,5.4824
-2021-06-30,XW,World,4.7588
+2021-06-30,XM,Euro area,5.4809
+2021-06-30,XW,World,4.7632
 2021-06-30,ZA,South Africa,2.7593
-2021-09-30,4T,Emerging market economies (aggregate),1.6289
-2021-09-30,5R,Advanced economies,8.9092
+2021-09-30,4T,Emerging market economies (aggregate),1.6345
+2021-09-30,5R,Advanced economies,8.9083
 2021-09-30,AT,Austria,7.0799
 2021-09-30,AU,Australia,18.033
-2021-09-30,BE,Belgium,4.8056
+2021-09-30,BE,Belgium,4.8047
 2021-09-30,BG,Bulgaria,4.7374
-2021-09-30,BR,Brazil,-1.8396
+2021-09-30,BR,Brazil,-1.6846
 2021-09-30,CA,Canada,9.8983
 2021-09-30,CH,Switzerland,6.0607
 2021-09-30,CL,Chile,8.046
 2021-09-30,CN,China,2.4326
-2021-09-30,CO,Colombia,2.0722
+2021-09-30,CO,Colombia,1.9661
 2021-09-30,CY,Cyprus,-3.0743
 2021-09-30,CZ,Czechia,17.3309
 2021-09-30,DE,Germany,8.5224
@@ -7565,7 +7565,7 @@ date,country_code,country,price
 2021-09-30,GR,Greece,6.86
 2021-09-30,HK,Hong Kong SAR,1.4453
 2021-09-30,HR,Croatia,5.7807
-2021-09-30,HU,Hungary,11.1282
+2021-09-30,HU,Hungary,10.7868
 2021-09-30,ID,Indonesia,-0.5395
 2021-09-30,IE,Ireland,7.4203
 2021-09-30,IL,Israel,7.242
@@ -7578,7 +7578,7 @@ date,country_code,country,price
 2021-09-30,LU,Luxembourg,10.6417
 2021-09-30,LV,Latvia,8.2884
 2021-09-30,MA,Morocco,-6.7624
-2021-09-30,MK,North Macedonia,1.9946
+2021-09-30,MK,North Macedonia,1.9845
 2021-09-30,MT,Malta,3.7622
 2021-09-30,MX,Mexico,2.7076
 2021-09-30,MY,Malaysia,-1.065
@@ -7599,21 +7599,21 @@ date,country_code,country,price
 2021-09-30,TH,Thailand,3.4977
 2021-09-30,TR,Türkiye,11.7656
 2021-09-30,US,United States,10.7899
-2021-09-30,XM,Euro area,6.2299
-2021-09-30,XW,World,5.0774
+2021-09-30,XM,Euro area,6.2272
+2021-09-30,XW,World,5.0799
 2021-09-30,ZA,South Africa,2.0244
-2021-12-31,4T,Emerging market economies (aggregate),0.6808
-2021-12-31,5R,Advanced economies,7.5594
+2021-12-31,4T,Emerging market economies (aggregate),0.6845
+2021-12-31,5R,Advanced economies,7.5584
 2021-12-31,AT,Austria,8.1371
 2021-12-31,AU,Australia,19.5166
-2021-12-31,BE,Belgium,0.7
+2021-12-31,BE,Belgium,0.7006
 2021-12-31,BG,Bulgaria,2.1834
-2021-12-31,BR,Brazil,-3.9067
+2021-12-31,BR,Brazil,-3.8193
 2021-12-31,CA,Canada,8.7934
 2021-12-31,CH,Switzerland,5.7958
 2021-12-31,CL,Chile,8.2586
 2021-12-31,CN,China,-0.1139
-2021-12-31,CO,Colombia,1.2716
+2021-12-31,CO,Colombia,1.3157
 2021-12-31,CY,Cyprus,-1.7688
 2021-12-31,CZ,Czechia,18.4954
 2021-12-31,DE,Germany,7.6297
@@ -7626,7 +7626,7 @@ date,country_code,country,price
 2021-12-31,GR,Greece,5.359
 2021-12-31,HK,Hong Kong SAR,1.5886
 2021-12-31,HR,Croatia,4.5643
-2021-12-31,HU,Hungary,14.6676
+2021-12-31,HU,Hungary,14.275
 2021-12-31,ID,Indonesia,-0.5657
 2021-12-31,IE,Ireland,8.1234
 2021-12-31,IL,Israel,9.0204
@@ -7634,12 +7634,12 @@ date,country_code,country,price
 2021-12-31,IS,Iceland,10.5231
 2021-12-31,IT,Italy,0.3857
 2021-12-31,JP,Japan,6.3062
-2021-12-31,KR,Korea,11.7858
+2021-12-31,KR,Korea,11.7854
 2021-12-31,LT,Lithuania,9.675
 2021-12-31,LU,Luxembourg,7.6985
 2021-12-31,LV,Latvia,8.3333
 2021-12-31,MA,Morocco,-9.4831
-2021-12-31,MK,North Macedonia,6.5236
+2021-12-31,MK,North Macedonia,6.5427
 2021-12-31,MT,Malta,2.0893
 2021-12-31,MX,Mexico,1.4569
 2021-12-31,MY,Malaysia,-1.232
@@ -7660,21 +7660,21 @@ date,country_code,country,price
 2021-12-31,TH,Thailand,0.5999
 2021-12-31,TR,Türkiye,18.5601
 2021-12-31,US,United States,9.5472
-2021-12-31,XM,Euro area,4.7025
-2021-12-31,XW,World,3.929
+2021-12-31,XM,Euro area,4.6992
+2021-12-31,XW,World,3.9304
 2021-12-31,ZA,South Africa,0.477
-2022-03-31,4T,Emerging market economies (aggregate),0.6988
-2022-03-31,5R,Advanced economies,7.1524
+2022-03-31,4T,Emerging market economies (aggregate),0.6993
+2022-03-31,5R,Advanced economies,7.1514
 2022-03-31,AT,Austria,6.1667
 2022-03-31,AU,Australia,14.7257
-2022-03-31,BE,Belgium,-1.6331
+2022-03-31,BE,Belgium,-1.6328
 2022-03-31,BG,Bulgaria,0.8724
-2022-03-31,BR,Brazil,-5.5656
+2022-03-31,BR,Brazil,-5.5424
 2022-03-31,CA,Canada,18.5432
 2022-03-31,CH,Switzerland,4.8125
 2022-03-31,CL,Chile,-0.8462
 2022-03-31,CN,China,-1.106
-2022-03-31,CO,Colombia,0.049
+2022-03-31,CO,Colombia,-0.0117
 2022-03-31,CY,Cyprus,-2.9887
 2022-03-31,CZ,Czechia,11.9228
 2022-03-31,DE,Germany,7.082
@@ -7687,7 +7687,7 @@ date,country_code,country,price
 2022-03-31,GR,Greece,2.4055
 2022-03-31,HK,Hong Kong SAR,-1.5736
 2022-03-31,HR,Croatia,6.8562
-2022-03-31,HU,Hungary,13.8025
+2022-03-31,HU,Hungary,13.7902
 2022-03-31,ID,Indonesia,-0.6985
 2022-03-31,IE,Ireland,8.6583
 2022-03-31,IL,Israel,11.4574
@@ -7695,12 +7695,12 @@ date,country_code,country,price
 2022-03-31,IS,Iceland,12.1514
 2022-03-31,IT,Italy,-1.0143
 2022-03-31,JP,Japan,8.0904
-2022-03-31,KR,Korea,8.3694
+2022-03-31,KR,Korea,8.3696
 2022-03-31,LT,Lithuania,4.4255
 2022-03-31,LU,Luxembourg,4.5566
 2022-03-31,LV,Latvia,7.4977
 2022-03-31,MA,Morocco,-9.0087
-2022-03-31,MK,North Macedonia,4.4131
+2022-03-31,MK,North Macedonia,4.4234
 2022-03-31,MT,Malta,2.4829
 2022-03-31,MX,Mexico,0.4413
 2022-03-31,MY,Malaysia,0.1522
@@ -7721,21 +7721,21 @@ date,country_code,country,price
 2022-03-31,TH,Thailand,-1.8375
 2022-03-31,TR,Türkiye,24.1885
 2022-03-31,US,United States,9.3111
-2022-03-31,XM,Euro area,3.6228
-2022-03-31,XW,World,3.7454
+2022-03-31,XM,Euro area,3.6194
+2022-03-31,XW,World,3.7452
 2022-03-31,ZA,South Africa,-0.5393
-2022-06-30,4T,Emerging market economies (aggregate),-1.0447
-2022-06-30,5R,Advanced economies,4.2037
+2022-06-30,4T,Emerging market economies (aggregate),-1.0476
+2022-06-30,5R,Advanced economies,4.2027
 2022-06-30,AT,Austria,4.8834
 2022-06-30,AU,Australia,6.7312
-2022-06-30,BE,Belgium,-2.7945
+2022-06-30,BE,Belgium,-2.7962
 2022-06-30,BG,Bulgaria,-0.8338
-2022-06-30,BR,Brazil,-7.8228
+2022-06-30,BR,Brazil,-7.8612
 2022-06-30,CA,Canada,6.5204
 2022-06-30,CH,Switzerland,4.3927
 2022-06-30,CL,Chile,-3.8994
 2022-06-30,CN,China,-4.2636
-2022-06-30,CO,Colombia,-2.1883
+2022-06-30,CO,Colombia,-2.2673
 2022-06-30,CY,Cyprus,-4.1358
 2022-06-30,CZ,Czechia,5.7179
 2022-06-30,DE,Germany,3.2747
@@ -7748,7 +7748,7 @@ date,country_code,country,price
 2022-06-30,GR,Greece,-0.2883
 2022-06-30,HK,Hong Kong SAR,-3.6789
 2022-06-30,HR,Croatia,2.6367
-2022-06-30,HU,Hungary,12.8676
+2022-06-30,HU,Hungary,12.9592
 2022-06-30,ID,Indonesia,-2.0604
 2022-06-30,IE,Ireland,5.8247
 2022-06-30,IL,Israel,12.7734
@@ -7756,12 +7756,12 @@ date,country_code,country,price
 2022-06-30,IS,Iceland,13.8956
 2022-06-30,IT,Italy,-1.5985
 2022-06-30,JP,Japan,6.597
-2022-06-30,KR,Korea,3.8049
+2022-06-30,KR,Korea,3.8046
 2022-06-30,LT,Lithuania,2.6477
 2022-06-30,LU,Luxembourg,4.2167
 2022-06-30,LV,Latvia,-0.0156
 2022-06-30,MA,Morocco,-7.7491
-2022-06-30,MK,North Macedonia,3.7478
+2022-06-30,MK,North Macedonia,3.7547
 2022-06-30,MT,Malta,1.4318
 2022-06-30,MX,Mexico,0.1795
 2022-06-30,MY,Malaysia,-0.2189
@@ -7782,21 +7782,21 @@ date,country_code,country,price
 2022-06-30,TH,Thailand,-2.7222
 2022-06-30,TR,Türkiye,39.7532
 2022-06-30,US,United States,6.6366
-2022-06-30,XM,Euro area,1.2724
-2022-06-30,XW,World,1.4399
+2022-06-30,XM,Euro area,1.2694
+2022-06-30,XW,World,1.4379
 2022-06-30,ZA,South Africa,-1.9897
-2022-09-30,4T,Emerging market economies (aggregate),-0.7859
-2022-09-30,5R,Advanced economies,0.3426
+2022-09-30,4T,Emerging market economies (aggregate),-0.7912
+2022-09-30,5R,Advanced economies,0.342
 2022-09-30,AT,Austria,0.8875
 2022-09-30,AU,Australia,-2.8424
-2022-09-30,BE,Belgium,-4.4214
+2022-09-30,BE,Belgium,-4.4166
 2022-09-30,BG,Bulgaria,-1.9956
-2022-09-30,BR,Brazil,-5.9558
+2022-09-30,BR,Brazil,-6.0488
 2022-09-30,CA,Canada,-4.8011
 2022-09-30,CH,Switzerland,2.8392
 2022-09-30,CL,Chile,-4.8813
 2022-09-30,CN,China,-5.788
-2022-09-30,CO,Colombia,-3.693
+2022-09-30,CO,Colombia,-3.6853
 2022-09-30,CY,Cyprus,-2.9335
 2022-09-30,CZ,Czechia,-1.7004
 2022-09-30,DE,Germany,-2.1292
@@ -7809,20 +7809,20 @@ date,country_code,country,price
 2022-09-30,GR,Greece,0.8469
 2022-09-30,HK,Hong Kong SAR,-9.8403
 2022-09-30,HR,Croatia,2.0604
-2022-09-30,HU,Hungary,6.5599
+2022-09-30,HU,Hungary,6.4911
 2022-09-30,ID,Indonesia,-3.096
 2022-09-30,IE,Ireland,2.9372
 2022-09-30,IL,Israel,14.1062
-2022-09-30,IN,India,-0.3242
+2022-09-30,IN,India,-0.3233
 2022-09-30,IS,Iceland,11.8158
 2022-09-30,IT,Italy,-5.0539
 2022-09-30,JP,Japan,4.8789
-2022-09-30,KR,Korea,-0.5423
+2022-09-30,KR,Korea,-0.5422
 2022-09-30,LT,Lithuania,-2.8023
 2022-09-30,LU,Luxembourg,3.9696
 2022-09-30,LV,Latvia,-6.6577
 2022-09-30,MA,Morocco,-6.0053
-2022-09-30,MK,North Macedonia,3.6268
+2022-09-30,MK,North Macedonia,3.6348
 2022-09-30,MT,Malta,-0.623
 2022-09-30,MX,Mexico,0.8364
 2022-09-30,MY,Malaysia,0.6078
@@ -7843,21 +7843,21 @@ date,country_code,country,price
 2022-09-30,TH,Thailand,-5.5104
 2022-09-30,TR,Türkiye,54.8874
 2022-09-30,US,United States,2.097
-2022-09-30,XM,Euro area,-2.0708
-2022-09-30,XW,World,-0.2383
+2022-09-30,XM,Euro area,-2.073
+2022-09-30,XW,World,-0.2415
 2022-09-30,ZA,South Africa,-3.2817
-2022-12-31,4T,Emerging market economies (aggregate),-0.9791
-2022-12-31,5R,Advanced economies,-2.8928
+2022-12-31,4T,Emerging market economies (aggregate),-0.9887
+2022-12-31,5R,Advanced economies,-2.8931
 2022-12-31,AT,Austria,-4.845
 2022-12-31,AU,Australia,-10.137
 2022-12-31,BE,Belgium,-5.822
 2022-12-31,BG,Bulgaria,-3.2183
-2022-12-31,BR,Brazil,-4.0255
+2022-12-31,BR,Brazil,-4.1646
 2022-12-31,CA,Canada,-10.6307
 2022-12-31,CH,Switzerland,1.822
 2022-12-31,CL,Chile,-7.1628
 2022-12-31,CN,China,-5.4411
-2022-12-31,CO,Colombia,-6.3932
+2022-12-31,CO,Colombia,-6.4831
 2022-12-31,CY,Cyprus,-1.7304
 2022-12-31,CZ,Czechia,-7.5424
 2022-12-31,DE,Germany,-10.2373
@@ -7870,20 +7870,20 @@ date,country_code,country,price
 2022-12-31,GR,Greece,5.5146
 2022-12-31,HK,Hong Kong SAR,-15.1046
 2022-12-31,HR,Croatia,3.3015
-2022-12-31,HU,Hungary,-4.263
+2022-12-31,HU,Hungary,-4.328
 2022-12-31,ID,Indonesia,-3.3548
 2022-12-31,IE,Ireland,-0.185
 2022-12-31,IL,Israel,10.9517
-2022-12-31,IN,India,-1.5347
+2022-12-31,IN,India,-1.536
 2022-12-31,IS,Iceland,9.8988
 2022-12-31,IT,Italy,-8.1093
 2022-12-31,JP,Japan,3.5563
-2022-12-31,KR,Korea,-5.0419
+2022-12-31,KR,Korea,-5.0416
 2022-12-31,LT,Lithuania,-5.4662
 2022-12-31,LU,Luxembourg,-0.5084
 2022-12-31,LV,Latvia,-10.554
 2022-12-31,MA,Morocco,-6.6667
-2022-12-31,MK,North Macedonia,0.9099
+2022-12-31,MK,North Macedonia,0.8993
 2022-12-31,MT,Malta,-1.3486
 2022-12-31,MX,Mexico,2.224
 2022-12-31,MY,Malaysia,-0.0194
@@ -7904,21 +7904,21 @@ date,country_code,country,price
 2022-12-31,TH,Thailand,-1.4562
 2022-12-31,TR,Türkiye,52.4846
 2022-12-31,US,United States,-0.2452
-2022-12-31,XM,Euro area,-6.0421
-2022-12-31,XW,World,-1.885
+2022-12-31,XM,Euro area,-6.0431
+2022-12-31,XW,World,-1.8902
 2022-12-31,ZA,South Africa,-3.5945
-2023-03-31,4T,Emerging market economies (aggregate),-1.7057
-2023-03-31,5R,Advanced economies,-4.9237
+2023-03-31,4T,Emerging market economies (aggregate),-1.7162
+2023-03-31,5R,Advanced economies,-4.9238
 2023-03-31,AT,Austria,-8.5037
 2023-03-31,AU,Australia,-12.2785
-2023-03-31,BE,Belgium,-3.0313
+2023-03-31,BE,Belgium,-3.0379
 2023-03-31,BG,Bulgaria,-5.2648
-2023-03-31,BR,Brazil,-3.1511
+2023-03-31,BR,Brazil,-3.3199
 2023-03-31,CA,Canada,-19.5846
 2023-03-31,CH,Switzerland,0.7023
-2023-03-31,CL,Chile,-3.0862
+2023-03-31,CL,Chile,-3.0926
 2023-03-31,CN,China,-4.562
-2023-03-31,CO,Colombia,-4.7834
+2023-03-31,CO,Colombia,-4.8096
 2023-03-31,CY,Cyprus,1.0859
 2023-03-31,CZ,Czechia,-13.4872
 2023-03-31,DE,Germany,-13.4542
@@ -7931,20 +7931,20 @@ date,country_code,country,price
 2023-03-31,GR,Greece,9.2016
 2023-03-31,HK,Hong Kong SAR,-11.9553
 2023-03-31,HR,Croatia,1.9112
-2023-03-31,HU,Hungary,-11.217
+2023-03-31,HU,Hungary,-11.2986
 2023-03-31,ID,Indonesia,-3.2063
 2023-03-31,IE,Ireland,-2.6437
 2023-03-31,IL,Israel,5.7597
-2023-03-31,IN,India,-1.745
+2023-03-31,IN,India,-1.7472
 2023-03-31,IS,Iceland,3.0638
 2023-03-31,IT,Italy,-7.2664
 2023-03-31,JP,Japan,1.0771
-2023-03-31,KR,Korea,-8.5319
+2023-03-31,KR,Korea,-8.532
 2023-03-31,LT,Lithuania,-4.4851
 2023-03-31,LU,Luxembourg,-5.6384
 2023-03-31,LV,Latvia,-11.5459
 2023-03-31,MA,Morocco,-7.7124
-2023-03-31,MK,North Macedonia,2.5221
+2023-03-31,MK,North Macedonia,2.5447
 2023-03-31,MT,Malta,0.3032
 2023-03-31,MX,Mexico,3.9297
 2023-03-31,MY,Malaysia,1.1727
@@ -7965,21 +7965,21 @@ date,country_code,country,price
 2023-03-31,TH,Thailand,0.8289
 2023-03-31,TR,Türkiye,57.2461
 2023-03-31,US,United States,-2.0428
-2023-03-31,XM,Euro area,-6.8738
-2023-03-31,XW,World,-3.244
+2023-03-31,XM,Euro area,-6.874
+2023-03-31,XW,World,-3.2495
 2023-03-31,ZA,South Africa,-4.1088
-2023-06-30,4T,Emerging market economies (aggregate),-0.2821
-2023-06-30,5R,Advanced economies,-4.7451
+2023-06-30,4T,Emerging market economies (aggregate),-0.2921
+2023-06-30,5R,Advanced economies,-4.7449
 2023-06-30,AT,Austria,-10.2056
 2023-06-30,AU,Australia,-9.2714
-2023-06-30,BE,Belgium,-3.0372
+2023-06-30,BE,Belgium,-3.0387
 2023-06-30,BG,Bulgaria,0.4893
-2023-06-30,BR,Brazil,-0.994
+2023-06-30,BR,Brazil,-1.1835
 2023-06-30,CA,Canada,-11.953
 2023-06-30,CH,Switzerland,0.2447
-2023-06-30,CL,Chile,-0.6713
+2023-06-30,CL,Chile,-0.6665
 2023-06-30,CN,China,-2.7652
-2023-06-30,CO,Colombia,-5.7431
+2023-06-30,CO,Colombia,-5.7058
 2023-06-30,CY,Cyprus,4.4461
 2023-06-30,CZ,Czechia,-12.5606
 2023-06-30,DE,Germany,-14.965
@@ -7992,20 +7992,20 @@ date,country_code,country,price
 2023-06-30,GR,Greece,12.0198
 2023-06-30,HK,Hong Kong SAR,-10.5075
 2023-06-30,HR,Croatia,5.3943
-2023-06-30,HU,Hungary,-12.6792
+2023-06-30,HU,Hungary,-12.6572
 2023-06-30,ID,Indonesia,-1.9818
 2023-06-30,IE,Ireland,-3.6627
 2023-06-30,IL,Israel,0.4379
-2023-06-30,IN,India,-0.8537
+2023-06-30,IN,India,-0.8565
 2023-06-30,IS,Iceland,-1.3868
 2023-06-30,IT,Italy,-6.1846
 2023-06-30,JP,Japan,-0.0562
-2023-06-30,KR,Korea,-9.7403
+2023-06-30,KR,Korea,-9.7401
 2023-06-30,LT,Lithuania,-2.1043
 2023-06-30,LU,Luxembourg,-9.1246
 2023-06-30,LV,Latvia,-5.6431
 2023-06-30,MA,Morocco,-6.102
-2023-06-30,MK,North Macedonia,1.6643
+2023-06-30,MK,North Macedonia,1.6697
 2023-06-30,MT,Malta,-0.3186
 2023-06-30,MX,Mexico,5.5057
 2023-06-30,MY,Malaysia,1.4731
@@ -8026,21 +8026,21 @@ date,country_code,country,price
 2023-06-30,TH,Thailand,1.7265
 2023-06-30,TR,Türkiye,46.3005
 2023-06-30,US,United States,-1.7253
-2023-06-30,XM,Euro area,-7.1633
-2023-06-30,XW,World,-2.4129
+2023-06-30,XM,Euro area,-7.1629
+2023-06-30,XW,World,-2.418
 2023-06-30,ZA,South Africa,-4.2795
-2023-09-30,4T,Emerging market economies (aggregate),-1.3683
-2023-09-30,5R,Advanced economies,-3.2276
+2023-09-30,4T,Emerging market economies (aggregate),-1.3796
+2023-09-30,5R,Advanced economies,-3.2305
 2023-09-30,AT,Austria,-9.0815
 2023-09-30,AU,Australia,-2.7837
-2023-09-30,BE,Belgium,-2.4451
+2023-09-30,BE,Belgium,-2.4467
 2023-09-30,BG,Bulgaria,1.5898
-2023-09-30,BR,Brazil,-0.8568
+2023-09-30,BR,Brazil,-1.0523
 2023-09-30,CA,Canada,-3.8931
 2023-09-30,CH,Switzerland,-0.2912
-2023-09-30,CL,Chile,2.1773
+2023-09-30,CL,Chile,2.1924
 2023-09-30,CN,China,-3.1151
-2023-09-30,CO,Colombia,-2.768
+2023-09-30,CO,Colombia,-2.7961
 2023-09-30,CY,Cyprus,4.7247
 2023-09-30,CZ,Czechia,-10.6943
 2023-09-30,DE,Germany,-14.9584
@@ -8053,20 +8053,20 @@ date,country_code,country,price
 2023-09-30,GR,Greece,10.2632
 2023-09-30,HK,Hong Kong SAR,-10.266
 2023-09-30,HR,Croatia,3.3434
-2023-09-30,HU,Hungary,-10.1392
+2023-09-30,HU,Hungary,-10.1155
 2023-09-30,ID,Indonesia,-0.9606
 2023-09-30,IE,Ireland,-4.5481
 2023-09-30,IL,Israel,-3.8084
-2023-09-30,IN,India,-3.6046
+2023-09-30,IN,India,-3.6082
 2023-09-30,IS,Iceland,-5.1169
 2023-09-30,IT,Italy,-3.6312
 2023-09-30,JP,Japan,-0.9874
-2023-09-30,KR,Korea,-10.1448
+2023-09-30,KR,Korea,-10.1449
 2023-09-30,LT,Lithuania,2.8229
 2023-09-30,LU,Luxembourg,-17.2529
 2023-09-30,LV,Latvia,-1.9387
 2023-09-30,MA,Morocco,-4.6038
-2023-09-30,MK,North Macedonia,3.2027
+2023-09-30,MK,North Macedonia,3.2163
 2023-09-30,MT,Malta,1.3132
 2023-09-30,MX,Mexico,5.5015
 2023-09-30,MY,Malaysia,1.293
@@ -8087,21 +8087,21 @@ date,country_code,country,price
 2023-09-30,TH,Thailand,2.6649
 2023-09-30,TR,Türkiye,24.0458
 2023-09-30,US,United States,1.0468
-2023-09-30,XM,Euro area,-6.7045
-2023-09-30,XW,World,-2.2494
+2023-09-30,XM,Euro area,-6.7138
+2023-09-30,XW,World,-2.2566
 2023-09-30,ZA,South Africa,-3.9034
-2023-12-31,4T,Emerging market economies (aggregate),-1.2902
-2023-12-31,5R,Advanced economies,-1.4743
+2023-12-31,4T,Emerging market economies (aggregate),-1.2996
+2023-12-31,5R,Advanced economies,-1.4775
 2023-12-31,AT,Austria,-7.3663
 2023-12-31,AU,Australia,3.0692
-2023-12-31,BE,Belgium,1.9331
+2023-12-31,BE,Belgium,1.9338
 2023-12-31,BG,Bulgaria,4.56
-2023-12-31,BR,Brazil,-0.0048
+2023-12-31,BR,Brazil,-0.1992
 2023-12-31,CA,Canada,-2.6588
 2023-12-31,CH,Switzerland,-0.3632
-2023-12-31,CL,Chile,2.8237
+2023-12-31,CL,Chile,2.8145
 2023-12-31,CN,China,-3.3968
-2023-12-31,CO,Colombia,-4.596
+2023-12-31,CO,Colombia,-4.4953
 2023-12-31,CY,Cyprus,5.9284
 2023-12-31,CZ,Czechia,-7.9791
 2023-12-31,DE,Germany,-10.7822
@@ -8114,11 +8114,11 @@ date,country_code,country,price
 2023-12-31,GR,Greece,8.8719
 2023-12-31,HK,Hong Kong SAR,-9.5712
 2023-12-31,HR,Croatia,4.5088
-2023-12-31,HU,Hungary,-0.3508
+2023-12-31,HU,Hungary,-0.3547
 2023-12-31,ID,Indonesia,-1.0389
 2023-12-31,IE,Ireland,-1.3106
 2023-12-31,IL,Israel,-4.8046
-2023-12-31,IN,India,-2.2716
+2023-12-31,IN,India,-2.273
 2023-12-31,IS,Iceland,-3.3805
 2023-12-31,IT,Italy,0.7513
 2023-12-31,JP,Japan,-0.8883
@@ -8127,7 +8127,7 @@ date,country_code,country,price
 2023-12-31,LU,Luxembourg,-17.1088
 2023-12-31,LV,Latvia,-0.3902
 2023-12-31,MA,Morocco,-3.9032
-2023-12-31,MK,North Macedonia,3.3348
+2023-12-31,MK,North Macedonia,3.32
 2023-12-31,MT,Malta,2.9848
 2023-12-31,MX,Mexico,5.4083
 2023-12-31,MY,Malaysia,2.2114
@@ -8148,21 +8148,21 @@ date,country_code,country,price
 2023-12-31,TH,Thailand,3.0725
 2023-12-31,TR,Türkiye,15.0801
 2023-12-31,US,United States,2.0797
-2023-12-31,XM,Euro area,-3.7595
-2023-12-31,XW,World,-1.3735
+2023-12-31,XM,Euro area,-3.7695
+2023-12-31,XW,World,-1.3799
 2023-12-31,ZA,South Africa,-4.4243
-2024-03-31,4T,Emerging market economies (aggregate),-0.6024
-2024-03-31,5R,Advanced economies,-0.666
+2024-03-31,4T,Emerging market economies (aggregate),-0.6139
+2024-03-31,5R,Advanced economies,-0.6693
 2024-03-31,AT,Austria,-6.5982
 2024-03-31,AU,Australia,5.7289
-2024-03-31,BE,Belgium,0.4773
+2024-03-31,BE,Belgium,0.4793
 2024-03-31,BG,Bulgaria,12.2166
-2024-03-31,BR,Brazil,1.1912
+2024-03-31,BR,Brazil,0.9935
 2024-03-31,CA,Canada,-2.0548
 2024-03-31,CH,Switzerland,0.3107
-2024-03-31,CL,Chile,3.4023
+2024-03-31,CL,Chile,3.4585
 2024-03-31,CN,China,-5.1559
-2024-03-31,CO,Colombia,0.0725
+2024-03-31,CO,Colombia,0.0937
 2024-03-31,CY,Cyprus,6.1285
 2024-03-31,CZ,Czechia,-0.876
 2024-03-31,DE,Germany,-7.4926
@@ -8175,20 +8175,20 @@ date,country_code,country,price
 2024-03-31,GR,Greece,7.4881
 2024-03-31,HK,Hong Kong SAR,-13.2111
 2024-03-31,HR,Croatia,4.6007
-2024-03-31,HU,Hungary,7.992
+2024-03-31,HU,Hungary,7.6595
 2024-03-31,ID,Indonesia,-0.8852
 2024-03-31,IE,Ireland,2.7604
 2024-03-31,IL,Israel,-1.4971
-2024-03-31,IN,India,1.7548
+2024-03-31,IN,India,1.7546
 2024-03-31,IS,Iceland,0.2569
 2024-03-31,IT,Italy,0.6988
 2024-03-31,JP,Japan,-0.0495
-2024-03-31,KR,Korea,-5.6419
+2024-03-31,KR,Korea,-5.642
 2024-03-31,LT,Lithuania,9.3688
 2024-03-31,LU,Luxembourg,-14.0134
 2024-03-31,LV,Latvia,2.8961
 2024-03-31,MA,Morocco,-1.8121
-2024-03-31,MK,North Macedonia,1.0884
+2024-03-31,MK,North Macedonia,1.0733
 2024-03-31,MT,Malta,4.1258
 2024-03-31,MX,Mexico,4.8799
 2024-03-31,MY,Malaysia,1.8213
@@ -8207,23 +8207,23 @@ date,country_code,country,price
 2024-03-31,SI,Slovenia,3.8395
 2024-03-31,SK,Slovakia,-5.9492
 2024-03-31,TH,Thailand,1.3912
-2024-03-31,TR,Türkiye,-2.0929
+2024-03-31,TR,Türkiye,-2.0928
 2024-03-31,US,United States,1.98
-2024-03-31,XM,Euro area,-2.6034
-2024-03-31,XW,World,-0.6303
+2024-03-31,XM,Euro area,-2.6139
+2024-03-31,XW,World,-0.6378
 2024-03-31,ZA,South Africa,-4.2067
-2024-06-30,4T,Emerging market economies (aggregate),-2.0339
-2024-06-30,5R,Advanced economies,-0.102
+2024-06-30,4T,Emerging market economies (aggregate),-2.0453
+2024-06-30,5R,Advanced economies,-0.1053
 2024-06-30,AT,Austria,-5.532
 2024-06-30,AU,Australia,4.8545
-2024-06-30,BE,Belgium,-0.2091
+2024-06-30,BE,Belgium,-0.2039
 2024-06-30,BG,Bulgaria,12.4134
-2024-06-30,BR,Brazil,2.0802
+2024-06-30,BR,Brazil,1.8839
 2024-06-30,CA,Canada,-5.3563
 2024-06-30,CH,Switzerland,0.0141
-2024-06-30,CL,Chile,2.9193
+2024-06-30,CL,Chile,2.9522
 2024-06-30,CN,China,-7.6261
-2024-06-30,CO,Colombia,0.4948
+2024-06-30,CO,Colombia,0.5329
 2024-06-30,CY,Cyprus,5.1682
 2024-06-30,CZ,Czechia,1.6151
 2024-06-30,DE,Germany,-4.6966
@@ -8236,11 +8236,11 @@ date,country_code,country,price
 2024-06-30,GR,Greece,7.0032
 2024-06-30,HK,Hong Kong SAR,-13.8329
 2024-06-30,HR,Croatia,6.6445
-2024-06-30,HU,Hungary,8.7939
+2024-06-30,HU,Hungary,8.3837
 2024-06-30,ID,Indonesia,-0.9937
 2024-06-30,IE,Ireland,5.8226
 2024-06-30,IL,Israel,1.6427
-2024-06-30,IN,India,2.5536
+2024-06-30,IN,India,2.554
 2024-06-30,IS,Iceland,0.2489
 2024-06-30,IT,Italy,2.0581
 2024-06-30,JP,Japan,0.0697
@@ -8249,7 +8249,7 @@ date,country_code,country,price
 2024-06-30,LU,Luxembourg,-10.3233
 2024-06-30,LV,Latvia,-0.1179
 2024-06-30,MA,Morocco,-1.0658
-2024-06-30,MK,North Macedonia,7.164
+2024-06-30,MK,North Macedonia,7.1408
 2024-06-30,MT,Malta,5.3724
 2024-06-30,MX,Mexico,4.3744
 2024-06-30,MY,Malaysia,2.1182
@@ -8270,21 +8270,21 @@ date,country_code,country,price
 2024-06-30,TH,Thailand,0.4692
 2024-06-30,TR,Türkiye,-13.1121
 2024-06-30,US,United States,1.4791
-2024-06-30,XM,Euro area,-0.9008
-2024-06-30,XW,World,-1.1404
+2024-06-30,XM,Euro area,-0.9117
+2024-06-30,XW,World,-1.1482
 2024-06-30,ZA,South Africa,-4.3225
-2024-09-30,4T,Emerging market economies (aggregate),-2.9109
-2024-09-30,5R,Advanced economies,0.3809
+2024-09-30,4T,Emerging market economies (aggregate),-2.9221
+2024-09-30,5R,Advanced economies,0.3776
 2024-09-30,AT,Austria,-4.4836
 2024-09-30,AU,Australia,4.4556
-2024-09-30,BE,Belgium,0.361
+2024-09-30,BE,Belgium,0.364
 2024-09-30,BG,Bulgaria,14.3436
-2024-09-30,BR,Brazil,1.8464
+2024-09-30,BR,Brazil,1.6559
 2024-09-30,CA,Canada,-5.9413
 2024-09-30,CH,Switzerland,0.675
-2024-09-30,CL,Chile,2.2712
+2024-09-30,CL,Chile,2.2628
 2024-09-30,CN,China,-9.0289
-2024-09-30,CO,Colombia,1.0616
+2024-09-30,CO,Colombia,1.1064
 2024-09-30,CY,Cyprus,5.004
 2024-09-30,CZ,Czechia,3.7227
 2024-09-30,DE,Germany,-2.0937
@@ -8297,11 +8297,11 @@ date,country_code,country,price
 2024-09-30,GR,Greece,5.5224
 2024-09-30,HK,Hong Kong SAR,-15.1415
 2024-09-30,HR,Croatia,10.6496
-2024-09-30,HU,Hungary,9.8103
+2024-09-30,HU,Hungary,9.4112
 2024-09-30,ID,Indonesia,-0.5604
 2024-09-30,IE,Ireland,8.2508
 2024-09-30,IL,Israel,2.6633
-2024-09-30,IN,India,2.6121
+2024-09-30,IN,India,2.6124
 2024-09-30,IS,Iceland,5.6534
 2024-09-30,IT,Italy,2.6867
 2024-09-30,JP,Japan,0.4381
@@ -8310,7 +8310,7 @@ date,country_code,country,price
 2024-09-30,LU,Luxembourg,-3.4688
 2024-09-30,LV,Latvia,4.2367
 2024-09-30,MA,Morocco,-1.6265
-2024-09-30,MK,North Macedonia,5.223
+2024-09-30,MK,North Macedonia,5.2145
 2024-09-30,MT,Malta,5.5206
 2024-09-30,MX,Mexico,3.9427
 2024-09-30,MY,Malaysia,2.3714
@@ -8331,21 +8331,21 @@ date,country_code,country,price
 2024-09-30,TH,Thailand,2.4283
 2024-09-30,TR,Türkiye,-13.5087
 2024-09-30,US,United States,1.0715
-2024-09-30,XM,Euro area,0.7515
-2024-09-30,XW,World,-1.4014
+2024-09-30,XM,Euro area,0.7404
+2024-09-30,XW,World,-1.4091
 2024-09-30,ZA,South Africa,-3.482
-2024-12-31,4T,Emerging market economies (aggregate),-3.1091
-2024-12-31,5R,Advanced economies,0.8219
+2024-12-31,4T,Emerging market economies (aggregate),-3.1203
+2024-12-31,5R,Advanced economies,0.8185
 2024-12-31,AT,Austria,-2.9218
 2024-12-31,AU,Australia,3.2824
-2024-12-31,BE,Belgium,-0.3543
+2024-12-31,BE,Belgium,-0.3551
 2024-12-31,BG,Bulgaria,15.9358
-2024-12-31,BR,Brazil,1.3134
+2024-12-31,BR,Brazil,1.1347
 2024-12-31,CA,Canada,-3.6688
 2024-12-31,CH,Switzerland,1.6975
-2024-12-31,CL,Chile,2.868
+2024-12-31,CL,Chile,2.8583
 2024-12-31,CN,China,-8.7494
-2024-12-31,CO,Colombia,4.6449
+2024-12-31,CO,Colombia,4.5833
 2024-12-31,CY,Cyprus,2.9459
 2024-12-31,CZ,Czechia,5.4103
 2024-12-31,DE,Germany,-0.4115
@@ -8358,11 +8358,11 @@ date,country_code,country,price
 2024-12-31,GR,Greece,4.8498
 2024-12-31,HK,Hong Kong SAR,-9.3817
 2024-12-31,HR,Croatia,7.043
-2024-12-31,HU,Hungary,11.8562
+2024-12-31,HU,Hungary,11.5913
 2024-12-31,ID,Indonesia,-0.2173
 2024-12-31,IE,Ireland,8.2455
 2024-12-31,IL,Israel,3.9981
-2024-12-31,IN,India,1.1553
+2024-12-31,IN,India,1.1556
 2024-12-31,IS,Iceland,3.667
 2024-12-31,IT,Italy,3.2828
 2024-12-31,JP,Japan,-0.1739
@@ -8371,7 +8371,7 @@ date,country_code,country,price
 2024-12-31,LU,Luxembourg,0.4221
 2024-12-31,LV,Latvia,4.6237
 2024-12-31,MA,Morocco,0.9776
-2024-12-31,MK,North Macedonia,6.3039
+2024-12-31,MK,North Macedonia,6.3246
 2024-12-31,MT,Malta,5.0104
 2024-12-31,MX,Mexico,4.0256
 2024-12-31,MY,Malaysia,2.5772
@@ -8392,21 +8392,21 @@ date,country_code,country,price
 2024-12-31,TH,Thailand,1.5627
 2024-12-31,TR,Türkiye,-12.3417
 2024-12-31,US,United States,0.6944
-2024-12-31,XM,Euro area,2.0349
-2024-12-31,XW,World,-1.311
+2024-12-31,XM,Euro area,2.0234
+2024-12-31,XW,World,-1.3186
 2024-12-31,ZA,South Africa,-1.7572
-2025-03-31,4T,Emerging market economies (aggregate),-2.6618
-2025-03-31,5R,Advanced economies,1.0733
+2025-03-31,4T,Emerging market economies (aggregate),-2.6677
+2025-03-31,5R,Advanced economies,1.0699
 2025-03-31,AT,Austria,-2.6621
 2025-03-31,AU,Australia,2.0183
-2025-03-31,BE,Belgium,-0.8143
+2025-03-31,BE,Belgium,-0.8132
 2025-03-31,BG,Bulgaria,10.6993
-2025-03-31,BR,Brazil,0.8149
+2025-03-31,BR,Brazil,0.6638
 2025-03-31,CA,Canada,-3.6903
 2025-03-31,CH,Switzerland,3.7601
-2025-03-31,CL,Chile,1.5639
+2025-03-31,CL,Chile,1.53
 2025-03-31,CN,China,-7.4249
-2025-03-31,CO,Colombia,-0.9026
+2025-03-31,CO,Colombia,-0.9331
 2025-03-31,CY,Cyprus,2.7858
 2025-03-31,CZ,Czechia,7.0268
 2025-03-31,DE,Germany,1.4783
@@ -8419,7 +8419,7 @@ date,country_code,country,price
 2025-03-31,GR,Greece,4.8597
 2025-03-31,HK,Hong Kong SAR,-8.0107
 2025-03-31,HR,Croatia,9.3279
-2025-03-31,HU,Hungary,10.698
+2025-03-31,HU,Hungary,11.2775
 2025-03-31,ID,Indonesia,0.5081
 2025-03-31,IE,Ireland,5.9115
 2025-03-31,IL,Israel,2.3171
@@ -8427,12 +8427,12 @@ date,country_code,country,price
 2025-03-31,IS,Iceland,2.6841
 2025-03-31,IT,Italy,2.6817
 2025-03-31,JP,Japan,0.9551
-2025-03-31,KR,Korea,-2.2128
+2025-03-31,KR,Korea,-2.2129
 2025-03-31,LT,Lithuania,4.8757
 2025-03-31,LU,Luxembourg,-0.6642
 2025-03-31,LV,Latvia,2.0119
 2025-03-31,MA,Morocco,-1.4995
-2025-03-31,MK,North Macedonia,14.6769
+2025-03-31,MK,North Macedonia,14.689
 2025-03-31,MT,Malta,4.0413
 2025-03-31,MX,Mexico,4.2734
 2025-03-31,MY,Malaysia,1.9644
@@ -8453,21 +8453,21 @@ date,country_code,country,price
 2025-03-31,TH,Thailand,2.3857
 2025-03-31,TR,Türkiye,-5.6309
 2025-03-31,US,United States,0.021
-2025-03-31,XM,Euro area,3.1054
-2025-03-31,XW,World,-0.9515
+2025-03-31,XM,Euro area,3.0937
+2025-03-31,XW,World,-0.9564
 2025-03-31,ZA,South Africa,-1.2074
-2025-06-30,4T,Emerging market economies (aggregate),-2.0075
-2025-06-30,5R,Advanced economies,0.6503
+2025-06-30,4T,Emerging market economies (aggregate),-2.0115
+2025-06-30,5R,Advanced economies,0.6469
 2025-06-30,AT,Austria,-3.011
 2025-06-30,AU,Australia,1.9261
-2025-06-30,BE,Belgium,0.615
+2025-06-30,BE,Belgium,0.6092
 2025-06-30,BG,Bulgaria,11.2146
-2025-06-30,BR,Brazil,0.1326
+2025-06-30,BR,Brazil,0.0268
 2025-06-30,CA,Canada,-4.6025
 2025-06-30,CH,Switzerland,4.9506
-2025-06-30,CL,Chile,1.9479
+2025-06-30,CL,Chile,1.9474
 2025-06-30,CN,China,-6.3758
-2025-06-30,CO,Colombia,4.6382
+2025-06-30,CO,Colombia,4.5522
 2025-06-30,CY,Cyprus,4.8267
 2025-06-30,CZ,Czechia,7.922
 2025-06-30,DE,Germany,1.2131
@@ -8480,7 +8480,7 @@ date,country_code,country,price
 2025-06-30,GR,Greece,5.5425
 2025-06-30,HK,Hong Kong SAR,-7.9531
 2025-06-30,HR,Croatia,9.0498
-2025-06-30,HU,Hungary,12.0471
+2025-06-30,HU,Hungary,12.5968
 2025-06-30,ID,Indonesia,-0.8914
 2025-06-30,IE,Ireland,5.771
 2025-06-30,IL,Israel,-0.6275
@@ -8490,7 +8490,7 @@ date,country_code,country,price
 2025-06-30,JP,Japan,0.0937
 2025-06-30,KR,Korea,-1.9026
 2025-06-30,LT,Lithuania,4.855
-2025-06-30,LU,Luxembourg,2.6107
+2025-06-30,LU,Luxembourg,2.6207
 2025-06-30,LV,Latvia,2.6126
 2025-06-30,MA,Morocco,-0.2215
 2025-06-30,MK,North Macedonia,15.8655
@@ -8514,21 +8514,21 @@ date,country_code,country,price
 2025-06-30,TH,Thailand,3.1889
 2025-06-30,TR,Türkiye,-2.5201
 2025-06-30,US,United States,-0.4384
-2025-06-30,XM,Euro area,3.2206
-2025-06-30,XW,World,-0.7833
+2025-06-30,XM,Euro area,3.209
+2025-06-30,XW,World,-0.7871
 2025-06-30,ZA,South Africa,0.4063
-2025-09-30,4T,Emerging market economies (aggregate),-1.2286
-2025-09-30,5R,Advanced economies,0.3499
+2025-09-30,4T,Emerging market economies (aggregate),-1.2302
+2025-09-30,5R,Advanced economies,0.3498
 2025-09-30,AT,Austria,-2.3316
 2025-09-30,AU,Australia,1.7936
-2025-09-30,BE,Belgium,1.6473
+2025-09-30,BE,Belgium,1.6402
 2025-09-30,BG,Bulgaria,9.5154
-2025-09-30,BR,Brazil,0.0926
+2025-09-30,BR,Brazil,0.0546
 2025-09-30,CA,Canada,-5.0715
 2025-09-30,CH,Switzerland,5.0142
-2025-09-30,CL,Chile,2.0361
+2025-09-30,CL,Chile,1.986
 2025-09-30,CN,China,-5.2998
-2025-09-30,CO,Colombia,3.0491
+2025-09-30,CO,Colombia,2.8737
 2025-09-30,CY,Cyprus,5.9011
 2025-09-30,CZ,Czechia,8.1305
 2025-09-30,DE,Germany,0.9559
@@ -8541,7 +8541,7 @@ date,country_code,country,price
 2025-09-30,GR,Greece,5.9978
 2025-09-30,HK,Hong Kong SAR,-1.8821
 2025-09-30,HR,Croatia,8.8926
-2025-09-30,HU,Hungary,18.2065
+2025-09-30,HU,Hungary,18.8804
 2025-09-30,ID,Indonesia,-1.555
 2025-09-30,IE,Ireland,5.2579
 2025-09-30,IL,Israel,-2.0766
@@ -8554,7 +8554,7 @@ date,country_code,country,price
 2025-09-30,LU,Luxembourg,-1.473
 2025-09-30,LV,Latvia,3.7875
 2025-09-30,MA,Morocco,1.6723
-2025-09-30,MK,North Macedonia,19.8025
+2025-09-30,MK,North Macedonia,19.8057
 2025-09-30,MT,Malta,3.3416
 2025-09-30,MX,Mexico,5.067
 2025-09-30,MY,Malaysia,0.9758
@@ -8575,21 +8575,21 @@ date,country_code,country,price
 2025-09-30,TH,Thailand,1.1471
 2025-09-30,TR,Türkiye,-0.8425
 2025-09-30,US,United States,-1.4122
-2025-09-30,XM,Euro area,3.0645
-2025-09-30,XW,World,-0.5083
+2025-09-30,XM,Euro area,3.064
+2025-09-30,XW,World,-0.5092
 2025-09-30,ZA,South Africa,1.4371
-2025-12-31,4T,Emerging market economies (aggregate),-1.3447
-2025-12-31,5R,Advanced economies,0.3928
+2025-12-31,4T,Emerging market economies (aggregate),-1.3495
+2025-12-31,5R,Advanced economies,0.3814
 2025-12-31,AT,Austria,-1.7541
 2025-12-31,AU,Australia,4.3734
-2025-12-31,BE,Belgium,1.2751
+2025-12-31,BE,Belgium,1.2695
 2025-12-31,BG,Bulgaria,7.0392
-2025-12-31,BR,Brazil,0.6553
+2025-12-31,BR,Brazil,0.7167
 2025-12-31,CA,Canada,-5.5064
 2025-12-31,CH,Switzerland,3.8781
-2025-12-31,CL,Chile,1.402
+2025-12-31,CL,Chile,1.0876
 2025-12-31,CN,China,-6.2713
-2025-12-31,CO,Colombia,6.2416
+2025-12-31,CO,Colombia,5.1
 2025-12-31,CY,Cyprus,7.6233
 2025-12-31,CZ,Czechia,7.9612
 2025-12-31,DE,Germany,0.3874
@@ -8598,11 +8598,11 @@ date,country_code,country,price
 2025-12-31,ES,Spain,9.5713
 2025-12-31,FI,Finland,-2.5543
 2025-12-31,FR,France,0.0715
-2025-12-31,GB,United Kingdom,-1.3586
+2025-12-31,GB,United Kingdom,-1.454
 2025-12-31,GR,Greece,6.223
 2025-12-31,HK,Hong Kong SAR,1.1568
 2025-12-31,HR,Croatia,11.8605
-2025-12-31,HU,Hungary,16.736
+2025-12-31,HU,Hungary,18.5829
 2025-12-31,ID,Indonesia,-1.9475
 2025-12-31,IE,Ireland,3.9299
 2025-12-31,IL,Israel,-2.6936
@@ -8610,12 +8610,12 @@ date,country_code,country,price
 2025-12-31,IS,Iceland,-0.4967
 2025-12-31,IT,Italy,2.8056
 2025-12-31,JP,Japan,2.4318
-2025-12-31,KR,Korea,-1.6387
+2025-12-31,KR,Korea,-1.6388
 2025-12-31,LT,Lithuania,6.7977
 2025-12-31,LU,Luxembourg,-2.9735
 2025-12-31,LV,Latvia,6.4773
 2025-12-31,MA,Morocco,0.8149
-2025-12-31,MK,North Macedonia,19.9526
+2025-12-31,MK,North Macedonia,19.9677
 2025-12-31,MT,Malta,3.5791
 2025-12-31,MX,Mexico,5.0514
 2025-12-31,MY,Malaysia,1.0531
@@ -8636,52 +8636,52 @@ date,country_code,country,price
 2025-12-31,TH,Thailand,1.1453
 2025-12-31,TR,Türkiye,-0.7458
 2025-12-31,US,United States,-1.6439
-2025-12-31,XM,Euro area,2.9673
-2025-12-31,XW,World,-0.5571
+2025-12-31,XM,Euro area,2.9465
+2025-12-31,XW,World,-0.5649
 2025-12-31,ZA,South Africa,1.8182
-2026-03-31,4T,Emerging market economies (aggregate),-2.2136
-2026-03-31,5R,Advanced economies,-0.1668
+2026-03-31,4T,Emerging market economies (aggregate),-2.1433
+2026-03-31,5R,Advanced economies,-0.198
 2026-03-31,AT,Austria,-0.0801
 2026-03-31,AU,Australia,5.9579
-2026-03-31,BE,Belgium,0.5859
-2026-03-31,BG,Bulgaria,10.7656
-2026-03-31,BR,Brazil,0.9927
+2026-03-31,BE,Belgium,0.4916
+2026-03-31,BG,Bulgaria,10.719
+2026-03-31,BR,Brazil,1.1727
 2026-03-31,CA,Canada,-6.8094
 2026-03-31,CH,Switzerland,4.5464
-2026-03-31,CL,Chile,2.4035
+2026-03-31,CL,Chile,2.8256
 2026-03-31,CN,China,-7.0745
-2026-03-31,CO,Colombia,6.9844
+2026-03-31,CO,Colombia,5.1983
 2026-03-31,CY,Cyprus,6.9349
 2026-03-31,CZ,Czechia,8.2802
-2026-03-31,DE,Germany,-0.805
+2026-03-31,DE,Germany,-1.0024
 2026-03-31,DK,Denmark,7.3625
 2026-03-31,EE,Estonia,2.411
 2026-03-31,ES,Spain,9.8684
-2026-03-31,FI,Finland,-2.5602
+2026-03-31,FI,Finland,-2.5304
 2026-03-31,FR,France,-0.8716
 2026-03-31,GB,United Kingdom,-1.8774
 2026-03-31,GR,Greece,3.4343
 2026-03-31,HK,Hong Kong SAR,6.2078
 2026-03-31,HR,Croatia,9.9606
-2026-03-31,HU,Hungary,6.5326
+2026-03-31,HU,Hungary,12.2155
 2026-03-31,ID,Indonesia,-3.1907
 2026-03-31,IE,Ireland,3.7269
-2026-03-31,IL,Israel,-3.2217
-2026-03-31,IN,India,1.0655
+2026-03-31,IL,Israel,-3.1572
+2026-03-31,IN,India,1.3645
 2026-03-31,IS,Iceland,-1.9518
 2026-03-31,IT,Italy,3.6576
 2026-03-31,KR,Korea,-0.2842
 2026-03-31,LT,Lithuania,7.7592
-2026-03-31,LU,Luxembourg,0.0631
+2026-03-31,LU,Luxembourg,-0.277
 2026-03-31,LV,Latvia,7.2331
 2026-03-31,MA,Morocco,0.0449
-2026-03-31,MK,North Macedonia,12.5136
-2026-03-31,MT,Malta,4.0553
+2026-03-31,MK,North Macedonia,12.5051
+2026-03-31,MT,Malta,4.1252
 2026-03-31,MX,Mexico,4.3935
 2026-03-31,MY,Malaysia,0.4143
-2026-03-31,NL,Netherlands,2.5672
+2026-03-31,NL,Netherlands,2.7009
 2026-03-31,NO,Norway,0.5201
-2026-03-31,NZ,New Zealand,-3.7171
+2026-03-31,NZ,New Zealand,-3.5902
 2026-03-31,PE,Peru,5.2095
 2026-03-31,PH,Philippines,1.6216
 2026-03-31,PL,Poland,3.4772
@@ -8696,37 +8696,65 @@ date,country_code,country,price
 2026-03-31,TH,Thailand,1.9273
 2026-03-31,TR,Türkiye,-3.2835
 2026-03-31,US,United States,-1.958
-2026-03-31,XM,Euro area,2.5949
-2026-03-31,XW,World,-1.2885
-2026-03-31,ZA,South Africa,2.6868
+2026-03-31,XM,Euro area,2.4844
+2026-03-31,XW,World,-1.2634
+2026-03-31,ZA,South Africa,2.683
+2026-06-30,4T,Emerging market economies (aggregate),-2.5674
+2026-06-30,5R,Advanced economies,-0.6697
 2026-06-30,AT,Austria,0.1409
 2026-06-30,AU,Australia,4.1564
-2026-06-30,BR,Brazil,0.6182
+2026-06-30,BE,Belgium,-1.6304
+2026-06-30,BG,Bulgaria,8.5859
+2026-06-30,BR,Brazil,0.9227
 2026-06-30,CA,Canada,-6.7164
 2026-06-30,CH,Switzerland,2.9528
+2026-06-30,CL,Chile,2.9354
 2026-06-30,CN,China,-6.9548
+2026-06-30,CO,Colombia,2.9218
+2026-06-30,CY,Cyprus,5.5381
+2026-06-30,CZ,Czechia,6.4331
+2026-06-30,DE,Germany,-1.9499
+2026-06-30,DK,Denmark,7.5564
+2026-06-30,EE,Estonia,2.5788
+2026-06-30,ES,Spain,8.6339
+2026-06-30,FI,Finland,-4.4491
 2026-06-30,FR,France,-2.8443
 2026-06-30,GB,United Kingdom,0.1007
 2026-06-30,GR,Greece,0.4507
-2026-06-30,HK,Hong Kong SAR,9.9532
+2026-06-30,HK,Hong Kong SAR,10.0216
+2026-06-30,HR,Croatia,7.147
+2026-06-30,HU,Hungary,8.1623
 2026-06-30,ID,Indonesia,-2.1917
-2026-06-30,IE,Ireland,2.3185
-2026-06-30,IS,Iceland,-2.3861
+2026-06-30,IE,Ireland,2.335
+2026-06-30,IL,Israel,-3.4716
+2026-06-30,IN,India,-0.2769
+2026-06-30,IS,Iceland,-2.3813
 2026-06-30,IT,Italy,0.9655
-2026-06-30,KR,Korea,-0.4739
+2026-06-30,KR,Korea,-0.4737
 2026-06-30,LT,Lithuania,8.368
+2026-06-30,LU,Luxembourg,-4.5374
 2026-06-30,LV,Latvia,7.852
 2026-06-30,MA,Morocco,-0.1204
-2026-06-30,MK,North Macedonia,8.3733
+2026-06-30,MK,North Macedonia,8.3991
+2026-06-30,MT,Malta,4.1925
 2026-06-30,MX,Mexico,3.2417
 2026-06-30,MY,Malaysia,-0.9936
+2026-06-30,NL,Netherlands,1.2118
 2026-06-30,NO,Norway,1.2916
+2026-06-30,NZ,New Zealand,-4.5677
+2026-06-30,PH,Philippines,-6.012
+2026-06-30,PL,Poland,3.2926
+2026-06-30,PT,Portugal,12.7797
+2026-06-30,RO,Romania,1.5229
 2026-06-30,RS,Serbia,2.0154
 2026-06-30,RU,Russia,8.2865
 2026-06-30,SE,Sweden,4.3414
 2026-06-30,SG,Singapore,1.0477
+2026-06-30,SI,Slovenia,5.4985
 2026-06-30,SK,Slovakia,9.5494
 2026-06-30,TH,Thailand,-0.338
 2026-06-30,TR,Türkiye,-5.4559
 2026-06-30,US,United States,-2.6025
-2026-06-30,ZA,South Africa,1.2481
+2026-06-30,XM,Euro area,0.9646
+2026-06-30,XW,World,-1.7069
+2026-06-30,ZA,South Africa,1.3367
