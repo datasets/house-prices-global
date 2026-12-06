@@ -25,6 +25,8 @@ jobs:
       - name: Fetch and process data
         run: python scripts/process.py
 
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
