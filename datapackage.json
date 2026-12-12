@@ -1,7 +1,7 @@
 {
   "name": "house-prices-global",
-  "title": "Residential property price statistics from different countries",
-  "description": "Residential property price statistics for 60+ countries and regions at quarterly frequency, published by the Bank for International Settlements (BIS). Covers nominal and real price index levels (base year 2010 = 100) and year-on-year percentage changes. Real series are the nominal price series deflated by the consumer price index. Indicators are selected from the detailed BIS dataset to facilitate access and enhance comparability.",
+  "title": "House Prices by Country",
+  "description": "After inflation, house prices in the US were about half higher in mid-2026 than in 2010, while in Italy they were a quarter lower. Quarterly house price indices for about 60 countries, before and after inflation, some going back to the 1940s, from the Bank for International Settlements.",
   "licenses": [
     {
       "name": "BIS-terms",
@@ -172,5 +172,168 @@
     "refresh": "quarterly",
     "workflow": ".github/workflows/update.yml"
   },
-  "status": "monitored"
+  "status": "monitored",
+  "views": [
+    {
+      "name": "real-change-since-2010",
+      "title": "After inflation, US house prices are up by half since 2010; Italy's are down by a quarter",
+      "description": "Change in house prices since 2010 after adjusting for consumer price inflation, latest quarter available.",
+      "resourceName": "real-index",
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": {
+              "field": "country_code",
+              "oneOf": [
+                "PT",
+                "US",
+                "AU",
+                "CA",
+                "DE",
+                "JP",
+                "GB",
+                "ES",
+                "KR",
+                "FR",
+                "CN",
+                "IT"
+              ]
+            }
+          },
+          {
+            "calculate": "toNumber(datum.price)",
+            "as": "idx"
+          },
+          {
+            "filter": "isValid(datum.idx)"
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "r"
+              }
+            ],
+            "sort": [
+              {
+                "field": "date",
+                "order": "descending"
+              }
+            ],
+            "groupby": [
+              "country_code"
+            ]
+          },
+          {
+            "filter": "datum.r == 1"
+          },
+          {
+            "calculate": "datum.idx - 100",
+            "as": "Change since 2010 (%)"
+          },
+          {
+            "calculate": "(datum['Change since 2010 (%)'] > 0 ? '+' : '−') + format(abs(datum['Change since 2010 (%)']), '.0f') + '%'",
+            "as": "label"
+          },
+          {
+            "calculate": "datum['Change since 2010 (%)'] > 0 ? 'left' : 'right'",
+            "as": "align"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "country",
+            "type": "nominal",
+            "sort": {
+              "field": "Change since 2010 (%)",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "field": "Change since 2010 (%)",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                -40,
+                120
+              ]
+            },
+            "axis": {
+              "title": "Change in house prices since 2010, after inflation (%)"
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "label",
+                  "type": "nominal",
+                  "title": "Change since 2010"
+                },
+                {
+                  "field": "date",
+                  "type": "nominal",
+                  "title": "Latest quarter"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum['Change since 2010 (%)'] > 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "label"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum['Change since 2010 (%)'] <= 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -4,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "label"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
 }

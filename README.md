@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/house-prices-global"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Residential property price statistics from different countries. Contains property price indicators (real series are the nominal price series deflated by the consumer price index), both in levels and in growth rates. Can be used for property market analysis.
+After inflation, house prices in the US were about half higher in mid-2026 than in 2010, while in Italy they were a quarter lower. Quarterly house price indices for about 60 countries, before and after inflation, some going back to the 1940s, from the Bank for International Settlements. Real series are the nominal series deflated by the consumer price index; indices are set to 2010 = 100.
 
 The data is updated quarterly by a scheduled GitHub Actions job.
 
