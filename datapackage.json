@@ -1,7 +1,7 @@
 {
   "name": "house-prices-global",
   "title": "House Prices by Country",
-  "description": "After inflation, house prices in the US were about half higher in mid-2026 than in 2010, while in Italy they were a quarter lower. Quarterly house price indices for about 60 countries, before and after inflation, some going back to the 1940s, from the Bank for International Settlements.",
+  "description": "After inflation, house prices in the US were about half higher in mid-2026 than in 2010, while in Italy they were a quarter lower. Quarterly house price indices for about 60 countries, before and after inflation, with Italy's going back to 1927, from the Bank for International Settlements.",
   "licenses": [
     {
       "name": "BIS-terms",

@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/house-prices-global"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-After inflation, house prices in the US were about half higher in mid-2026 than in 2010, while in Italy they were a quarter lower. Quarterly house price indices for about 60 countries, before and after inflation, some going back to the 1940s, from the Bank for International Settlements. Real series are the nominal series deflated by the consumer price index; indices are set to 2010 = 100.
+After inflation, house prices in the US were about half higher in mid-2026 than in 2010, while in Italy they were a quarter lower. Quarterly house price indices for about 60 countries, before and after inflation, with Italy's going back to 1927, from the Bank for International Settlements. Real series are the nominal series deflated by the consumer price index; indices are set to 2010 = 100.
 
 The data is updated quarterly by a scheduled GitHub Actions job.
 
@@ -47,7 +47,7 @@ Contains data for 60+ countries and regions at a quarterly frequency (real serie
 
 - **Dates** are the last day of each quarter (e.g. `2023-09-30` for Q3 2023).
 - **`country_code`** uses ISO 3166-1 alpha-2 codes for individual countries plus BIS aggregate codes: `XM` (Euro area), `XW` (World), `4T` (Emerging market economies), `5R` (Advanced economies).
-- **Early rows** (roughly pre-1970 for most countries) have an empty `price` field because source data does not extend that far back; the BIS source file contains columns for all quarters from 1927 onward.
+- **Start dates differ by country**, and a country has no rows before its series begins. Italy's prices start in 1927 (1947 after inflation) and Japan's in 1955; most countries start in 1970 or later.
 
 ## Preparation
 
@@ -62,7 +62,7 @@ python scripts/process.py
 
 ## Automation
 
-Up-to-date (auto-updates every month) house-prices-global dataset could be found on the datahub.io: https://datahub.io/core/house-prices-global
+Up-to-date (auto-updates every quarter) house-prices-global dataset could be found on the datahub.io: https://datahub.io/core/house-prices-global
 
 ## License
 
