@@ -261,20 +261,26 @@
             "type": "quantitative",
             "scale": {
               "domain": [
-                -40,
-                120
-              ]
+                -60,
+                145
+              ],
+              "nice": false
             },
             "axis": {
-              "title": "Change in house prices since 2010, after inflation (%)"
+              "title": "Change since 2010, after inflation (%)",
+              "values": [
+                -50,
+                0,
+                50,
+                100
+              ]
             }
           }
         },
         "layer": [
           {
             "mark": {
-              "type": "bar",
-              "color": "#111827"
+              "type": "bar"
             },
             "encoding": {
               "tooltip": [
@@ -293,7 +299,14 @@
                   "type": "nominal",
                   "title": "Latest quarter"
                 }
-              ]
+              ],
+              "color": {
+                "condition": {
+                  "test": "datum.country_code == 'US' || datum.country_code == 'IT'",
+                  "value": "#f58518"
+                },
+                "value": "#111827"
+              }
             }
           },
           {
