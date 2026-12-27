@@ -6,7 +6,7 @@ The data is updated quarterly by a scheduled GitHub Actions job.
 
 ## Data
 
- This data comes from [Bank For International Settlements BIS](https://www.bis.org/statistics/dataportal/pp.htm).
+ This data comes from [Bank For International Settlements BIS](https://data.bis.org/topics/RPP).
  There are several series of data on the BIS site:
    - detailed data set. Format: xlsx
    - [source of this repo] selected series (nominal and real), available via the BIS SDMX REST API
@@ -66,7 +66,7 @@ Up-to-date (auto-updates every quarter) house-prices-global dataset could be fou
 
 ## License
 
-The data source is National sources, Bank for International Settlements ("BIS") Residential Property Price database, https://www.bis.org/statistics/dataportal/pp.htm.  
+The data source is National sources, Bank for International Settlements ("BIS") Residential Property Price database, https://data.bis.org/topics/RPP.  
 You can use this data following BIS rules (attribution to BIS as source is required):  
 https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions  
 https://www.bis.org/terms_statistics.htm
